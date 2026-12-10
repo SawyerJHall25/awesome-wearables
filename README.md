@@ -1,4 +1,4 @@
-# Awesome Open Wearables
+# Awesome Wearables
 
 An index of everything open in the wearables ecosystem: the hardware, firmware, device clients,
 platforms, standards, algorithms, models, datasets and AI connectors you can build on without a

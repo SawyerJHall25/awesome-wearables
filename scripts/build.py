@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Import, check, refresh, prune and render the awesome-open-wearables index."""
+"""Import, check, refresh, prune and render the awesome-wearables index."""
 import argparse
 import concurrent.futures
 import datetime as dt
@@ -1332,7 +1332,7 @@ def cmd_build(args):
     if write_text(out / "devices.md", render_devices(devs)):
         changed.append("devices.md")
     readme = out / "README.md"
-    current = readme.read_text(encoding="utf-8") if readme.exists() else f"# Awesome open wearables\n\n{BEGIN}\n{END}\n"
+    current = readme.read_text(encoding="utf-8") if readme.exists() else f"# Awesome wearables\n\n{BEGIN}\n{END}\n"
     if current.count(BEGIN) != 1 or current.count(END) != 1 or current.index(BEGIN) > current.index(END):
         print(f"{readme}: needs exactly one {BEGIN} followed by one {END}; README left untouched")
         return 1
