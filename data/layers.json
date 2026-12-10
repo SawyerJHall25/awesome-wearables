@@ -1,0 +1,18 @@
+[
+  {"id": "hardware", "title": "Hardware", "blurb": "Open device designs, sensor boards, reference designs and sensor drivers you can build on."},
+  {"id": "firmware", "title": "Firmware", "blurb": "Open firmware and operating systems that run on the wearable itself."},
+  {"id": "watch-apps", "title": "Watch apps", "blurb": "Open apps that run on a watch or on its phone companion."},
+  {"id": "device-clients", "title": "Device clients", "blurb": "Code that talks to a device directly, over Bluetooth, USB or the files it stores."},
+  {"id": "cloud-clients", "title": "Cloud and export clients", "blurb": "Code that reads a vendor's cloud, an export file or the phone's health store."},
+  {"id": "platforms", "title": "Platforms", "blurb": "Servers, personal record stores, study platforms and dashboards that gather data from many devices."},
+  {"id": "standards", "title": "Standards", "blurb": "Schemas, file formats, device profiles and validation protocols."},
+  {"id": "algorithms", "title": "Algorithms", "blurb": "Signal processing and analysis code, grouped by the signal it works on."},
+  {"id": "models", "title": "Models", "blurb": "Pretrained and foundation models for wearable signals."},
+  {"id": "datasets", "title": "Datasets", "blurb": "Wearable recordings you can download, some after registering or getting credentialed."},
+  {"id": "benchmarks", "title": "Benchmarks", "blurb": "Leaderboards, challenges and shared tasks for comparing methods on wearable data."},
+  {"id": "connectors", "title": "AI connectors", "blurb": "MCP servers and other bridges between health data and AI assistants."},
+  {"id": "glucose", "title": "Glucose", "blurb": "The open continuous-glucose and insulin stack."},
+  {"id": "adjacent", "title": "Adjacent sensing", "blurb": "EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing."},
+  {"id": "learning", "title": "Learning", "blurb": "Protocol write-ups, courses, books, talks and communities."},
+  {"id": "indexes", "title": "Other indexes", "blurb": "Other lists and catalogues of open wearables work."}
+]
