@@ -2,9 +2,94 @@
 
 The open continuous-glucose and insulin stack.
 
-619 projects in 32 groups. Generated from [`data/projects/glucose.jsonl`](../data/projects/glucose.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+752 projects in 33 groups. Generated from [`data/projects/glucose.jsonl`](../data/projects/glucose.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[Watch faces and complications](#watch-faces-and-complications) · [Desktop and terminal displays](#desktop-and-terminal-displays) · [Pump drivers and protocols](#pump-drivers-and-protocols) · [Home automation and voice](#home-automation-and-voice) · [Hardware glucose displays](#hardware-glucose-displays) · [Nightscout uploaders and bridges](#nightscout-uploaders-and-bridges) · [Automated insulin delivery](#automated-insulin-delivery) · [Medtronic](#medtronic) · [Nightscout hosting](#nightscout-hosting) · [Libre protocol work](#libre-protocol-work) · [Simulators](#simulators) · [DIY transmitters and readers](#diy-transmitters-and-readers) · [Dexcom protocol work](#dexcom-protocol-work) · [Documentation](#documentation) · [Other CGM drivers](#other-cgm-drivers) · [Tidepool](#tidepool) · [Dexcom Share clients](#dexcom-share-clients) · [LibreLinkUp and LibreView clients](#librelinkup-and-libreview-clients) · [Blood glucose meters](#blood-glucose-meters) · [CGM apps (direct sensor)](#cgm-apps-direct-sensor) · [Glucose analysis](#glucose-analysis) · [Follower and monitor apps](#follower-and-monitor-apps) · [Nightscout API clients](#nightscout-api-clients) · [Autotune and settings tools](#autotune-and-settings-tools) · [Nightscout server](#nightscout-server) · [Reports and analysis on Nightscout](#reports-and-analysis-on-nightscout) · [Dexcom official API](#dexcom-official-api) · [Formats and standards](#formats-and-standards) · [Glucose prediction](#glucose-prediction) · [Diabetes](#diabetes) · [Data donation](#data-donation) · [Insulin pens](#insulin-pens)
+[CGM datasets](#cgm-datasets) · [Watch faces and complications](#watch-faces-and-complications) · [Desktop and terminal displays](#desktop-and-terminal-displays) · [Glucose analysis](#glucose-analysis) · [Home automation and voice](#home-automation-and-voice) · [Pump drivers and protocols](#pump-drivers-and-protocols) · [Nightscout uploaders and bridges](#nightscout-uploaders-and-bridges) · [Automated insulin delivery](#automated-insulin-delivery) · [Hardware glucose displays](#hardware-glucose-displays) · [Medtronic](#medtronic) · [Nightscout hosting](#nightscout-hosting) · [Libre protocol work](#libre-protocol-work) · [Simulators](#simulators) · [DIY transmitters and readers](#diy-transmitters-and-readers) · [Documentation](#documentation) · [Dexcom protocol work](#dexcom-protocol-work) · [LibreLinkUp and LibreView clients](#librelinkup-and-libreview-clients) · [Other CGM drivers](#other-cgm-drivers) · [Dexcom Share clients](#dexcom-share-clients) · [Tidepool](#tidepool) · [Blood glucose meters](#blood-glucose-meters) · [Follower and monitor apps](#follower-and-monitor-apps) · [Glucose prediction](#glucose-prediction) · [Nightscout API clients](#nightscout-api-clients) · [CGM apps (direct sensor)](#cgm-apps-direct-sensor) · [Autotune and settings tools](#autotune-and-settings-tools) · [Dexcom official API](#dexcom-official-api) · [Nightscout server](#nightscout-server) · [Reports and analysis on Nightscout](#reports-and-analysis-on-nightscout) · [Formats and standards](#formats-and-standards) · [Diabetes](#diabetes) · [Data donation](#data-donation) · [Insulin pens](#insulin-pens)
+
+## CGM datasets
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [ACCEDE CGM trial database](https://zenodo.org/doi/10.5281/zenodo.21531499) | Trial database and analysis plan for a randomised CGM trial in people with type 1 diabetes in South Africa. | glucose | CC-BY-NC-ND-4.0 |  |  |
+| [AIDE T1D automated insulin elderly](https://public.jaeb.org/datasets/diabetes?study=NCT04016662) | CGM data from a trial of automated insulin delivery in older adults with type 1 diabetes. | glucose | unknown |  |  |
+| [Aleppo CGM with and without BGM](https://public.jaeb.org/dataset/546) | CGM data from 225 adults with type 1 diabetes, comparing Dexcom G4 use with and without fingerstick checks. | Dexcom G4 | registration |  |  |
+| [Anderson 2016 closed-loop artificial pancreas study](https://public.jaeb.org/jdrfapp2/stdy/465) | CGM and insulin-pump data from a two-phase closed-loop control-to-range artificial pancreas study. | glucose | registration |  |  |
+| [AZT1D real-world type 1 diabetes dataset](https://data.mendeley.com/datasets/gk9m674wcx) | Real-world type 1 diabetes dataset for glucose prediction and digital-twin models. | glucose | CC-BY-4.0 |  |  |
+| [BabyGlucoLight newborn CGM data](https://researchdata.cab.unipd.it/id/eprint/1676) | Raw CGM glucose and fNIRS brain signals from very preterm newborns in their first days of life. | glucose | CC-BY-4.0, application |  |  |
+| [BIG IDEAs glycemic variability and wearable data](https://physionet.org/content/big-ideas-glycemic-wearable/1.0.0) | Wearable device data and glycemic variability for a feasibility study detecting early prediabetes changes. | glucose | application |  |  |
+| [Blinded CGM during Yom Kippur fasting](https://pubmed.ncbi.nlm.nih.gov/25715419) | Blinded continuous glucose monitoring of type 1 patients on insulin pump therapy during the Yom Kippur fast. | glucose | application |  |  |
+| [Blood glucose stochastic model data](https://figshare.warwick.ac.uk/articles/dataset/Data_for_A_data_driven_nonlinear_stochastic_model_for_blood_glucose_dynamics/33706552) | Data for a stochastic model of blood glucose response to food intake, built from continuous glucose data. | glucose | CC-BY-4.0 |  |  |
+| [Broll 2021 iglu CGM sample](https://github.com/irinagain/iglu/tree/master/data) | Dexcom G4 CGM readings from five adults with type 2 diabetes, kept as sample data in the iglu repository. | Dexcom G4 | GPL-2.0 |  |  |
+| [Brown 2019 Control-IQ CGM study](https://public.jaeb.org/dataset/573) | Six months of Dexcom G6 CGM data from 168 people aged 14 and over using the t:slim X2 pump with Control-IQ. | Dexcom G6, t:slim X2 | registration |  |  |
+| [Buckingham 2007 pediatric CGM pilot](https://public.jaeb.org/direcnet/stdy/166) | CGM data from a pilot of children with diabetes, 30 on insulin pumps and 30 on injections, three months at home. | glucose | registration |  |  |
+| [CGM accuracy after test meals](https://data.mendeley.com/datasets/3m82byt9s3) | CGM readings against postprandial glucose responses to different test foods and drinks in a randomized trial. | glucose | CC-BY-4.0, application |  |  |
+| [CGM chronobiology features for T2D](https://library.ucsd.edu/dc/object/bb5917768w) | Tabulated chronobiology features from CGM data of 8,000 people with type 2 diabetes, for XGBoost prediction. | glucose | CC-BY-4.0, application |  |  |
+| [CGM for binge eating maintenance factors](https://doi.org/10.15154/p7x5-zf70) | CGM data used to detect and intervene on maintenance factors for transdiagnostic binge eating. | glucose | application |  |  |
+| [CGM glycemic variability and stroke recovery](https://zenodo.org/doi/10.5281/zenodo.22726677) | CGM-derived glycemic variability and early neurological improvement in type 2 diabetes patients after acute ischemic stroke. | glucose | CC-BY-4.0 |  |  |
+| [CGM hydration dataset](https://figshare.com/articles/dataset/CGM_Hydration_Dataset/33944380) | Continuous glucose monitoring data from healthy adults on high versus low daily water intake. | glucose | CC-BY-4.0 |  |  |
+| [CGM in hospitalised patients with diabetes](https://doi.org/10.26303/ensa-yz53) | CGM records from hospitalised patients with diabetes mellitus. | glucose | application |  |  |
+| [CGM response to diet validation](http://hdl.handle.net/10261/311243) | CGM data on glycaemic responses to diet, to test CGM categories for personalised nutrition. | glucose | unknown |  |  |
+| [CGM sensor profiles, healthy under seven](https://public.jaeb.org/datasets/diabetes?study=A%20Study%20to%20Assess%20Continuous%20Glucose%20Sensor%20Profiles%20in%20Healthy%20Non-Diabetic%20Participants%20Aged%20%3C7%20Years) | CGM sensor profiles from healthy non-diabetic participants aged under seven. | glucose | unknown |  |  |
+| [CGM trial in youth under eight](https://public.jaeb.org/datasets/diabetes?study=NCT02912728) | CGM data from a randomised trial of continuous glucose monitoring in youth under eight with type 1 diabetes. | glucose | unknown |  |  |
+| [CGM with and without routine fingerstick](https://public.jaeb.org/datasets/diabetes?study=NCT02258373) | CGM data from a randomised trial of CGM with and without routine blood glucose checks in adults with type 1 diabetes. | glucose | unknown |  |  |
+| [CGMacros pilot nutrition dataset](https://springernature.figshare.com/articles/dataset/CGMacros_a_pilot_scientific_dataset_for_personalized_nutrition_and_diet_monitoring/29733005) | Pilot data from two CGMs with food macronutrients, meal photos and physical activity for nutrition research. | activity, glucose | CC-BY-4.0 |  |  |
+| [Chase 2005 GlucoWatch Biographer trial](https://public.jaeb.org/direcnet/stdy/159) | Readings from the GlucoWatch Biographer non-invasive CGM, checked against a Medtronic CGMS in a randomized trial. | GlucoWatch Biographer, Medtronic CGMS | registration |  |  |
+| [CITY CGM teens and young adults](https://public.jaeb.org/datasets/diabetes?study=NCT03263494) | CGM data from an intervention trial of CGM in teens and young adults with type 1 diabetes. | glucose | unknown |  |  |
+| [CLVer hybrid closed loop and verapamil](https://public.jaeb.org/datasets/diabetes?study=NCT04233034) | CGM data from a trial of hybrid closed-loop therapy and verapamil in new-onset type 1 diabetes. | glucose | unknown |  |  |
+| [Colas 2019 iPro CGM healthy cohort](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0225817) | iPro CGM recordings from 208 healthy adults, 17 of whom developed type 2 diabetes during follow-up. | iPro | unknown |  |  |
+| [CTR3 outpatient control-to-range pilot](https://public.jaeb.org/datasets/diabetes?study=NCT02137512) | CGM data from an outpatient pilot of the control-to-range system used day and night at home. | glucose | unknown |  |  |
+| [DCLP5 Control-IQ children](https://public.jaeb.org/datasets/diabetes?study=NCT03844789) | CGM data from a multi-centre study of Control-IQ closed-loop control in children with type 1 diabetes. | glucose | unknown |  |  |
+| [DiaData integrated T1D hypoglycaemia dataset](https://doi.org/10.24405/20048) | Integrated CGM dataset combining several type 1 diabetes studies, for hypoglycaemia research. | glucose | application |  |  |
+| [DiaData type 1 diabetes time series](https://zenodo.org/doi/10.5281/zenodo.16874128) | Integrated multimodal time-series dataset for type 1 diabetes, covering glucose and insulin-related signals. | glucose | CC-BY-NC-4.0 |  |  |
+| [DiaGame lifestyle and blood glucose study](https://research.tue.nl/en/datasets/326ab69b-feb8-4792-a220-726c44ffd18e) | 14 days of interstitial glucose, heart rate, acceleration and steps from 60 adults (8 type 1, 52 type 2) with diabetes. | heart-rate, accelerometer, steps, glucose | application |  |  |
+| [DIAMOND, HypoDE and REPLACE-BG GMI](<https://public.jaeb.org/datasets/diabetes?study=Combined%20DIAMOND%20Type%201%2C%20DIAMOND%20Type%202%2C%20HypoDE%2C%20and%20REPLACE-BG%20Glucose%20Management%20Indicator%20(GMI)%20Dataset>) | Combined CGM data from four trials, for comparing glucose management indicator with HbA1c. | glucose | unknown |  |  |
+| [Direct-to-patient CGM initiation pilot](https://public.jaeb.org/datasets/diabetes?study=A%20Pilot%20Study%20to%20Assess%20the%20Effectiveness%20of%20Direct%20to%20Patient%20Initiation%20of%20CGM%20in%20Diabetes) | CGM data from a pilot of direct-to-patient CGM initiation in diabetes. | glucose | unknown |  |  |
+| [Dubosson 2018 wearable glucose and physiology](https://doi.org/10.5281/zenodo.1421615) | Free-living recordings from nine people with type 1 diabetes: CGM alongside ECG and other physiological measures. | ecg, glucose | unknown |  |  |
+| [FLAIR PID and fuzzy logic insulin](https://public.jaeb.org/datasets/diabetes?study=NCT03040414) | CGM data from a crossover comparison of two automated insulin delivery algorithms, PID and PID plus fuzzy logic. | glucose | unknown |  |  |
+| [Glucdict wearable sensors and CGM](https://figshare.com/articles/dataset/Glucdict_-_Wearable_Sensors_and_CGM/25939312) | Blood glucose from a CGM plus a smartwatch's heart-rate, step and motion sensor readings. | heart-rate, steps, glucose | CC-BY-4.0 |  |  |
+| [Glucose levels across maternity](https://public.jaeb.org/datasets/diabetes?study=Glucose%20Levels%20Across%20Maternity) | CGM data on glucose levels across maternity. | glucose | unknown |  |  |
+| [Glucose sensor profiles, healthy adults](https://public.jaeb.org/datasets/diabetes?study=Glucose%20Sensor%20Profiles%20in%20Healthy%20Non-Diabetic%20Subjects) | CGM sensor profiles from healthy non-diabetic subjects. | glucose | unknown |  |  |
+| [Growth hormone therapy CGM profiles](https://data.mendeley.com/datasets/czcgb83v6f) | Anonymised participant-level CGM data on glucose profiles during daily and weekly growth hormone therapy. | glucose | CC-BY-4.0 |  |  |
+| [Gut microbiota, REM sleep and glucose](https://datadryad.org/dataset/doi:10.5061/dryad.3bk3j9kq4) | Gut microbiota, REM sleep duration and continuous glucose levels from an observational study. | glucose | CC0-1.0 |  |  |
+| [Hall 2018 healthy glucose fluctuation CGM](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2005143) | CGM glucose traces from healthy adults, with a subset given standardized breakfasts. | glucose | unknown |  |  |
+| [HUPA-UCM diabetes dataset](https://data.mendeley.com/datasets/3hbcscwz44) | CGM, insulin doses, meals, steps, calories, heart rate and sleep from 25 people with type 1 diabetes. | heart-rate, sleep, steps, glucose, energy | CC-BY-4.0 |  |  |
+| [HYCLO hybrid closed loop data collection](<https://public.jaeb.org/datasets/diabetes?study=Hybrid%20Closed%20Loop%20Insulin%20Delivery%20System%20Data%20Collection%20(HYCLO)>) | CGM data from a data collection on hybrid closed-loop insulin delivery. | glucose | unknown |  |  |
+| [iDCL t:slim X2 closed loop trial](https://public.jaeb.org/datasets/diabetes?study=NCT03563313) | CGM data from the international closed-loop trial of the t:slim X2 pump with Control-IQ. | glucose | unknown |  |  |
+| [iLet insulin-only bionic pancreas pivotal](https://public.jaeb.org/datasets/diabetes?study=NCT04200313) | CGM data from the pivotal trial of the iLet bionic pancreas in adults and children with type 1 diabetes. | glucose | unknown |  |  |
+| [In-race CGM for distance runners](https://figshare.com/articles/dataset/cgm_data/34126758) | Interstitial glucose from continuous monitoring during competition and training in highly trained male distance runners. | glucose | CC0-1.0 |  |  |
+| [Inpatient control-to-range evaluation](https://public.jaeb.org/datasets/diabetes?study=NCT01271023) | CGM data from an inpatient evaluation of an automated closed-loop control-to-range system. | glucose | unknown |  |  |
+| [Insulin and device study CGM](https://public.jaeb.org/datasets/diabetes?study=Insulin%20and%20Device%20Study) | CGM data from an insulin and device study in people with diabetes. | glucose | unknown |  |  |
+| [Insulin-only bionic pancreas extension](https://public.jaeb.org/datasets/diabetes?study=The%20Insulin-Only%20Bionic%20Pancreas%20Extension%20Study) | CGM data from an extension study of the insulin-only bionic pancreas in type 1 diabetes. | glucose | unknown |  |  |
+| [JDRF randomised CGM trial](https://public.jaeb.org/datasets/diabetes?study=NCT00406133) | CGM data from the JDRF randomised trial of continuous glucose monitoring. | glucose | unknown |  |  |
+| [Loop system observational study](https://public.jaeb.org/datasets/diabetes?study=NCT03838900) | CGM data from an observational study of adults with type 1 diabetes using the Loop automated insulin delivery system. | glucose | unknown |  |  |
+| [Lynch 2022 biotic pancreas CGM study](https://public.jaeb.org/dataset/579) | Dexcom G6 CGM data from 90 people aged 6 to 71 over 13 weeks, moving to a biotic pancreas. | Dexcom G6 | registration |  |  |
+| [Meal Time Observational Study, type 1 diabetes](https://zenodo.org/doi/10.5281/zenodo.23327311) | Longitudinal 5-minute CGM glucose, insulin delivery, meal entries and activity for people with type 1 diabetes. | activity, glucose | CC-BY-4.0 |  |  |
+| [Metformin for overweight teens with T1D](https://public.jaeb.org/datasets/diabetes?study=NCT01881828) | CGM data from a trial of metformin in overweight adolescents with type 1 diabetes. | glucose | unknown |  |  |
+| [Microdialysis-based subcutaneous CGM feasibility](https://pubmed.ncbi.nlm.nih.gov/11522729) | Feasibility study of a new microdialysis-based subcutaneous glucose sensor system for continuous monitoring. | glucose | application |  |  |
+| [Mini-dose glucagon exercise pilot](https://public.jaeb.org/datasets/diabetes?study=NCT02660242) | CGM data from a pilot of mini-dose glucagon to prevent exercise-induced hypoglycaemia in adults with type 1 diabetes. | glucose | unknown |  |  |
+| [Nurse-led CGM and thyroid care trial](https://zenodo.org/doi/10.5281/zenodo.23836035) | Trial data for 180 adults with type 2 diabetes randomised to nurse-coordinated care, where both arms wore professional CGM. | glucose | CC-BY-4.0 |  |  |
+| [OhioT1DM dataset 2018 and 2020](https://sites.google.com/view/k-i-datasets/ohio-t1dm) | CGM, insulin, meal and exercise records from 12 people with type 1 diabetes, eight weeks each, with wearable context. | glucose | application |  |  |
+| [OpenAPS Data Commons](https://openaps.org/outcomes/data-commons) | Community-donated real-world data from open-source automated insulin delivery systems, longitudinal. | glucose | application |  |  |
+| [OU-DATASET glycaemic control](https://doi.org/10.6084/m9.figshare.30455546) | Glucose readings, insulin injection records, heart-rate and step tracker data and lifestyle logs from people on multiple daily injections. | heart-rate, steps, glucose | unknown |  |  |
+| [Outpatient CGM and thyroid profiling trial](https://zenodo.org/doi/10.5281/zenodo.21789030) | Trial data for a standardised outpatient workflow that pairs CGM with thyroid profiling in type 2 diabetes. | glucose | CC-BY-4.0 |  |  |
+| [PEDAP Control-IQ young children](https://public.jaeb.org/datasets/diabetes?study=NCT04796779) | CGM data from a trial of Control-IQ automated insulin delivery in young children with type 1 diabetes. | glucose | unknown |  |  |
+| [PLOS1 pump shut-off trial](https://public.jaeb.org/datasets/diabetes?study=NCT01736930) | CGM data from a study of pump shut-off using predictive algorithms to prevent nocturnal hypoglycaemia. | glucose | unknown |  |  |
+| [Predictive pump suspension pilot](https://public.jaeb.org/datasets/diabetes?study=NCT01591681) | CGM data from an outpatient pilot of predictive pump suspension against nocturnal hypoglycaemia. | glucose | unknown |  |  |
+| [PSO4 nocturnal hypoglycaemia in children](https://public.jaeb.org/datasets/diabetes?study=NCT01823341) | CGM data from a study of predictive pump suspension to reduce nocturnal hypoglycaemia in children. | glucose | unknown |  |  |
+| [Racial differences in mean CGM glucose](https://public.jaeb.org/datasets/diabetes?study=Racial%20Differences%20in%20Mean%20CGM%20Glucose%20in%20Relation%20to%20HbA1c) | CGM data on mean glucose compared with HbA1c across racial groups. | glucose | unknown |  |  |
+| [Recovery interstitial glucose file](https://entrepot.recherche.data.gouv.fr/file.xhtml?persistentId=doi:10.57745/FYXWJZ) | Interstitial glucose values from a masked CGM sensor across days 1 to 10 of recovery. | glucose | application |  |  |
+| [Residual C-peptide type 1 diabetes CGM](https://public.jaeb.org/datasets/diabetes?study=Residual%20C-peptide%20in%20Patients%20with%20Type%201%20Diabetes) | CGM data from people with type 1 diabetes in a study of residual C-peptide. | glucose | unknown |  |  |
+| [Resting interstitial glucose file](https://entrepot.recherche.data.gouv.fr/file.xhtml?persistentId=doi:10.57745/DV15ML) | Interstitial glucose values every 15 minutes at rest from a masked FreeStyle Libre Pro IQ sensor. | FreeStyle Libre Pro IQ | application |  |  |
+| [Severe hypoglycaemia in older adults](https://public.jaeb.org/datasets/diabetes?study=Severe%20Hypoglycemia%20in%20Older%20Adults%20with%20Type%201%20Diabetes%3A%20A%20Study%20to%20Identify%20Factors%20Associated%20with%20the%20Occurrence%20of%20Severe%20Hypoglycemia%20in%20Older%20Adults%20with%20T1D) | CGM data from a study of factors linked to severe hypoglycaemia in older adults with type 1 diabetes. | glucose | unknown |  |  |
+| [Shah 2019 Dexcom G6 reference ranges](https://public.jaeb.org/dataset/559) | Dexcom G6 CGM data from 168 people, healthy and mixed groups aged six and over, to set reference glucose ranges. | Dexcom G6 | registration |  |  |
+| [Smartwatch noninvasive hypoglycaemia detection, type 1](https://zenodo.org/records/15309060) | Personalised machine-learning models that detect hypoglycaemia noninvasively from smartwatch data in people with type 1 diabetes. | glucose | CC-BY-4.0 |  |  |
+| [SNUH post-transplant CGM dataset](https://data.mendeley.com/datasets/r5n5zt4xs9) | CGM data behind a study of diabetes risk after kidney transplantation. | glucose | CC-BY-4.0 |  |  |
+| [T1DEXI exercise study data](https://public.jaeb.org/datasets/diabetes) | CGM, insulin delivery and wearable activity records from a type 1 diabetes exercise study, hundreds of participants. | activity, glucose | registration |  |  |
+| [T1GDUJA type 1 diabetes glucose dataset](https://zenodo.org/doi/10.5281/zenodo.10409760) | Continuous glucose sensor readings from one patient with type 1 diabetes. | glucose | CC-BY-4.0 |  |  |
+| [Tamborlane 2008 CGM randomized trial](https://www.jaeb.org/projects) | CGM data from a randomized trial of CGM in diabetes care, with cohorts split by baseline A1c. | glucose | unknown |  |  |
+| [Wadwa 2023 young children closed loop](https://public.jaeb.org/dataset/599) | CGM and pump data from 102 children aged 2 to 6 with type 1 diabetes on Control-IQ over 13 weeks. | t:slim X2, Dexcom G6 | registration |  |  |
+| [Weinstock 2016 severe hypoglycemia CGM](https://public.jaeb.org/t1dx/stdy/320) | Two weeks of Dexcom SEVEN PLUS CGM data from 200 adults aged 60 and over with type 1 diabetes, cases and controls. | Dexcom SEVEN PLUS | registration |  |  |
+| [WISDM wireless seniors with diabetes](https://public.jaeb.org/datasets/diabetes?study=NCT03240432) | CGM data from a study of wireless glucose monitoring in older adults with diabetes. | glucose | unknown |  |  |
 
 ## Watch faces and complications
 
@@ -56,6 +141,7 @@ The open continuous-glucose and insulin stack.
 | [zepp-libre-monitor](https://github.com/adamodev2/zepp-libre-monitor) | Amazfit Active 2 app for Libre 2 glucose monitoring. | Amazfit Active 2 | unknown | 0 | 2026-11 |
 | [ZightScout](https://github.com/marcioamaro/ZightScout) | Nightscout glucose monitor for Amazfit and Zepp OS watches. | Amazfit, Zepp OS | unknown | 0 | 2026-12 |
 | [Blood Glucose Widget (xdrip)](https://github.com/espruino/BangleApps/tree/master/apps/widbgjs) | Bangle.js widget that shows glucose sent from xDrip+ by a phone helper app. | Bangle.js 2 | MIT |  |  |
+| [GlucoWatch](https://f-droid.org/packages/io.github.antonkulaga.glucowatch) | Wear OS watch face and tiles showing Dexcom or Nightscout glucose with a trend arrow and optional forecast. | Dexcom | Apache-2.0 |  |  |
 
 ## Desktop and terminal displays
 
@@ -82,6 +168,7 @@ The open continuous-glucose and insulin stack.
 | [dextop](https://github.com/3v0k4/dextop) | Desktop app showing real-time Dexcom readings. | glucose | unknown | 10 | 2025-12 |
 | [glucobar](https://github.com/jackfaz/glucobar) | Shows Libre, Dexcom or Nightscout glucose on the Windows taskbar or tray, a desktop panel, or the Mac menu bar. | FreeStyle Libre, Dexcom | MIT | 9 | 2026-11 |
 | [streamdeck-nightscout](https://github.com/gabe565/streamdeck-nightscout) | Elgato Stream Deck plugin that shows Nightscout glucose on a key. | glucose | MIT | 9 | 2026-12 |
+| [GlucoTT](https://github.com/Matze1985/GlucoTT) (quiet) | Windows tray tooltip that shows the current Nightscout glucose value, scripted in AutoIt. | glucose | unknown | 8 | 2020-04 |
 | [libre-monitor](https://github.com/bsalgueiro/libre-monitor) | Desktop widget for your own FreeStyle Libre data via LibreLinkUp on Windows and macOS. | glucose | MIT | 8 | 2026-12 |
 | [waybar-dexcom](https://github.com/Narmis-E/waybar-dexcom) | Waybar module that shows Dexcom readings on a Wayland desktop. | glucose | GPL-3.0 | 6 | 2025-05 |
 | [cgmbar](https://github.com/jwoglom/cgmbar) | macOS status bar widget for Nightscout CGM data. | glucose | unknown | 5 | 2026-05 |
@@ -101,6 +188,90 @@ The open continuous-glucose and insulin stack.
 | [LibreBarMacOS](https://github.com/mounirelchoueiri/LibreBarMacOS) | macOS menu bar app for LibreLinkUp or Nightscout glucose. | glucose | MIT | 2 | 2026-09 |
 | [librelinkup-rust-desktop](https://github.com/russellmilliner/librelinkup-rust-desktop) | Native Rust and KDE Plasma 6 glucose monitor for LibreLinkUp. | glucose | Apache-2.0 | 2 | 2026-12 |
 | [sugarrush](https://github.com/ronaldlokers/sugarrush) | Terminal UI for Nightscout CGM data written in Rust with Ratatui. | glucose | MIT | 0 | 2026-10 |
+
+## Glucose analysis
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [glukit](https://github.com/alexandre-normand/glukit) (quiet) | Diabetes management app for type 1 users, built on Dexcom glucose readings with behavioural features. | Dexcom | MIT | 19 | 2023-02 |
+| [agata](https://github.com/gcappon/agata) (quiet) | MATLAB toolbox for automated glucose data analysis. | glucose | GPL-3.0 | 12 | 2023-10 |
+| [babelbetes](https://github.com/nudgebg/babelbetes) | Harmonises CGM and insulin-pump time series from public diabetes study datasets. | glucose | unknown | 10 | 2026-11 |
+| [glooko-reader](https://github.com/spamsch/glooko-reader) | Unofficial Python client for Glooko returning Omnipod 5 pump and CGM data. | Omnipod 5, Dexcom | MIT | 9 | 2026-03 |
+| [CGM_Performance_Assessment](https://github.com/IfDTUlm/CGM_Performance_Assessment) | Statistical tools for assessing CGM system accuracy in clinical studies. | glucose | MIT | 8 | 2026-02 |
+| [PlottingCGM](https://github.com/jasonbehrstock/PlottingCGM) (quiet) | Python code that plots Strava routes on a map, coloured by Dexcom CGM glucose values. | Dexcom | GPL-3.0 | 8 | 2018-05 |
+| [openaps-glucosetools](https://github.com/loudnate/openaps-glucosetools) (quiet) | Tools for cleaning and reformatting glucose sensor data in openaps. | glucose | MIT | 6 | 2016-03 |
+| [stanford-tide-dashboard](https://github.com/flaviagiammarino/stanford-tide-dashboard) (quiet) | Plotly Dash dashboard that ranks type 1 patients by CGM data for clinical prioritisation. | glucose | GPL-3.0 | 6 | 2023-11 |
+| [Bayesian-Denoising-CGM](https://github.com/NunzioCamer/Bayesian-Denoising-CGM) (quiet) | Bayesian denoising for coloured, non-stationary noise in CGM time series. | glucose | unknown | 5 | 2023-06 |
+| [dexcom-project](https://github.com/eaquin1/dexcom-project) (quiet) | Web app that graphs Dexcom glucose readings alongside meal carbohydrate counts. | Dexcom | unknown | 5 | 2020-10 |
+| [py_agata](https://github.com/gcappon/py_agata) | Python port of the AGATA glucose analysis toolbox. | glucose | GPL-3.0 | 5 | 2024-12 |
+| [iglu_python](https://github.com/staskh/iglu_python) | Python version of the iglu CGM metrics package. | glucose | GPL-2.0 | 4 | 2025-11 |
+| [insulin-need](https://github.com/isabelladegen/insulin-need) (quiet) | Finds patterns in insulin need in the OpenAPS Data Commons (NeurIPS TS4H 2022 workshop code). | glucose | GPL-3.0 | 4 | 2023-02 |
+| [marjorie](https://github.com/jku-vds-lab/marjorie) (quiet) | Web-based visual exploration of patterns in type 1 diabetes data. | glucose | MIT | 4 | 2024-01 |
+| [glucofm-rs](https://github.com/eugenehp/glucofm-rs) | Rust dual-stream foundation model for continuous glucose monitor data. | glucose | Apache-2.0 | 3 | 2026-09 |
+| [cgm-data-processor](https://github.com/Warren8824/cgm-data-processor) | Python library processing diabetes device exports in SQLite, CSV and XML formats. | glucose | MIT | 2 | 2025-12 |
+| [diametrics-webapp](https://github.com/cafoala/diametrics-webapp) | Dash web app computing glycaemic control metrics from CGM data. | glucose | MIT | 2 | 2026-11 |
+| [glyculator](https://github.com/kpagacz/glyculator) (quiet) | Web tool computing glycaemic variability indices from CGM data. | glucose | unknown | 2 | 2020-08 |
+| [CGDA](https://github.com/EvdVossen/CGDA) (quiet) | Package for processing continuous glucose data. | glucose | unknown | 1 | 2022-01 |
+| [CGMTSA](https://github.com/RyanJ-Shao/CGMTSA) | Time-series analysis package for CGM data. | glucose | MIT | 1 | 2025-07 |
+| [diabetic-utils](https://github.com/marklearst/diabetic-utils) | TypeScript helpers for glucose data: unit conversion, A1C, time in range and similar metrics. | glucose | MIT | 1 | 2026-08 |
+| [CGM-JEPA](https://huggingface.co/CRUISEResearchGroup/CGM-JEPA) | Frozen self-supervised encoder weights for continuous glucose monitor representations. | glucose | MIT |  |  |
+| [cgmanalysis R package](https://doi.org/10.32614/cran.package.cgmanalysis) | R package to clean and analyse continuous glucose monitor data. | glucose | unknown |  |  |
+| [CGManalyzer R package](https://doi.org/10.32614/cran.package.cgmanalyzer) | R package that analyses continuous glucose monitoring data. | glucose | unknown |  |  |
+| [cgmguru](https://cran.r-project.org/package=cgmguru) | R package analysing CGM time series, with GRID-based postprandial peak and hypoglycaemia detection. | CGM | GPL-2.0 |  |  |
+| [cgmguru R package](https://doi.org/10.32614/cran.package.cgmguru) | R package for advanced continuous glucose monitoring analysis with a C++ backend. | glucose | unknown |  |  |
+| [CGMissingDataR](https://cran.r-project.org/package=CGMissingDataR) | R package imputing missing glucose values in repeated CGM recordings. | CGM | GPL-2.0 |  |  |
+| [cgmquantify](https://cran.r-project.org/package=cgmquantify) | Python-style analysis of CGM glucose variability and glycaemic risk measures. | CGM | MIT |  |  |
+| [GlucoFM encoder](https://huggingface.co/eugenehp/glucofm-encoder) | Frozen encoder checkpoints for a dual-stream CGM foundation model, converted for Rust and ONNX. | glucose | MIT |  |  |
+| [GlucoMind-8B-Think](https://huggingface.co/ADreamPen/GlucoMind-8B-Think) | 8B Qwen3 model fine-tuned to write CGM recommendation reports from patient profiles. | glucose | Apache-2.0 |  |  |
+| [gluvarpro](https://cran.r-project.org/package=gluvarpro) | R package computing glucose variability and glycaemic risk measures from CGM data. | CGM | GPL-2.0 |  |  |
+| [gluvarpro R package](https://doi.org/10.32614/cran.package.gluvarpro) | R package computing glucose variability measures from continuous glucose monitoring data. | glucose | unknown |  |  |
+| [GluVue](https://zenodo.org/doi/10.5281/zenodo.23932800) | Clinical decision-support tool that interprets inpatient CGM and glucometer data inside the EHR. | CGM | CC-BY-4.0 |  |  |
+| [iglu R package](https://doi.org/10.32614/cran.package.iglu) | R package for interpreting glucose data from continuous glucose monitors. | glucose | unknown |  |  |
+| [imputeCGM](https://cran.r-project.org/package=imputeCGM) | R package imputing missing glucose values in repeated CGM recordings. | CGM | GPL-2.0 |  |  |
+| [rGV](https://bio.tools/rgv) | Analysis tool for continuous glucose monitor data. | glucose | unknown |  |  |
+| [rGV R package](https://doi.org/10.32614/cran.package.rgv) | R package analysing continuous glucose monitor data for glycaemic variability. | glucose | unknown |  |  |
+
+## Home automation and voice
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [librelink](https://github.com/gillesvs/librelink) | Home Assistant integration that reads FreeStyle Libre glucose from LibreLinkUp. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 75 | 2025-10 |
+| [LibreView-HomeAssistant](https://github.com/PTST/LibreView-HomeAssistant) | Home Assistant integration for LibreView/LibreLinkUp sensor data. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 45 | 2026-07 |
+| [Home-Assistant-Carelink](https://github.com/yo-han/Home-Assistant-Carelink) | Unofficial Home Assistant component for Medtronic CareLink pump and CGM data. | Medtronic MiniMed 780G | MIT | 43 | 2026-12 |
+| [gluco-check](https://github.com/nielsmaerten/gluco-check) (archived) | Google Assistant action that reads glucose from Nightscout. | glucose | MIT | 27 | 2023-10 |
+| [nightscout-assistant](https://github.com/nielsmaerten/nightscout-assistant) (archived) | Nightscout for Google Home and Google Assistant. | glucose | MIT | 26 | 2022-03 |
+| [librelink](https://github.com/dodog/librelink) | Home Assistant LibreLinkUp integration, separately maintained. | FreeStyle Libre 2, FreeStyle Libre 3, FreeStyle Libre | MIT | 24 | 2026-11 |
+| [diabot](https://github.com/discord-diabetes/diabot) | Diabetes-oriented chatbot for Discord servers. | glucose | unknown | 23 | 2026-12 |
+| [homeassistant-sugartv-card](https://github.com/wiltodelta/homeassistant-sugartv-card) | Home Assistant dashboard card showing glucose, trend and last reading from Dexcom, Nightscout or Libre sources. | glucose | MIT | 22 | 2026-12 |
+| [home-assistant-camaps-fx-adapter](https://github.com/Faltenreich/home-assistant-camaps-fx-adapter) | Android app that reads CamAPS FX notifications and sends glucose to Home Assistant. | CamAPS FX | Apache-2.0 | 8 | 2026-03 |
+| [MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) | Unofficial MagicMirror module for Dexcom G6. | Dexcom G6 | MIT | 6 | 2026-12 |
+| [hueglucose](https://github.com/dabear/hueglucose) (quiet) | Changes Philips Hue light colour by glucose level. | glucose | unknown | 5 | 2018-11 |
+| [ioBroker.libre](https://github.com/TA2k/ioBroker.libre) | ioBroker adapter for FreeStyle Libre via LibreLinkUp. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 5 | 2025-10 |
+| [Yandex-Alice-Libre](https://github.com/l1vesgood/Yandex-Alice-Libre) | Yandex Alice voice skill for FreeStyle Libre data (Russian-language). | FreeStyle Libre 2 | MIT | 5 | 2025-08 |
+| [librelinkup](https://github.com/jrsmile/librelinkup) (quiet) | Home Assistant custom integration for LibreLinkUp. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 4 | 2023-12 |
+| [DexcomTasker](https://github.com/mx11de/DexcomTasker) (quiet) | Tasker script that reads the Dexcom G6 app and sends glucose to a watch via WatchMaker. | Dexcom G6 | unknown | 3 | 2020-02 |
+| [GlucoProxBLE](https://github.com/juehv/GlucoProxBLE) (quiet) | Re-broadcasts xDrip glucose as BLE advertisements for nearby devices. | glucose | MIT | 3 | 2020-02 |
+| [ha-nightscout-v3](https://github.com/savek-cc/ha-nightscout-v3) | Home Assistant integration for Nightscout using the v3 API. | glucose | MIT | 3 | 2026-04 |
+| [ha-sugarsense](https://github.com/sugarsense/ha-sugarsense) | Home Assistant sensors fed by the Sugar Sense app for Libre, Dexcom or Nightscout users. | glucose | MIT | 3 | 2026-12 |
+| [medtrum-easyview](https://github.com/sapk/medtrum-easyview) | Unofficial Medtrum EasyView integration for Home Assistant. | Medtrum TouchCare Nano | MIT | 3 | 2026-02 |
+| [dexcom-osc-bridge](https://github.com/james-coder/dexcom-osc-bridge) | Broadcasts Dexcom CGM readings to the VRChat chatbox over OSC. | Dexcom G7 | unknown | 2 | 2026-02 |
+| [glookup-ha-integration](https://github.com/mmxca/glookup-ha-integration) | Read-only Home Assistant integration for Glooko (Omnipod 5 pump data). | Omnipod 5 | MIT | 2 | 2026-10 |
+| [ha-librelinkup](https://github.com/rumpelbaer/ha-librelinkup) | Home Assistant integration for FreeStyle LibreLinkUp data. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 2 | 2026-10 |
+| [ha-nightscout-extended](https://github.com/aperetti/ha-nightscout-extended) | Home Assistant Nightscout integration adding insulin and carbs on board and forecasts. | glucose | MIT | 2 | 2026-11 |
+| [home-assistant-dexcom](https://github.com/juhakankaanpaa/home-assistant-dexcom) (quiet) | Custom Home Assistant integration for Dexcom sensor data. | Dexcom G6, Dexcom G7 | MIT | 2 | 2020-06 |
+| [HueBG](https://github.com/ericmargadonna/HueBG) (quiet) | Ties Philips Hue lights to Dexcom or other CGM readings. | glucose | unknown | 2 | 2022-02 |
+| [librelink-extended-card](https://github.com/dodog/librelink-extended-card) | Home Assistant card for LibreLink with trend arrow, deltas and sensor expiry. | glucose | GPL-3.0 | 2 | 2026-08 |
+| [nocturne-homeassistant](https://github.com/ryceg/nocturne-homeassistant) | Home Assistant integration for the Nocturne diabetes platform. | glucose | unknown | 2 | 2026-12 |
+| [GlucoCraft](https://github.com/Verstreubulator/glucocraft) | Home Assistant integration that shows CGM glucose data as sensors, cards and a PDF report; development use only. | glucose | AGPL-3.0 | 1 | 2026-12 |
+| [NightScout_telegram_bot](https://github.com/NobleTyler/NightScout_telegram_bot) (quiet) | Telegram bot that queries a personal Nightscout site. | glucose | unknown | 1 | 2022-11 |
+| [alexa-blood-glucose](https://github.com/Nightscou2018/alexa-blood-glucose) (quiet) | Alexa skill and Lambda function reading glucose and trend from Nightscout. | glucose | Apache-2.0 | 0 | 2018-08 |
+| [glucose-checker](https://github.com/TheSminx/glucose-checker) | Unofficial Alexa skill reading FreeStyle Libre glucose. | FreeStyle Libre 2 | unknown | 0 | 2026-04 |
+| [ha-xdrip-local](https://github.com/mwinterstorm/ha-xdrip-local) | Home Assistant component reading xDrip+ directly from an Android phone on the local network. | glucose | unknown | 0 | 2026-11 |
+| [loop-homeassistant](https://github.com/Camji55/loop-homeassistant) | Home Assistant integration for Loop showing live glucose, insulin on board and pump status via webhook. | glucose | MIT | 0 | 2026-07 |
+| [lovelace-t1d-diabetes-card](https://github.com/Atlas-Night-Out/lovelace-t1d-diabetes-card) | Home Assistant Lovelace card for T1D data. | glucose | unknown | 0 | 2026-07 |
+| [xDrip-SMS-bridge](https://github.com/amangasas/xDrip-SMS-bridge) | Sends xDrip glucose values to a phone number by SMS. | glucose | MIT | 0 | 2026-08 |
+| [Home Assistant Dexcom integration](https://www.home-assistant.io/integrations/dexcom) | Home Assistant core integration that reads glucose from Dexcom Share. | Dexcom G6, Dexcom G7 | Apache-2.0 |  |  |
+| [Home Assistant Nightscout integration](https://www.home-assistant.io/integrations/nightscout) | Home Assistant core integration that reads glucose and status from a Nightscout site. | glucose | Apache-2.0 |  |  |
 
 ## Pump drivers and protocols
 
@@ -144,46 +315,78 @@ The open continuous-glucose and insulin stack.
 | [OmniKit](https://github.com/LoopKit/OmniKit) | Loop pump manager for Omnipod Eros pods via RileyLink. | Omnipod Eros | unknown | 1 | 2026-05 |
 | [nrf52_rileylink](https://github.com/ps2/nrf52_rileylink) (quiet) | Setup notes for an nRF52-based RileyLink. | RileyLink | unknown | 0 | 2021-01 |
 
-## Home automation and voice
+## Nightscout uploaders and bridges
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
-| [librelink](https://github.com/gillesvs/librelink) | Home Assistant integration that reads FreeStyle Libre glucose from LibreLinkUp. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 75 | 2025-10 |
-| [LibreView-HomeAssistant](https://github.com/PTST/LibreView-HomeAssistant) | Home Assistant integration for LibreView/LibreLinkUp sensor data. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 45 | 2026-07 |
-| [Home-Assistant-Carelink](https://github.com/yo-han/Home-Assistant-Carelink) | Unofficial Home Assistant component for Medtronic CareLink pump and CGM data. | Medtronic MiniMed 780G | MIT | 43 | 2026-12 |
-| [gluco-check](https://github.com/nielsmaerten/gluco-check) (archived) | Google Assistant action that reads glucose from Nightscout. | glucose | MIT | 27 | 2023-10 |
-| [nightscout-assistant](https://github.com/nielsmaerten/nightscout-assistant) (archived) | Nightscout for Google Home and Google Assistant. | glucose | MIT | 26 | 2022-03 |
-| [librelink](https://github.com/dodog/librelink) | Home Assistant LibreLinkUp integration, separately maintained. | FreeStyle Libre 2, FreeStyle Libre 3, FreeStyle Libre | MIT | 24 | 2026-11 |
-| [diabot](https://github.com/discord-diabetes/diabot) | Diabetes-oriented chatbot for Discord servers. | glucose | unknown | 23 | 2026-12 |
-| [homeassistant-sugartv-card](https://github.com/wiltodelta/homeassistant-sugartv-card) | Home Assistant dashboard card showing glucose, trend and last reading from Dexcom, Nightscout or Libre sources. | glucose | MIT | 22 | 2026-12 |
-| [home-assistant-camaps-fx-adapter](https://github.com/Faltenreich/home-assistant-camaps-fx-adapter) | Android app that reads CamAPS FX notifications and sends glucose to Home Assistant. | CamAPS FX | Apache-2.0 | 8 | 2026-03 |
-| [MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) | Unofficial MagicMirror module for Dexcom G6. | Dexcom G6 | MIT | 6 | 2026-12 |
-| [hueglucose](https://github.com/dabear/hueglucose) (quiet) | Changes Philips Hue light colour by glucose level. | glucose | unknown | 5 | 2018-11 |
-| [ioBroker.libre](https://github.com/TA2k/ioBroker.libre) | ioBroker adapter for FreeStyle Libre via LibreLinkUp. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 5 | 2025-10 |
-| [Yandex-Alice-Libre](https://github.com/l1vesgood/Yandex-Alice-Libre) | Yandex Alice voice skill for FreeStyle Libre data (Russian-language). | FreeStyle Libre 2 | MIT | 5 | 2025-08 |
-| [librelinkup](https://github.com/jrsmile/librelinkup) (quiet) | Home Assistant custom integration for LibreLinkUp. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 4 | 2023-12 |
-| [DexcomTasker](https://github.com/mx11de/DexcomTasker) (quiet) | Tasker script that reads the Dexcom G6 app and sends glucose to a watch via WatchMaker. | Dexcom G6 | unknown | 3 | 2020-02 |
-| [GlucoProxBLE](https://github.com/juehv/GlucoProxBLE) (quiet) | Re-broadcasts xDrip glucose as BLE advertisements for nearby devices. | glucose | MIT | 3 | 2020-02 |
-| [ha-nightscout-v3](https://github.com/savek-cc/ha-nightscout-v3) | Home Assistant integration for Nightscout using the v3 API. | glucose | MIT | 3 | 2026-04 |
-| [ha-sugarsense](https://github.com/sugarsense/ha-sugarsense) | Home Assistant sensors fed by the Sugar Sense app for Libre, Dexcom or Nightscout users. | glucose | MIT | 3 | 2026-12 |
-| [medtrum-easyview](https://github.com/sapk/medtrum-easyview) | Unofficial Medtrum EasyView integration for Home Assistant. | Medtrum TouchCare Nano | MIT | 3 | 2026-02 |
-| [dexcom-osc-bridge](https://github.com/james-coder/dexcom-osc-bridge) | Broadcasts Dexcom CGM readings to the VRChat chatbox over OSC. | Dexcom G7 | unknown | 2 | 2026-02 |
-| [glookup-ha-integration](https://github.com/mmxca/glookup-ha-integration) | Read-only Home Assistant integration for Glooko (Omnipod 5 pump data). | Omnipod 5 | MIT | 2 | 2026-10 |
-| [ha-librelinkup](https://github.com/rumpelbaer/ha-librelinkup) | Home Assistant integration for FreeStyle LibreLinkUp data. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 2 | 2026-10 |
-| [ha-nightscout-extended](https://github.com/aperetti/ha-nightscout-extended) | Home Assistant Nightscout integration adding insulin and carbs on board and forecasts. | glucose | MIT | 2 | 2026-11 |
-| [home-assistant-dexcom](https://github.com/juhakankaanpaa/home-assistant-dexcom) (quiet) | Custom Home Assistant integration for Dexcom sensor data. | Dexcom G6, Dexcom G7 | MIT | 2 | 2020-06 |
-| [HueBG](https://github.com/ericmargadonna/HueBG) (quiet) | Ties Philips Hue lights to Dexcom or other CGM readings. | glucose | unknown | 2 | 2022-02 |
-| [librelink-extended-card](https://github.com/dodog/librelink-extended-card) | Home Assistant card for LibreLink with trend arrow, deltas and sensor expiry. | glucose | GPL-3.0 | 2 | 2026-08 |
-| [nocturne-homeassistant](https://github.com/ryceg/nocturne-homeassistant) | Home Assistant integration for the Nocturne diabetes platform. | glucose | unknown | 2 | 2026-12 |
-| [NightScout_telegram_bot](https://github.com/NobleTyler/NightScout_telegram_bot) (quiet) | Telegram bot that queries a personal Nightscout site. | glucose | unknown | 1 | 2022-11 |
-| [alexa-blood-glucose](https://github.com/Nightscou2018/alexa-blood-glucose) (quiet) | Alexa skill and Lambda function reading glucose and trend from Nightscout. | glucose | Apache-2.0 | 0 | 2018-08 |
-| [glucose-checker](https://github.com/TheSminx/glucose-checker) | Unofficial Alexa skill reading FreeStyle Libre glucose. | FreeStyle Libre 2 | unknown | 0 | 2026-04 |
-| [ha-xdrip-local](https://github.com/mwinterstorm/ha-xdrip-local) | Home Assistant component reading xDrip+ directly from an Android phone on the local network. | glucose | unknown | 0 | 2026-11 |
-| [loop-homeassistant](https://github.com/Camji55/loop-homeassistant) | Home Assistant integration for Loop showing live glucose, insulin on board and pump status via webhook. | glucose | MIT | 0 | 2026-07 |
-| [lovelace-t1d-diabetes-card](https://github.com/Atlas-Night-Out/lovelace-t1d-diabetes-card) | Home Assistant Lovelace card for T1D data. | glucose | unknown | 0 | 2026-07 |
-| [xDrip-SMS-bridge](https://github.com/amangasas/xDrip-SMS-bridge) | Sends xDrip glucose values to a phone number by SMS. | glucose | MIT | 0 | 2026-08 |
-| [Home Assistant Dexcom integration](https://www.home-assistant.io/integrations/dexcom) | Home Assistant core integration that reads glucose from Dexcom Share. | Dexcom G6, Dexcom G7 | Apache-2.0 |  |  |
-| [Home Assistant Nightscout integration](https://www.home-assistant.io/integrations/nightscout) | Home Assistant core integration that reads glucose and status from a Nightscout site. | glucose | Apache-2.0 |  |  |
+| [nightscout-librelink-up](https://github.com/timoschlueter/nightscout-librelink-up) | Script that polls LibreLinkUp, Abbott's follower cloud, and uploads FreeStyle Libre readings to Nightscout. | FreeStyle Libre 2, FreeStyle Libre 3, FreeStyle Libre | MIT | 300 | 2026-03 |
+| [600SeriesAndroidUploader](https://github.com/pazaan/600SeriesAndroidUploader) (archived) | Android app that reads a Medtronic 600-series pump and its CGM through a Contour Next Link USB stick and uploads to Nightscout. | Medtronic MiniMed 600-series, Medtronic 600 series | MIT | 190 | 2022-05 |
+| [tconnectsync](https://github.com/jwoglom/tconnectsync) | Syncs Tandem t:slim X2 and Mobi pump history, CGM readings and boluses from Tandem Source into Nightscout. | Tandem t:slim X2, Tandem Mobi | MIT | 186 | 2026-11 |
+| [share2nightscout-bridge](https://github.com/nightscout/share2nightscout-bridge) | Older bridge that copies Dexcom Share readings into Nightscout; the Nightscout docs now point to nightscout-connect instead. | Dexcom G6, Dexcom G7 | unknown | 95 | 2026-03 |
+| [Nightscout Android uploader](https://github.com/nightscout/android-uploader) (quiet) | Android uploader that sends CGM glucose data to a Nightscout site. | glucose | GPL-3.0 | 65 | 2018-03 |
+| [minimed-connect-to-nightscout](https://github.com/nightscout/minimed-connect-to-nightscout) | Copies Medtronic CareLink Connect pump and Guardian sensor data into Nightscout. | Medtronic MiniMed 600-series, Medtronic MiniMed 780G | MIT | 55 | 2026-03 |
+| [MedtronicUploader](https://github.com/arbox0/MedtronicUploader) (quiet) | Early Android uploader that read Medtronic pumps and Enlite sensors and sent the data to Nightscout. | Medtronic MiniMed | GPL-2.0 | 35 | 2019-05 |
+| [nightscout-to-libreview](https://github.com/creepymonster/nightscout-to-libreview) (quiet) | Transfers Nightscout data to LibreView so clinicians who use LibreView can see it. | glucose | unknown | 33 | 2023-02 |
+| [NightscoutLoader](https://github.com/gh-davidr/NightscoutLoader) (quiet) | Java app that synchronises meter and pump data with Nightscout and edits notes in bulk. | glucose | unknown | 33 | 2022-01 |
+| [Esel](https://github.com/BernhardRo/Esel) | Android app that reads the Eversense app's data and passes it to xDrip+ or AndroidAPS. | Eversense | unknown | 32 | 2026-11 |
+| [carelink-bridge](https://github.com/domien-f/carelink-bridge) | Sends Medtronic CareLink pump and CGM data to Nightscout by acting as the CareLink mobile app. | Medtronic MiniMed 780G | MIT | 24 | 2026-10 |
+| [diasend-nightscout-bridge](https://github.com/burnedikt/diasend-nightscout-bridge) (archived) | Copies glucose, insulin and carb data from Diasend/Glooko into Nightscout, used by CamAPS FX users. | glucose | MIT | 19 | 2023-05 |
+| [Nightscout Chrome uploader](https://github.com/nightscout/chrome-uploader) (quiet) | Downloads Dexcom CGM data, pushes it to a MongoLab database and runs reports on it. | Dexcom | GPL-2.0 | 17 | 2015-01 |
+| [TidepoolToNightScoutSync](https://github.com/skalahonza/TidepoolToNightScoutSync) | Syncs boluses and carbs from Tidepool to Nightscout. | glucose | unknown | 15 | 2024-12 |
+| [ottai-nightscout-uploader](https://github.com/pmakhotkin/ottai-nightscout-uploader) | Uploads glucose from Ottai or Syai follower accounts to Nightscout (Russian-language). | Ottai, Syai Ultra X1 | unknown | 12 | 2026-04 |
+| [go-nsexporter-libreview](https://github.com/blutz1982/go-nsexporter-libreview) | Go tool that exports Nightscout data to LibreView. | glucose | unknown | 11 | 2025-01 |
+| [Companion_FX](https://github.com/SandraK82/Companion_FX) | Companion app for the CamAPS FX closed loop that uploads its data to Nightscout. | CamAPS FX | MIT | 9 | 2026-01 |
+| [dm2nsc](https://github.com/jwoglom/dm2nsc) | Script that uploads Diabetes:M app data to Nightscout. | glucose | unknown | 8 | 2025-02 |
+| [nightscout-sisensingcgm-uploader](https://github.com/ImLovinIt/nightscout-sisensingcgm-uploader) | Python uploader that periodically copies Sibionics (Sisensing) CGM readings to Nightscout. | Sibionics GS1 | MIT | 8 | 2026-08 |
+| [Libre2Link-Nightscout](https://github.com/steve8x8/Libre2Link-Nightscout) (quiet) | Extracts Libre 2 scan data from the LibreLink app database and uploads it to Nightscout. | FreeStyle Libre 2 | GPL-3.0 | 5 | 2022-08 |
+| [glooko2nightscout-bridge](https://github.com/jpollock/glooko2nightscout-bridge) (quiet) | Bridge that syncs Glooko data into Nightscout, modelled on the Dexcom Share bridge. | glucose | MIT | 4 | 2018-06 |
+| [google-fit-into-nightscout-importer](https://github.com/diabetesdt1/google-fit-into-nightscout-importer) (quiet) | Imports Google Fit activity exports (TCX from Takeout) into Nightscout. | activity, glucose | unknown | 4 | 2018-07 |
+| [600SeriesWindowsUploader](https://github.com/increddibelly/600SeriesWindowsUploader) | Windows uploader that sends Medtronic 640G/670G pump and Guardian 3 data to Nightscout from a PC. | Medtronic MiniMed 600-series, Medtronic Guardian 3 | unknown | 3 | 2026-04 |
+| [carelink-cumulus-bridge](https://github.com/CarlosJPV/carelink-cumulus-bridge) | Gets glucose from the Abbott-made Medtronic Instinct sensor and MiniMed Go app into xDrip+ and Nightscout via the newer CareLink Cumulus API. | Medtronic Instinct, Medtronic | MIT | 3 | 2026-08 |
+| [dexcom-follower-to-nightscout-bridge](https://github.com/DiaKEM/dexcom-follower-to-nightscout-bridge) (quiet) | Real-time bridge from Dexcom's sharing service to Nightscout. | Dexcom G6, Dexcom G7 | MIT | 3 | 2023-02 |
+| [gmns-bridge](https://github.com/yaronkhazai/gmns-bridge) (quiet) | Bridge that moves GlucoMen Day CGM data from GlucoLog Web to Nightscout via AWS. | GlucoMen Day | unknown | 3 | 2023-07 |
+| [hedwig](https://github.com/blueship581/hedwig) | Gateway that relays glucose data from CGM vendors to Nightscout (Chinese-language). | glucose | unknown | 3 | 2026-11 |
+| [nightscout-easyview](https://github.com/nl-ruud/nightscout-easyview) (archived) | Python uploader that copies Medtrum EasyView data into Nightscout. | Medtrum TouchCare Nano | GPL-3.0 | 3 | 2025-11 |
+| [glooko-nightscout-eu](https://github.com/itconor/glooko-nightscout-eu) | Syncs carbs and insulin from European Glooko accounts into Nightscout. | glucose | MIT | 2 | 2026-06 |
+| [sisensing-nightscout-uploader](https://github.com/Lewis5920/sisensing-nightscout-uploader) | Uploads Sisensing family-share glucose data to Nightscout, with Docker deployment (Chinese-language). | Sibionics GS1, Sibionics GS3 | unknown | 1 | 2026-10 |
+| [sugarmate2nightscout](https://github.com/Josef-A/sugarmate2nightscout) (quiet) | Feeds Nightscout with glucose readings fetched from Sugarmate. | glucose | AGPL-3.0 | 1 | 2020-04 |
+| [nightscout-alphatrak-uploader](https://github.com/ImLovinIt/nightscout-alphatrak-uploader) | Uploads AlphaTrak pet glucose data to Nightscout. | AlphaTrak | MIT | 0 | 2026-08 |
+| [Nightscout Data Transfer](https://www.openhumans.org/activity/nightscout-data-transfer) | Open source tool that uploads an individual Nightscout database's data to Open Humans. | glucose | unknown |  |  |
+
+## Automated insulin delivery
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Loop](https://github.com/LoopKit/Loop) | Loop: iOS automated insulin delivery app built on LoopKit. | Omnipod DASH, Omnipod Eros, Medtronic MiniMed 5xx/7xx | unknown | 1.8k | 2026-12 |
+| [AndroidAPS](https://github.com/nightscout/AndroidAPS) | AndroidAPS: Android closed-loop app running the OpenAPS algorithm with drivers for many pumps and CGM inputs. | Omnipod DASH, DanaRS, Medtrum TouchCare Nano, Accu-Chek Insight | AGPL-3.0 | 1.3k | 2026-12 |
+| [oref0](https://github.com/openaps/oref0) | oref0/oref1: the OpenAPS reference dosing algorithm and tools, reused by AndroidAPS, Trio and iAPS. | glucose | MIT | 489 | 2026-12 |
+| [openaps](https://github.com/openaps/openaps) | Original OpenAPS toolkit for building a DIY closed loop on a small computer; deprecated in favour of oref0 setup. | glucose | MIT | 478 | 2026-11 |
+| [Trio](https://github.com/nightscout/Trio) | Trio: iOS automated insulin delivery app using the OpenAPS algorithm with adaptations. | Omnipod DASH, Dana-i | MIT | 440 | 2026-12 |
+| [LoopKit](https://github.com/LoopKit/LoopKit) | Set of iOS frameworks for building closed-loop insulin delivery apps. | glucose | MIT | 425 | 2026-12 |
+| [LoopWorkspace](https://github.com/LoopKit/LoopWorkspace) | Workspace that assembles Loop and its plugins for building from source or GitHub Actions. | glucose | unknown | 321 | 2026-12 |
+| [iAPS](https://github.com/Artificial-Pancreas/iAPS) | iAPS: iOS closed-loop app based on the OpenAPS algorithm. | glucose | MIT | 256 | 2026-12 |
+| [freeaps](https://github.com/ivalkou/freeaps) | FreeAPS X: iOS closed-loop app based on OpenAPS, ancestor of iAPS and Trio. | glucose | MIT | 173 | 2026-02 |
+| [HAPP](https://github.com/timomer/HAPP) (quiet) | Hackabetes Artificial Pancreas Project, an early Android closed loop. | glucose | GPL-3.0 | 87 | 2018-01 |
+| [autoISF](https://github.com/ga-zelle/autoISF) | autoISF extensions to AndroidAPS that adapt insulin sensitivity to glucose behaviour. | glucose | unknown | 66 | 2026-08 |
+| [Loop](https://github.com/tidepool-org/Loop) | Tidepool's copy of Loop, the base of its regulator-cleared Tidepool Loop. | glucose | unknown | 44 | 2026-12 |
+| [infinity_aps](https://github.com/infinity-aps/infinity_aps) (quiet) | oref0-compatible closed loop built on Elixir and Nerves. | glucose | unknown | 26 | 2018-05 |
+| [trio-oref](https://github.com/nightscout/trio-oref) | Trio's version of the oref dosing algorithm. | glucose | MIT | 14 | 2025-11 |
+| [PyLoopKit](https://github.com/tidepool-org/PyLoopKit) | Python port of LoopKit's algorithm tools. | glucose | BSD-2-Clause | 11 | 2024-12 |
+| [Compact-APS](https://github.com/andrew-warrington/Compact-APS) (quiet) | Compact hardware configuration for an OpenAPS rig. | glucose | unknown | 10 | 2016-03 |
+| [Roundtrip](https://github.com/TC2013/Roundtrip) (quiet) | OpenAPS implementation on Android. | glucose | unknown | 10 | 2015-11 |
+| [ZeroAPS](https://github.com/idoodler/ZeroAPS) (quiet) | Compact OpenAPS loop on a Raspberry Pi Zero. | glucose | unknown | 8 | 2017-12 |
+| [lnl-scripts](https://github.com/loopandlearn/lnl-scripts) | Loop and Learn build and helper scripts for Loop and related apps. | glucose | unknown | 7 | 2026-12 |
+| [customization](https://github.com/loopandlearn/customization) | Patches applied to LoopWorkspace for user customisations. | glucose | unknown | 6 | 2026-12 |
+| [insuBox](https://github.com/jbr7rr/insuBox) | DIY loop system packed into a small box. | glucose | GPL-3.0 | 6 | 2026-12 |
+| [AAPS-SMS](https://github.com/painbrain81/AAPS-SMS) | Android app for remote-controlling AndroidAPS via SMS commands. | glucose | unknown | 5 | 2025-12 |
+| [GlookoServiceKit](https://github.com/nightscout/GlookoServiceKit) | LoopKit service plugin that uploads Trio or Loop data to Glooko, reverse-engineered from Glooko's apps. | glucose | MIT | 2 | 2026-12 |
+| [loop-battery-bypass](https://github.com/p5nbTgip0r/loop-battery-bypass) (quiet) | Magisk module disabling battery optimisation for xDrip+ and AndroidAPS. | glucose | unknown | 2 | 2019-09 |
+| [LoopAlgorithm](https://github.com/LoopKit/LoopAlgorithm) | Swift package implementing the Loop dosing algorithm on its own. | glucose | unknown | 2 | 2026-12 |
+| [openaps-contrib](https://github.com/openaps/openaps-contrib) | Plugins and third-party extensions for openaps. | glucose | MIT | 2 | 2026-11 |
+| [trio-algorithm-validator](https://github.com/nightscout/trio-algorithm-validator) | Test suite that backtests changes to Trio's dosing algorithm. | glucose | MIT | 2 | 2026-08 |
+| [aaps-push-relay](https://github.com/nightscout/aaps-push-relay) | Push relay server for AndroidAPS. | glucose | AGPL-3.0 | 0 | 2026-10 |
+| [LeanAID](https://github.com/Beneficial-AI-Foundation/LeanAID) | Lean 4 translation of the oref0 dosing algorithm for formal verification. | glucose | MIT | 0 | 2026-12 |
+| [AndroidAPS Uploader](https://www.openhumans.org/activity/androidaps-uploader) | Uploads diabetes pump and CGM data from inside the AndroidAPS app to Open Humans. | glucose | unknown |  |  |
 
 ## Hardware glucose displays
 
@@ -219,75 +422,6 @@ The open continuous-glucose and insulin stack.
 | [awtrix-bridge](https://github.com/DiaKEM/awtrix-bridge) | Sends glucose data to AWTRIX 3 pixel clocks over MQTT. | glucose | MIT | 0 | 2026-07 |
 | [circuitpython-led-nightscout](https://github.com/nahog/circuitpython-led-nightscout) (quiet) | CircuitPython project that shows Nightscout glucose on LEDs. | glucose | MIT | 0 | 2023-11 |
 | [M5Stack_xDripMon](https://github.com/psonnera/M5Stack_xDripMon) | M5Stack monitor that receives glucose from xDrip and xDrip4iOS over Bluetooth. | glucose | GPL-3.0 | 0 | 2026-08 |
-
-## Nightscout uploaders and bridges
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [nightscout-librelink-up](https://github.com/timoschlueter/nightscout-librelink-up) | Script that polls LibreLinkUp, Abbott's follower cloud, and uploads FreeStyle Libre readings to Nightscout. | FreeStyle Libre 2, FreeStyle Libre 3, FreeStyle Libre | MIT | 300 | 2026-03 |
-| [600SeriesAndroidUploader](https://github.com/pazaan/600SeriesAndroidUploader) (archived) | Android app that reads a Medtronic 600-series pump and its CGM through a Contour Next Link USB stick and uploads to Nightscout. | Medtronic MiniMed 600-series, Medtronic 600 series | MIT | 190 | 2022-05 |
-| [tconnectsync](https://github.com/jwoglom/tconnectsync) | Syncs Tandem t:slim X2 and Mobi pump history, CGM readings and boluses from Tandem Source into Nightscout. | Tandem t:slim X2, Tandem Mobi | MIT | 186 | 2026-11 |
-| [share2nightscout-bridge](https://github.com/nightscout/share2nightscout-bridge) | Older bridge that copies Dexcom Share readings into Nightscout; the Nightscout docs now point to nightscout-connect instead. | Dexcom G6, Dexcom G7 | unknown | 95 | 2026-03 |
-| [minimed-connect-to-nightscout](https://github.com/nightscout/minimed-connect-to-nightscout) | Copies Medtronic CareLink Connect pump and Guardian sensor data into Nightscout. | Medtronic MiniMed 600-series, Medtronic MiniMed 780G | MIT | 55 | 2026-03 |
-| [MedtronicUploader](https://github.com/arbox0/MedtronicUploader) (quiet) | Early Android uploader that read Medtronic pumps and Enlite sensors and sent the data to Nightscout. | Medtronic MiniMed | GPL-2.0 | 35 | 2019-05 |
-| [nightscout-to-libreview](https://github.com/creepymonster/nightscout-to-libreview) (quiet) | Transfers Nightscout data to LibreView so clinicians who use LibreView can see it. | glucose | unknown | 33 | 2023-02 |
-| [NightscoutLoader](https://github.com/gh-davidr/NightscoutLoader) (quiet) | Java app that synchronises meter and pump data with Nightscout and edits notes in bulk. | glucose | unknown | 33 | 2022-01 |
-| [Esel](https://github.com/BernhardRo/Esel) | Android app that reads the Eversense app's data and passes it to xDrip+ or AndroidAPS. | Eversense | unknown | 32 | 2026-11 |
-| [carelink-bridge](https://github.com/domien-f/carelink-bridge) | Sends Medtronic CareLink pump and CGM data to Nightscout by acting as the CareLink mobile app. | Medtronic MiniMed 780G | MIT | 24 | 2026-10 |
-| [diasend-nightscout-bridge](https://github.com/burnedikt/diasend-nightscout-bridge) (archived) | Copies glucose, insulin and carb data from Diasend/Glooko into Nightscout, used by CamAPS FX users. | glucose | MIT | 19 | 2023-05 |
-| [TidepoolToNightScoutSync](https://github.com/skalahonza/TidepoolToNightScoutSync) | Syncs boluses and carbs from Tidepool to Nightscout. | glucose | unknown | 15 | 2024-12 |
-| [ottai-nightscout-uploader](https://github.com/pmakhotkin/ottai-nightscout-uploader) | Uploads glucose from Ottai or Syai follower accounts to Nightscout (Russian-language). | Ottai, Syai Ultra X1 | unknown | 12 | 2026-04 |
-| [go-nsexporter-libreview](https://github.com/blutz1982/go-nsexporter-libreview) | Go tool that exports Nightscout data to LibreView. | glucose | unknown | 11 | 2025-01 |
-| [Companion_FX](https://github.com/SandraK82/Companion_FX) | Companion app for the CamAPS FX closed loop that uploads its data to Nightscout. | CamAPS FX | MIT | 9 | 2026-01 |
-| [dm2nsc](https://github.com/jwoglom/dm2nsc) | Script that uploads Diabetes:M app data to Nightscout. | glucose | unknown | 8 | 2025-02 |
-| [nightscout-sisensingcgm-uploader](https://github.com/ImLovinIt/nightscout-sisensingcgm-uploader) | Python uploader that periodically copies Sibionics (Sisensing) CGM readings to Nightscout. | Sibionics GS1 | MIT | 8 | 2026-08 |
-| [Libre2Link-Nightscout](https://github.com/steve8x8/Libre2Link-Nightscout) (quiet) | Extracts Libre 2 scan data from the LibreLink app database and uploads it to Nightscout. | FreeStyle Libre 2 | GPL-3.0 | 5 | 2022-08 |
-| [glooko2nightscout-bridge](https://github.com/jpollock/glooko2nightscout-bridge) (quiet) | Bridge that syncs Glooko data into Nightscout, modelled on the Dexcom Share bridge. | glucose | MIT | 4 | 2018-06 |
-| [google-fit-into-nightscout-importer](https://github.com/diabetesdt1/google-fit-into-nightscout-importer) (quiet) | Imports Google Fit activity exports (TCX from Takeout) into Nightscout. | activity, glucose | unknown | 4 | 2018-07 |
-| [600SeriesWindowsUploader](https://github.com/increddibelly/600SeriesWindowsUploader) | Windows uploader that sends Medtronic 640G/670G pump and Guardian 3 data to Nightscout from a PC. | Medtronic MiniMed 600-series, Medtronic Guardian 3 | unknown | 3 | 2026-04 |
-| [carelink-cumulus-bridge](https://github.com/CarlosJPV/carelink-cumulus-bridge) | Gets glucose from the Abbott-made Medtronic Instinct sensor and MiniMed Go app into xDrip+ and Nightscout via the newer CareLink Cumulus API. | Medtronic Instinct, Medtronic | MIT | 3 | 2026-08 |
-| [dexcom-follower-to-nightscout-bridge](https://github.com/DiaKEM/dexcom-follower-to-nightscout-bridge) (quiet) | Real-time bridge from Dexcom's sharing service to Nightscout. | Dexcom G6, Dexcom G7 | MIT | 3 | 2023-02 |
-| [gmns-bridge](https://github.com/yaronkhazai/gmns-bridge) (quiet) | Bridge that moves GlucoMen Day CGM data from GlucoLog Web to Nightscout via AWS. | GlucoMen Day | unknown | 3 | 2023-07 |
-| [hedwig](https://github.com/blueship581/hedwig) | Gateway that relays glucose data from CGM vendors to Nightscout (Chinese-language). | glucose | unknown | 3 | 2026-11 |
-| [nightscout-easyview](https://github.com/nl-ruud/nightscout-easyview) (archived) | Python uploader that copies Medtrum EasyView data into Nightscout. | Medtrum TouchCare Nano | GPL-3.0 | 3 | 2025-11 |
-| [glooko-nightscout-eu](https://github.com/itconor/glooko-nightscout-eu) | Syncs carbs and insulin from European Glooko accounts into Nightscout. | glucose | MIT | 2 | 2026-06 |
-| [sisensing-nightscout-uploader](https://github.com/Lewis5920/sisensing-nightscout-uploader) | Uploads Sisensing family-share glucose data to Nightscout, with Docker deployment (Chinese-language). | Sibionics GS1, Sibionics GS3 | unknown | 1 | 2026-10 |
-| [sugarmate2nightscout](https://github.com/Josef-A/sugarmate2nightscout) (quiet) | Feeds Nightscout with glucose readings fetched from Sugarmate. | glucose | AGPL-3.0 | 1 | 2020-04 |
-| [nightscout-alphatrak-uploader](https://github.com/ImLovinIt/nightscout-alphatrak-uploader) | Uploads AlphaTrak pet glucose data to Nightscout. | AlphaTrak | MIT | 0 | 2026-08 |
-
-## Automated insulin delivery
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [Loop](https://github.com/LoopKit/Loop) | Loop: iOS automated insulin delivery app built on LoopKit. | Omnipod DASH, Omnipod Eros, Medtronic MiniMed 5xx/7xx | unknown | 1.8k | 2026-12 |
-| [AndroidAPS](https://github.com/nightscout/AndroidAPS) | AndroidAPS: Android closed-loop app running the OpenAPS algorithm with drivers for many pumps and CGM inputs. | Omnipod DASH, DanaRS, Medtrum TouchCare Nano, Accu-Chek Insight | AGPL-3.0 | 1.3k | 2026-12 |
-| [oref0](https://github.com/openaps/oref0) | oref0/oref1: the OpenAPS reference dosing algorithm and tools, reused by AndroidAPS, Trio and iAPS. | glucose | MIT | 489 | 2026-12 |
-| [openaps](https://github.com/openaps/openaps) | Original OpenAPS toolkit for building a DIY closed loop on a small computer; deprecated in favour of oref0 setup. | glucose | MIT | 478 | 2026-11 |
-| [Trio](https://github.com/nightscout/Trio) | Trio: iOS automated insulin delivery app using the OpenAPS algorithm with adaptations. | Omnipod DASH, Dana-i | MIT | 440 | 2026-12 |
-| [LoopKit](https://github.com/LoopKit/LoopKit) | Set of iOS frameworks for building closed-loop insulin delivery apps. | glucose | MIT | 425 | 2026-12 |
-| [LoopWorkspace](https://github.com/LoopKit/LoopWorkspace) | Workspace that assembles Loop and its plugins for building from source or GitHub Actions. | glucose | unknown | 321 | 2026-12 |
-| [iAPS](https://github.com/Artificial-Pancreas/iAPS) | iAPS: iOS closed-loop app based on the OpenAPS algorithm. | glucose | MIT | 256 | 2026-12 |
-| [freeaps](https://github.com/ivalkou/freeaps) | FreeAPS X: iOS closed-loop app based on OpenAPS, ancestor of iAPS and Trio. | glucose | MIT | 173 | 2026-02 |
-| [HAPP](https://github.com/timomer/HAPP) (quiet) | Hackabetes Artificial Pancreas Project, an early Android closed loop. | glucose | GPL-3.0 | 87 | 2018-01 |
-| [autoISF](https://github.com/ga-zelle/autoISF) | autoISF extensions to AndroidAPS that adapt insulin sensitivity to glucose behaviour. | glucose | unknown | 66 | 2026-08 |
-| [Loop](https://github.com/tidepool-org/Loop) | Tidepool's copy of Loop, the base of its regulator-cleared Tidepool Loop. | glucose | unknown | 44 | 2026-12 |
-| [infinity_aps](https://github.com/infinity-aps/infinity_aps) (quiet) | oref0-compatible closed loop built on Elixir and Nerves. | glucose | unknown | 26 | 2018-05 |
-| [trio-oref](https://github.com/nightscout/trio-oref) | Trio's version of the oref dosing algorithm. | glucose | MIT | 14 | 2025-11 |
-| [PyLoopKit](https://github.com/tidepool-org/PyLoopKit) | Python port of LoopKit's algorithm tools. | glucose | BSD-2-Clause | 11 | 2024-12 |
-| [Compact-APS](https://github.com/andrew-warrington/Compact-APS) (quiet) | Compact hardware configuration for an OpenAPS rig. | glucose | unknown | 10 | 2016-03 |
-| [Roundtrip](https://github.com/TC2013/Roundtrip) (quiet) | OpenAPS implementation on Android. | glucose | unknown | 10 | 2015-11 |
-| [ZeroAPS](https://github.com/idoodler/ZeroAPS) (quiet) | Compact OpenAPS loop on a Raspberry Pi Zero. | glucose | unknown | 8 | 2017-12 |
-| [lnl-scripts](https://github.com/loopandlearn/lnl-scripts) | Loop and Learn build and helper scripts for Loop and related apps. | glucose | unknown | 7 | 2026-12 |
-| [customization](https://github.com/loopandlearn/customization) | Patches applied to LoopWorkspace for user customisations. | glucose | unknown | 6 | 2026-12 |
-| [insuBox](https://github.com/jbr7rr/insuBox) | DIY loop system packed into a small box. | glucose | GPL-3.0 | 6 | 2026-12 |
-| [AAPS-SMS](https://github.com/painbrain81/AAPS-SMS) | Android app for remote-controlling AndroidAPS via SMS commands. | glucose | unknown | 5 | 2025-12 |
-| [GlookoServiceKit](https://github.com/nightscout/GlookoServiceKit) | LoopKit service plugin that uploads Trio or Loop data to Glooko, reverse-engineered from Glooko's apps. | glucose | MIT | 2 | 2026-12 |
-| [loop-battery-bypass](https://github.com/p5nbTgip0r/loop-battery-bypass) (quiet) | Magisk module disabling battery optimisation for xDrip+ and AndroidAPS. | glucose | unknown | 2 | 2019-09 |
-| [LoopAlgorithm](https://github.com/LoopKit/LoopAlgorithm) | Swift package implementing the Loop dosing algorithm on its own. | glucose | unknown | 2 | 2026-12 |
-| [openaps-contrib](https://github.com/openaps/openaps-contrib) | Plugins and third-party extensions for openaps. | glucose | MIT | 2 | 2026-11 |
-| [trio-algorithm-validator](https://github.com/nightscout/trio-algorithm-validator) | Test suite that backtests changes to Trio's dosing algorithm. | glucose | MIT | 2 | 2026-08 |
-| [aaps-push-relay](https://github.com/nightscout/aaps-push-relay) | Push relay server for AndroidAPS. | glucose | AGPL-3.0 | 0 | 2026-10 |
-| [LeanAID](https://github.com/Beneficial-AI-Foundation/LeanAID) | Lean 4 translation of the oref0 dosing algorithm for formal verification. | glucose | MIT | 0 | 2026-12 |
 
 ## Medtronic
 
@@ -438,6 +572,34 @@ The open continuous-glucose and insulin stack.
 | [esp32-tomato](https://github.com/pettypavlow/esp32-tomato) (quiet) | ESP32 library for talking to the MiaoMiao Libre reader over Bluetooth. | MiaoMiao | MIT | 0 | 2018-07 |
 | [librelibre](https://github.com/aka-glint/librelibre) | Read-only Flipper Zero NFC reader for European FreeStyle Libre 2 sensors. | FreeStyle Libre 2, Flipper Zero | MIT | 0 | 2026-11 |
 
+## Documentation
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [OpenAPS docs](https://github.com/openaps/docs) | Setup documentation for OpenAPS, a DIY closed-loop insulin system that uses glucose monitoring. | glucose | MIT | 239 | 2026-03 |
+| [awesome-diabetes-software](https://github.com/gcappon/awesome-diabetes-software) | Curated list of open diabetes research software: simulators, CGM analysis and prediction. | glucose | unknown | 30 | 2026-04 |
+| [looptips](https://github.com/LoopKit/looptips) | LoopTips: practical tips for people already running Loop. | glucose | unknown | 11 | 2026-11 |
+| [fda-presubmission](https://github.com/nightscout/fda-presubmission) (quiet) | Nightscout's community-maintained FDA pre-submission documents. | glucose | BSD-3-Clause | 6 | 2015-01 |
+| [freeapsdocs](https://github.com/ivalkou/freeapsdocs) (quiet) | Documentation for FreeAPS X. | glucose | unknown | 6 | 2019-12 |
+| [adapt](https://github.com/use-adapt/adapt) (quiet) | Planning tool for choosing among diabetes-related open source projects. | glucose | unknown | 4 | 2019-02 |
+| [documentation](https://github.com/nightscout/documentation) (quiet) | Hub of links to documentation across the DIY diabetes projects. | glucose | MIT | 3 | 2024-08 |
+| [xdrip.github.io](https://github.com/xdrip/xdrip.github.io) (quiet) | Developer documentation site for xDrip. | glucose | GPL-3.0 | 3 | 2021-07 |
+| [osaid-compatibility-matrix](https://github.com/nightscout/osaid-compatibility-matrix) | Community knowledge base of pumps, sensors and countries that work with Loop, Trio and AndroidAPS. | glucose | MIT | 0 | 2026-10 |
+| [AndroidAPS docs](https://androidaps.readthedocs.io/en/latest) | Documentation for AndroidAPS, including per-CGM and per-pump setup pages. | glucose | docs-only |  |  |
+| [Automated Insulin Delivery (book)](https://www.artificialpancreasbook.com) | Free online book on how DIY automated insulin delivery systems work and how to use them. | glucose | docs-only |  |  |
+| [iAPS docs](https://iaps.readthedocs.io/en/main) | Documentation for the iAPS closed-loop app. | glucose | docs-only |  |  |
+| [Juggluco help](https://www.juggluco.nl/Jugglucohelp/introhelp.html) | Juggluco's help pages, including per-sensor instructions and limits. | glucose | docs-only |  |  |
+| [Loop and Learn](https://www.loopandlearn.org) | Volunteer site with guides, build scripts and news for Loop, Trio and LoopFollow users. | glucose | docs-only |  |  |
+| [LoopDocs](https://loopdocs.org) | Build, setup and troubleshooting documentation for the Loop iOS closed-loop app. | glucose | docs-only |  |  |
+| [LoopFollow docs](https://loopfollowdocs.org) | Documentation for building and using LoopFollow. | glucose | docs-only |  |  |
+| [Nightscout docs](https://nightscout.github.io) | Nightscout documentation: setup, hosting options and the list of supported uploaders per device. | glucose | docs-only |  |  |
+| [OpenAPS docs](https://openaps.readthedocs.io/en/latest) | Documentation for building and running an OpenAPS rig and the oref algorithms. | glucose | docs-only |  |  |
+| [OpenAPS.org](https://openaps.org) | Home of the OpenAPS project with background, outcomes and links to its docs. | glucose | docs-only |  |  |
+| [TrioDocs](https://triodocs.org) | Documentation for the Trio iOS closed-loop app. | glucose | docs-only |  |  |
+| [xDrip guides](https://navid200.github.io/xDrip) | Community installation, setup and troubleshooting guides for xDrip+. | glucose | docs-only |  |  |
+| [xDrip+ docs](https://xdrip.readthedocs.io/en/latest) | Documentation for xDrip+, including sensor connection guides. | glucose | docs-only |  |  |
+| [xDrip4iOS docs](https://xdrip4ios.readthedocs.io/en/latest) | User guide for xDrip4iOS, including supported sensors and follower modes. | glucose | docs-only |  |  |
+
 ## Dexcom protocol work
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -465,32 +627,31 @@ The open continuous-glucose and insulin stack.
 | [g7scan](https://github.com/pimeys/g7scan) | Rebuilds a Dexcom G7 pairing code from the printed applicator label. | Dexcom G7 | GPL-3.0 | 0 | 2026-11 |
 | [g7sim](https://github.com/LoopKit/g7sim) | Unofficial Dexcom G7 sensor emulator on Linux or macOS for developing apps without a sensor. | Dexcom G7 | MIT | 0 | 2026-12 |
 
-## Documentation
+## LibreLinkUp and LibreView clients
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
-| [awesome-diabetes-software](https://github.com/gcappon/awesome-diabetes-software) | Curated list of open diabetes research software: simulators, CGM analysis and prediction. | glucose | unknown | 30 | 2026-04 |
-| [looptips](https://github.com/LoopKit/looptips) | LoopTips: practical tips for people already running Loop. | glucose | unknown | 11 | 2026-11 |
-| [fda-presubmission](https://github.com/nightscout/fda-presubmission) (quiet) | Nightscout's community-maintained FDA pre-submission documents. | glucose | BSD-3-Clause | 6 | 2015-01 |
-| [freeapsdocs](https://github.com/ivalkou/freeapsdocs) (quiet) | Documentation for FreeAPS X. | glucose | unknown | 6 | 2019-12 |
-| [adapt](https://github.com/use-adapt/adapt) (quiet) | Planning tool for choosing among diabetes-related open source projects. | glucose | unknown | 4 | 2019-02 |
-| [documentation](https://github.com/nightscout/documentation) (quiet) | Hub of links to documentation across the DIY diabetes projects. | glucose | MIT | 3 | 2024-08 |
-| [xdrip.github.io](https://github.com/xdrip/xdrip.github.io) (quiet) | Developer documentation site for xDrip. | glucose | GPL-3.0 | 3 | 2021-07 |
-| [osaid-compatibility-matrix](https://github.com/nightscout/osaid-compatibility-matrix) | Community knowledge base of pumps, sensors and countries that work with Loop, Trio and AndroidAPS. | glucose | MIT | 0 | 2026-10 |
-| [AndroidAPS docs](https://androidaps.readthedocs.io/en/latest) | Documentation for AndroidAPS, including per-CGM and per-pump setup pages. | glucose | docs-only |  |  |
-| [Automated Insulin Delivery (book)](https://www.artificialpancreasbook.com) | Free online book on how DIY automated insulin delivery systems work and how to use them. | glucose | docs-only |  |  |
-| [iAPS docs](https://iaps.readthedocs.io/en/main) | Documentation for the iAPS closed-loop app. | glucose | docs-only |  |  |
-| [Juggluco help](https://www.juggluco.nl/Jugglucohelp/introhelp.html) | Juggluco's help pages, including per-sensor instructions and limits. | glucose | docs-only |  |  |
-| [Loop and Learn](https://www.loopandlearn.org) | Volunteer site with guides, build scripts and news for Loop, Trio and LoopFollow users. | glucose | docs-only |  |  |
-| [LoopDocs](https://loopdocs.org) | Build, setup and troubleshooting documentation for the Loop iOS closed-loop app. | glucose | docs-only |  |  |
-| [LoopFollow docs](https://loopfollowdocs.org) | Documentation for building and using LoopFollow. | glucose | docs-only |  |  |
-| [Nightscout docs](https://nightscout.github.io) | Nightscout documentation: setup, hosting options and the list of supported uploaders per device. | glucose | docs-only |  |  |
-| [OpenAPS docs](https://openaps.readthedocs.io/en/latest) | Documentation for building and running an OpenAPS rig and the oref algorithms. | glucose | docs-only |  |  |
-| [OpenAPS.org](https://openaps.org) | Home of the OpenAPS project with background, outcomes and links to its docs. | glucose | docs-only |  |  |
-| [TrioDocs](https://triodocs.org) | Documentation for the Trio iOS closed-loop app. | glucose | docs-only |  |  |
-| [xDrip guides](https://navid200.github.io/xDrip) | Community installation, setup and troubleshooting guides for xDrip+. | glucose | docs-only |  |  |
-| [xDrip+ docs](https://xdrip.readthedocs.io/en/latest) | Documentation for xDrip+, including sensor connection guides. | glucose | docs-only |  |  |
-| [xDrip4iOS docs](https://xdrip4ios.readthedocs.io/en/latest) | User guide for xDrip4iOS, including supported sensors and follower modes. | glucose | docs-only |  |  |
+| [libre-link-up-api-client](https://github.com/DiaKEM/libre-link-up-api-client) | TypeScript client that reads CGM data from LibreLinkUp, Abbott's follower cloud. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 215 | 2026-02 |
+| [libreview-unofficial](https://github.com/FokkeZB/libreview-unofficial) (archived) | Unofficial documentation of the LibreView and LibreLinkUp cloud API. | FreeStyle Libre 2, FreeStyle Libre 3 | unknown | 72 | 2024-05 |
+| [libre-link-unofficial-api](https://github.com/DRFR0ST/libre-link-unofficial-api) | Unofficial TypeScript API for LibreLinkUp. | FreeStyle Libre 2, FreeStyle Libre 3, FreeStyle Libre | MIT | 54 | 2025-12 |
+| [freestyle-libre-parser-viewer](https://github.com/nahog/freestyle-libre-parser-viewer) (quiet) | Parser and viewer for the CSV exported by FreeStyle Libre readers. | FreeStyle Libre 2, FreeStyle Libre 3 | unknown | 41 | 2018-06 |
+| [pylibrelinkup](https://github.com/robberwick/pylibrelinkup) | Python client for the LibreLinkUp API. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 40 | 2026-10 |
+| [lvconnect](https://github.com/skobkars/lvconnect) | Fetches FreeStyle Libre readings from LibreView and posts them to Nightscout. | FreeStyle Libre | GPL-3.0 | 20 | 2025-01 |
+| [HealthConnect-LibreLinkUp](https://github.com/c99koder/HealthConnect-LibreLinkUp) | Syncs LibreLinkUp readings to Android Health Connect and Wear OS. | FreeStyle Libre 2, FreeStyle Libre 3 | Apache-2.0 | 19 | 2026-08 |
+| [freestyle_libre](https://github.com/bertBruynooghe/freestyle_libre) (quiet) | Ruby gem reading FreeStyle Libre readers over USB and from the official cloud. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 11 | 2017-05 |
+| [libreview-monitor-desktop](https://github.com/serkanalgur/libreview-monitor-desktop) | Cross-platform desktop app that tracks glucose in real time from the LibreView API. | FreeStyle Libre | unknown | 6 | 2026-01 |
+| [libre-linkup-py](https://github.com/smpurkis/libre-linkup-py) | Unofficial Python LibreLinkUp client. | FreeStyle Libre 2, FreeStyle Libre 3 | Apache-2.0 | 5 | 2025-10 |
+| [LibreLinkUpClient](https://github.com/Moobywotsit/LibreLinkUpClient) (quiet) | Java client for the LibreLinkUp API. | FreeStyle Libre 2, FreeStyle Libre 3 | Apache-2.0 | 5 | 2023-08 |
+| [gollu](https://github.com/danishm/gollu) | Go client for the LibreLinkUp API. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 3 | 2025-10 |
+| [cgmsharp](https://github.com/pingfu/cgmsharp) | .NET client for the LibreLinkUp API. | FreeStyle Libre 2, FreeStyle Libre 3 | unknown | 2 | 2026-04 |
+| [glucoplot-libre](https://github.com/voberto/glucoplot-libre) | Linux PDF report generator for FreeStyle Libre data. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 2 | 2025-04 |
+| [Libre-client](https://github.com/ItsLimeNade/Libre-client) (quiet) | Simple client for getting Libre CGM data from the cloud. | FreeStyle Libre 2, FreeStyle Libre 3 | unknown | 2 | 2024-02 |
+| [librelink-up-tg](https://github.com/Pavelavl/librelink-up-tg) | LibreLinkUp notifier for Telegram. | FreeStyle Libre 2, FreeStyle Libre 3 | unknown | 2 | 2025-02 |
+| [libreview](https://github.com/Svagtlys/libreview) (quiet) | Python wrapper for LibreLinkUp with helper functions. | FreeStyle Libre 2, FreeStyle Libre 3 | GPL-3.0 | 2 | 2024-01 |
+| [LibreViewApi](https://github.com/bofrese/LibreViewApi) (quiet) | Python API for LibreView and LibreLinkUp. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 2 | 2022-01 |
+| [glu](https://github.com/serhiitroinin/glu) | Command-line tool for Libre 3 glucose, time in range and targets via LibreLinkUp. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 0 | 2026-09 |
+| [Abbott Libre Data Sharing API (FDA K223537)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K223537) | FDA 510(k) record for Abbott's Libre Data Sharing API, the cloud interface that sends Libre 2/3 data to authorised partner software. | FreeStyle Libre 2, FreeStyle Libre 3 | proprietary, application |  |  |
+| [libre_link_up_api_client](https://crates.io/crates/libre_link_up_api_client) | Unofficial Rust client that fetches CGM data from FreeStyle Libre 2 and 3 through LibreLinkUp. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT |  |  |
 
 ## Other CGM drivers
 
@@ -508,6 +669,7 @@ The open continuous-glucose and insulin stack.
 | [CGMBand](https://github.com/fengcunhan/CGMBand) | Shows Sinocare iCan CGM glucose on a phone dashboard, Mi Band 9 Pro and Mac menu bar with high/low alerts (Chinese-language). | Sinocare iCan, Mi Band 9 Pro | unknown | 1 | 2026-10 |
 | [dialPlate](https://github.com/Zld1994/dialPlate) | Local Android bridge that shows Ottai, xDrip+ or Nightscout glucose on Huawei Watch GT 5 Pro faces via the calendar. | Ottai, Huawei Watch GT 5 Pro | MIT | 1 | 2026-12 |
 | [hacs-yuwell-sensor](https://github.com/ytwytw/hacs-yuwell-sensor) | Home Assistant integration that connects locally over Bluetooth to Yuwell Anytime CT5 CGM sensors. | Yuwell Anytime CT5 | unknown | 1 | 2026-04 |
+| [icancgm-cli](https://github.com/ShukriChiu/icancgm-cli) | CLI that queries SINO CGM production data through a Rust binary. | SINO CGM | unknown | 1 | 2026-04 |
 | [LinxCGMKit-Trio](https://github.com/Hristos0527/LinxCGMKit-Trio) | LoopKit CGM plugin that reads LinX sensors for Trio by passively scanning their Bluetooth advertisements. | LinX | unknown | 1 | 2026-12 |
 | [OttaiCN-Mod](https://github.com/qocaier/OttaiCN-Mod) | Modified Chinese Ottai app that removes regional restrictions, mainly for sensor activation (Russian-language). | Ottai | MPL-2.0 | 1 | 2026-11 |
 | [SyaiKit](https://github.com/ETolboom/SyaiKit) | Trio/Loop CGM driver for the Syai Ultra (X1) sensor. | Syai Ultra X1 | MIT | 1 | 2026-12 |
@@ -516,6 +678,31 @@ The open continuous-glucose and insulin stack.
 | [ican-to-apple-health](https://github.com/Nice0w0/ican-to-apple-health) | iOS Shortcut that imports the iCan app's spreadsheet export of iCan i3/i6 or Sibionics readings into Apple Health. | Sinocare iCan, Sibionics GS1 | MIT | 0 | 2026-11 |
 | [medtrum-cgm-pump](https://github.com/outsiderz/medtrum-cgm-pump) | Home Assistant integration for Medtrum EasyView CGM sensors and pumps. | Medtrum TouchCare Nano | MIT | 0 | 2026-09 |
 | [OttaiKit](https://github.com/aa-trsv/OttaiKit) | iAPS plugin project for Ottai CGM sensors. | Ottai | unknown | 0 | 2026-12 |
+
+## Dexcom Share clients
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [pydexcom](https://github.com/gagebenne/pydexcom) | Python client for Dexcom Share, the follower cloud, returning current and recent glucose readings. | Dexcom G6, Dexcom G7, Dexcom | MIT | 264 | 2026-08 |
+| [dexcom-share](https://github.com/TooTallNate/dexcom-share) (quiet) | Node.js async-iterator API for reading Dexcom Share glucose. | Dexcom G6, Dexcom G7 | unknown | 13 | 2023-03 |
+| [Dexcom_Follow](https://github.com/Hynesman/Dexcom_Follow) (quiet) | ESP32 library for Dexcom Follow, derived from pydexcom. | Dexcom G6, Dexcom G7 | MIT | 12 | 2023-08 |
+| [NightscoutShareServer](https://github.com/dabear/NightscoutShareServer) (quiet) | Server that imitates Dexcom Share but serves glucose from Nightscout, so Share-only apps can read it. | Dexcom G6, Dexcom G7 | unknown | 12 | 2020-02 |
+| [dexcom](https://github.com/coderkearns/dexcom) | JavaScript library for reading glucose from the Dexcom Share API. | Dexcom G6, Dexcom G7 | MIT | 11 | 2026-04 |
+| [dexcom-share-client-swift](https://github.com/mddub/dexcom-share-client-swift) (quiet) | Swift client for Dexcom Share used by Loop's Share CGM source. | Dexcom G6, Dexcom G7 | MIT | 10 | 2021-05 |
+| [dexcom_tools](https://github.com/jerm/dexcom_tools) (quiet) | Tools for reading the Dexcom Share API and acting on it. | Dexcom G6, Dexcom G7 | MIT | 10 | 2017-11 |
+| [dexcom](https://github.com/Calebh101/dexcom) | Dart library for reading Dexcom Share data. | Dexcom G6, Dexcom G7 | MIT | 9 | 2026-08 |
+| [dexcom-share-api](https://github.com/aud/dexcom-share-api) (quiet) | Lightweight JavaScript wrapper for the unofficial Dexcom Share API. | Dexcom G6, Dexcom G7 | MIT | 9 | 2024-03 |
+| [dexcomClient](https://github.com/ryan-berger/dexcomClient) (quiet) | Go client for the Dexcom Share API. | Dexcom G6, Dexcom G7 | MIT | 8 | 2021-10 |
+| [DexcomAPI](https://github.com/Ldalvik/DexcomAPI) | Dexcom Follow API client for ESP32 and ESP8266. | Dexcom G6, Dexcom G7 | GPL-2.0 | 7 | 2025-08 |
+| [dexcom-go](https://github.com/t1labs/dexcom-go) (quiet) | Go SDK for Dexcom Share. | Dexcom G6, Dexcom G7 | Apache-2.0 | 5 | 2019-01 |
+| [sharekit](https://github.com/ItsLimeNade/sharekit) | Library that gives one interface to LibreLinkUp and Dexcom Share. | Dexcom G6, Dexcom G7, FreeStyle Libre, Dexcom | MIT | 5 | 2026-08 |
+| [cgm.js](https://github.com/brettfarrow/cgm.js) | JavaScript Dexcom Share client based on pydexcom. | Dexcom G6, Dexcom G7, Dexcom | MIT | 4 | 2026-09 |
+| [dexcom-api-client](https://github.com/DiaKEM/dexcom-api-client) | TypeScript client for Dexcom's sharing service. | Dexcom G6, Dexcom G7 | MIT | 4 | 2024-12 |
+| [dexrs](https://github.com/makors/dexrs) | Rust library for the Dexcom Share API. | Dexcom G6, Dexcom G7 | MIT | 3 | 2026-09 |
+| [ShareClientDotNet](https://github.com/dabear/ShareClientDotNet) (quiet) | C# classes for retrieving glucose from Dexcom Share. | Dexcom G6, Dexcom G7 | unknown | 3 | 2018-10 |
+| [jsdexcom](https://github.com/faymaz/jsdexcom) | Node.js client for the Dexcom Share API with international server support. | Dexcom | MIT | 2 | 2026-01 |
+| [rsdexcom](https://github.com/sedyn/rsdexcom) (quiet) | Rust library for ESP32 that reads the Dexcom Share service. | Dexcom G6, Dexcom G7 | MIT | 2 | 2024-01 |
+| [dexrs](https://crates.io/crates/dexrs) | Rust library for fetching Dexcom glucose values. | Dexcom | unknown |  |  |
 
 ## Tidepool
 
@@ -542,52 +729,6 @@ The open continuous-glucose and insulin stack.
 | [TidepoolKit](https://github.com/tidepool-org/TidepoolKit) | iOS SDK for reading and writing Tidepool data. | glucose | BSD-2-Clause | 1 | 2026-11 |
 | [Tidepool Developer Portal](https://developer.tidepool.org) | Tidepool developer portal with API documentation. | glucose | docs-only |  |  |
 
-## Dexcom Share clients
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [pydexcom](https://github.com/gagebenne/pydexcom) | Python client for Dexcom Share, the follower cloud, returning current and recent glucose readings. | Dexcom G6, Dexcom G7, Dexcom | MIT | 264 | 2026-08 |
-| [dexcom-share](https://github.com/TooTallNate/dexcom-share) (quiet) | Node.js async-iterator API for reading Dexcom Share glucose. | Dexcom G6, Dexcom G7 | unknown | 13 | 2023-03 |
-| [Dexcom_Follow](https://github.com/Hynesman/Dexcom_Follow) (quiet) | ESP32 library for Dexcom Follow, derived from pydexcom. | Dexcom G6, Dexcom G7 | MIT | 12 | 2023-08 |
-| [NightscoutShareServer](https://github.com/dabear/NightscoutShareServer) (quiet) | Server that imitates Dexcom Share but serves glucose from Nightscout, so Share-only apps can read it. | Dexcom G6, Dexcom G7 | unknown | 12 | 2020-02 |
-| [dexcom](https://github.com/coderkearns/dexcom) | JavaScript library for reading glucose from the Dexcom Share API. | Dexcom G6, Dexcom G7 | MIT | 11 | 2026-04 |
-| [dexcom-share-client-swift](https://github.com/mddub/dexcom-share-client-swift) (quiet) | Swift client for Dexcom Share used by Loop's Share CGM source. | Dexcom G6, Dexcom G7 | MIT | 10 | 2021-05 |
-| [dexcom_tools](https://github.com/jerm/dexcom_tools) (quiet) | Tools for reading the Dexcom Share API and acting on it. | Dexcom G6, Dexcom G7 | MIT | 10 | 2017-11 |
-| [dexcom](https://github.com/Calebh101/dexcom) | Dart library for reading Dexcom Share data. | Dexcom G6, Dexcom G7 | MIT | 9 | 2026-08 |
-| [dexcom-share-api](https://github.com/aud/dexcom-share-api) (quiet) | Lightweight JavaScript wrapper for the unofficial Dexcom Share API. | Dexcom G6, Dexcom G7 | MIT | 9 | 2024-03 |
-| [dexcomClient](https://github.com/ryan-berger/dexcomClient) (quiet) | Go client for the Dexcom Share API. | Dexcom G6, Dexcom G7 | MIT | 8 | 2021-10 |
-| [DexcomAPI](https://github.com/Ldalvik/DexcomAPI) | Dexcom Follow API client for ESP32 and ESP8266. | Dexcom G6, Dexcom G7 | GPL-2.0 | 7 | 2025-08 |
-| [dexcom-go](https://github.com/t1labs/dexcom-go) (quiet) | Go SDK for Dexcom Share. | Dexcom G6, Dexcom G7 | Apache-2.0 | 5 | 2019-01 |
-| [sharekit](https://github.com/ItsLimeNade/sharekit) | Library that gives one interface to LibreLinkUp and Dexcom Share. | Dexcom G6, Dexcom G7, FreeStyle Libre, Dexcom | MIT | 5 | 2026-08 |
-| [cgm.js](https://github.com/brettfarrow/cgm.js) | JavaScript Dexcom Share client based on pydexcom. | Dexcom G6, Dexcom G7, Dexcom | MIT | 4 | 2026-09 |
-| [dexcom-api-client](https://github.com/DiaKEM/dexcom-api-client) | TypeScript client for Dexcom's sharing service. | Dexcom G6, Dexcom G7 | MIT | 4 | 2024-12 |
-| [dexrs](https://github.com/makors/dexrs) | Rust library for the Dexcom Share API. | Dexcom G6, Dexcom G7 | MIT | 3 | 2026-09 |
-| [ShareClientDotNet](https://github.com/dabear/ShareClientDotNet) (quiet) | C# classes for retrieving glucose from Dexcom Share. | Dexcom G6, Dexcom G7 | unknown | 3 | 2018-10 |
-| [rsdexcom](https://github.com/sedyn/rsdexcom) (quiet) | Rust library for ESP32 that reads the Dexcom Share service. | Dexcom G6, Dexcom G7 | MIT | 2 | 2024-01 |
-
-## LibreLinkUp and LibreView clients
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [libre-link-up-api-client](https://github.com/DiaKEM/libre-link-up-api-client) | TypeScript client that reads CGM data from LibreLinkUp, Abbott's follower cloud. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 215 | 2026-02 |
-| [libreview-unofficial](https://github.com/FokkeZB/libreview-unofficial) (archived) | Unofficial documentation of the LibreView and LibreLinkUp cloud API. | FreeStyle Libre 2, FreeStyle Libre 3 | unknown | 72 | 2024-05 |
-| [libre-link-unofficial-api](https://github.com/DRFR0ST/libre-link-unofficial-api) | Unofficial TypeScript API for LibreLinkUp. | FreeStyle Libre 2, FreeStyle Libre 3, FreeStyle Libre | MIT | 54 | 2025-12 |
-| [freestyle-libre-parser-viewer](https://github.com/nahog/freestyle-libre-parser-viewer) (quiet) | Parser and viewer for the CSV exported by FreeStyle Libre readers. | FreeStyle Libre 2, FreeStyle Libre 3 | unknown | 41 | 2018-06 |
-| [pylibrelinkup](https://github.com/robberwick/pylibrelinkup) | Python client for the LibreLinkUp API. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 40 | 2026-10 |
-| [HealthConnect-LibreLinkUp](https://github.com/c99koder/HealthConnect-LibreLinkUp) | Syncs LibreLinkUp readings to Android Health Connect and Wear OS. | FreeStyle Libre 2, FreeStyle Libre 3 | Apache-2.0 | 19 | 2026-08 |
-| [freestyle_libre](https://github.com/bertBruynooghe/freestyle_libre) (quiet) | Ruby gem reading FreeStyle Libre readers over USB and from the official cloud. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 11 | 2017-05 |
-| [libre-linkup-py](https://github.com/smpurkis/libre-linkup-py) | Unofficial Python LibreLinkUp client. | FreeStyle Libre 2, FreeStyle Libre 3 | Apache-2.0 | 5 | 2025-10 |
-| [LibreLinkUpClient](https://github.com/Moobywotsit/LibreLinkUpClient) (quiet) | Java client for the LibreLinkUp API. | FreeStyle Libre 2, FreeStyle Libre 3 | Apache-2.0 | 5 | 2023-08 |
-| [gollu](https://github.com/danishm/gollu) | Go client for the LibreLinkUp API. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 3 | 2025-10 |
-| [cgmsharp](https://github.com/pingfu/cgmsharp) | .NET client for the LibreLinkUp API. | FreeStyle Libre 2, FreeStyle Libre 3 | unknown | 2 | 2026-04 |
-| [glucoplot-libre](https://github.com/voberto/glucoplot-libre) | Linux PDF report generator for FreeStyle Libre data. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 2 | 2025-04 |
-| [Libre-client](https://github.com/ItsLimeNade/Libre-client) (quiet) | Simple client for getting Libre CGM data from the cloud. | FreeStyle Libre 2, FreeStyle Libre 3 | unknown | 2 | 2024-02 |
-| [librelink-up-tg](https://github.com/Pavelavl/librelink-up-tg) | LibreLinkUp notifier for Telegram. | FreeStyle Libre 2, FreeStyle Libre 3 | unknown | 2 | 2025-02 |
-| [libreview](https://github.com/Svagtlys/libreview) (quiet) | Python wrapper for LibreLinkUp with helper functions. | FreeStyle Libre 2, FreeStyle Libre 3 | GPL-3.0 | 2 | 2024-01 |
-| [LibreViewApi](https://github.com/bofrese/LibreViewApi) (quiet) | Python API for LibreView and LibreLinkUp. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 2 | 2022-01 |
-| [glu](https://github.com/serhiitroinin/glu) | Command-line tool for Libre 3 glucose, time in range and targets via LibreLinkUp. | FreeStyle Libre 2, FreeStyle Libre 3 | MIT | 0 | 2026-09 |
-| [Abbott Libre Data Sharing API (FDA K223537)](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K223537) | FDA 510(k) record for Abbott's Libre Data Sharing API, the cloud interface that sends Libre 2/3 data to authorised partner software. | FreeStyle Libre 2, FreeStyle Libre 3 | proprietary, application |  |  |
-
 ## Blood glucose meters
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -607,6 +748,70 @@ The open continuous-glucose and insulin stack.
 | [python-accuchek](https://github.com/lamby/python-accuchek) (quiet) | Python interface to Accu-Chek meters. | Accu-Chek | unknown | 4 | 2015-10 |
 | [AccuChekByteMapper](https://github.com/ZeCaype/AccuChekByteMapper) (quiet) | Maps the BLE byte arrays from Accu-Chek meters to readings. | Accu-Chek | unknown | 3 | 2020-03 |
 | [BloodSpider](https://github.com/barnhill/BloodSpider) (archived) | C# importer for reverse-engineered glucometer protocols. | glucose | unknown | 3 | 2018-05 |
+| [GlucoSight](https://figshare.com/articles/software/GlucoSight_A_Shiny_Application_for_Measurement_of_Glucose_Monitor_Accuracy/32338866) | Shiny app scoring blood glucose meter accuracy against paired reference glucose values. | glucose | CC-BY-4.0 |  |  |
+
+## Follower and monitor apps
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [nightguard](https://github.com/nightscout/nightguard) | iOS and watchOS app that follows a Nightscout site with alarms, widgets and watch complications. | Apple Watch | AGPL-3.0 | 289 | 2026-12 |
+| [LoopFollow](https://github.com/loopandlearn/LoopFollow) | iOS app for caregivers that follows Loop, Trio or Nightscout data with alarms. | glucose | AGPL-3.0 | 158 | 2026-12 |
+| [NightWatch](https://github.com/StephenBlackWasAlreadyTaken/NightWatch) (quiet) | Early native Android Nightscout client with alerts and Android Wear support. | glucose | GPL-3.0 | 91 | 2018-07 |
+| [GlucoDataAuto](https://github.com/pachi81/GlucoDataAuto) | Android Auto extension for GlucoDataHandler that shows glucose on the car screen. | glucose | MIT | 58 | 2026-11 |
+| [LoopCaregiver](https://github.com/LoopKit/LoopCaregiver) | Caregiver app from the Loop project for following and remotely commanding a Loop user through Nightscout. | glucose | unknown | 40 | 2026-11 |
+| [ios-monitor](https://github.com/nightscout/ios-monitor) (quiet) | Early native iOS app for viewing Nightscout data. | glucose | unknown | 24 | 2018-03 |
+| [Nightscouter](https://github.com/someoneAnyone/Nightscouter) (quiet) | Native iOS app for displaying Nightscout site data. | glucose | MIT | 19 | 2021-02 |
+| [trndi](https://github.com/slicke/trndi) | Desktop app for Windows, macOS, Linux and Raspberry Pi that shows CGM data from Nightscout, Dexcom, Libre, Tandem Source, CareLink or xDrip. | glucose | GPL-3.0 | 14 | 2026-12 |
+| [strimma](https://github.com/psjostrom/strimma) | Android companion that reads glucose from other CGM apps' notifications or broadcasts, alerts, and pushes to Nightscout and Tidepool. | glucose | GPL-3.0 | 8 | 2026-12 |
+| [lasso](https://github.com/nightscout/lasso) (quiet) | Early Nightscout remote monitor for Android using MQTT. | glucose | GPL-3.0 | 4 | 2015-07 |
+| [spike](https://github.com/balajsebastian/spike) | Always-on glucose display and loud alarm app for iOS and Android fed by Dexcom, LibreLinkUp or Nightscout. | glucose | GPL-3.0 | 4 | 2026-12 |
+| [glance](https://github.com/taejeong1126/glance) | Wear OS glucose monitoring app reading Dexcom Share, Nightscout and other sources. | Wear OS | GPL-3.0 | 2 | 2026-06 |
+| [lfhub](https://github.com/loopandlearn/lfhub) | Per-family server that drives LoopFollow badges, live activities and alarms over Apple push (alpha). | glucose | AGPL-3.0 | 2 | 2026-12 |
+| [LoopFollowAndroid](https://github.com/loopandlearn/LoopFollowAndroid) | Android version of LoopFollow for following a Loop or Nightscout user. | glucose | AGPL-3.0 | 0 | 2026-12 |
+| [Ayni](https://f-droid.org/packages/nz.diaswarm.ayni) | Android viewer that shows a glucose reading someone has shared with you; it cannot dose insulin or drive a pump. | glucose | AGPL-3.0 |  |  |
+| [Blood Glucose Widget (xdrip)](https://banglejs.com/apps?id=widbgjs) | Bangle.js widget that shows the current blood glucose received from the xDrip app. | Bangle.js, xDrip | unknown |  |  |
+
+## Glucose prediction
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [GlucoFlow](https://github.com/OliverDOU776/Few-step-probabilistic-glucose-forecasting-from-continuous-glucose-monitoring-and-meal-images) | Research code for probabilistic glucose forecasting from CGM readings and meal images. | glucose | unknown | 398 | 2026-08 |
+| [T1DMAI](https://github.com/0xdeadf1sh/T1DMAI) | Model zoo of glucose forecasters trained and tested on one person's own data. | glucose | MIT | 89 | 2026-12 |
+| [Non-invasive glucose estimation from PPG](https://github.com/Customize5773/Non-Invasive-Glucose-Monitoring-System) | Prototype that estimates glucose without a needle from MAX30102 PPG signals using machine learning. | MAX30102 | MIT | 13 | 2025-05 |
+| [Deep-Residual-Time-Series-Forecasting](https://github.com/MLD3/Deep-Residual-Time-Series-Forecasting) (quiet) | OhioT1DM 2020 challenge entry with pre-trained weights for glucose forecasting. | glucose | unknown | 10 | 2021-02 |
+| [Glucose-ML-Project](https://github.com/Augmented-Health-Lab/Glucose-ML-Project) | Evolving collection of public continuous-glucose datasets for machine learning. | glucose | MIT | 8 | 2026-10 |
+| [stanford-hypoglycemia-forecasting](https://github.com/flaviagiammarino/stanford-hypoglycemia-forecasting) (quiet) | Machine learning model that predicts week-ahead hypoglycaemia from continuous glucose monitoring data. | glucose | GPL-3.0 | 8 | 2024-03 |
+| [GLIMMER](https://github.com/SamanKhamesian/GLIMMER) | Training framework for blood glucose forecasting in type 1 diabetes, tested on the OhioT1DM dataset. | glucose | unknown | 4 | 2026-11 |
+| [glucose-forecasting](https://github.com/GlucoseDAO/glucose-forecasting) | Multimodal glucose-forecasting pipeline with standard baselines and cross-cohort evaluation. | glucose | unknown | 4 | 2026-09 |
+| [phy-predict](https://github.com/checoisback/phy-predict) (quiet) | Glucose prediction with a physiological glucose-insulin model and a particle filter. | glucose | unknown | 1 | 2023-03 |
+| [awesome_diabetes_cgm_csii_datasets](https://github.com/janvv/awesome_diabetes_cgm_csii_datasets) | Review of public T1D datasets with CGM and insulin-pump data. | glucose | MIT | 0 | 2026-04 |
+| [CGM LightGBM forecaster](https://huggingface.co/anonymous-4FAD/LightGBMGlucosePrediction) | LightGBM glucose forecaster with 12 boosters out to 60 minutes, trained on a CGM tabular split. | glucose | Apache-2.0 |  |  |
+| [CGM Ridge forecaster](https://huggingface.co/anonymous-4FAD/Ridge) | Ridge regression glucose forecaster on CGM lags, with insulin and carb feature sets. | glucose | Apache-2.0 |  |  |
+| [CNN-LSTM blood glucose forecasting for T1D](https://doi.org/10.25384/sage.c.5965147.v1) | CNN-LSTM deep network that forecasts blood glucose 30, 60 and 90 minutes ahead in type 1 diabetes. | glucose | CC-BY-4.0, application |  |  |
+| [gemma-4-e4b-glucolens](https://huggingface.co/kotlarmilos/gemma-4-e4b-glucolens) | LoRA adapter that projects six-hour glucose trajectories from a meal and CGM context, as JSON. | glucose | Apache-2.0 |  |  |
+| [GluPredKit](https://joss.theoj.org/papers/10.21105/joss.06904) | Python package for blood glucose prediction and evaluation. | glucose | CC-BY-4.0 |  |  |
+| [Nocturnal hypoglycaemia classifiers for T1D](https://doi.org/10.25384/sage.c.6738294) | Device-agnostic classifiers that predict nocturnal hypoglycaemia in adults with type 1 diabetes on injections. | glucose | CC-BY-4.0, application |  |  |
+
+## Nightscout API clients
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [python-nightscout](https://github.com/ps2/python-nightscout) (quiet) | Python client for the Nightscout API. | glucose | unknown | 26 | 2023-10 |
+| [NightscoutKit](https://github.com/mpangburn/NightscoutKit) (quiet) | Swift wrapper around the Nightscout API. | glucose | MIT | 8 | 2024-01 |
+| [cinnamon](https://github.com/ItsLimeNade/cinnamon) | Type-safe Nightscout client library for Rust. | glucose | MIT | 5 | 2026-10 |
+| [dcalc](https://github.com/nightscout/dcalc) (quiet) | JavaScript library that computes insulin on board, carbs on board and profile values from Nightscout data. | glucose | MIT | 5 | 2016-01 |
+| [nightscout](https://github.com/ecc1/nightscout) (quiet) | Go package for sending data to and reading data from Nightscout. | glucose | MIT | 4 | 2023-02 |
+| [NightscoutAPIClient](https://github.com/ivalkou/NightscoutAPIClient) (quiet) | Nightscout API client that lets Loop use a Nightscout site as a remote CGM source. | glucose | unknown | 4 | 2022-03 |
+| [GlucoPy](https://github.com/Matze1985/GlucoPy) (quiet) | Python module for reading glucose from Nightscout. | glucose | MIT | 2 | 2019-07 |
+| [goscout](https://github.com/jwoglom/goscout) (quiet) | CGM data manager in Go that speaks a Nightscout-compatible API. | glucose | unknown | 2 | 2021-05 |
+| [nightscout-api-client](https://github.com/ella7/nightscout-api-client) (quiet) | PHP client for Nightscout generated from its Swagger description. | glucose | Apache-2.0 | 2 | 2016-12 |
+| [nightscout-go](https://github.com/adamlounds/nightscout-go) | Experimental Nightscout-compatible server written in Go. | glucose | AGPL-3.0 | 1 | 2025-11 |
+| [NightscoutKit](https://github.com/LoopKit/NightscoutKit) | iOS framework that uploads to and fetches from Nightscout sites; used by Loop. | glucose | unknown | 1 | 2026-12 |
+| [ns-rest-client-v3](https://github.com/tanja3981/ns-rest-client-v3) (quiet) | Java library for the Nightscout REST API v3. | glucose | Apache-2.0 | 1 | 2019-08 |
+| [nightscout-client-dotnet](https://github.com/aMoNsTeR-dev/nightscout-client-dotnet) (quiet) | .NET REST client library for Nightscout. | glucose | unknown | 0 | 2024-06 |
+| [nightscout-rs](https://github.com/E-Allie/nightscout-rs) | Alpha Rust client with typed models for the Nightscout v3 API. | glucose | AGPL-3.0 | 0 | 2026-05 |
+| [cinnamon](https://crates.io/crates/cinnamon) | Async Rust client for the Nightscout API v3 with incremental sync and realtime streams. | CGM | MIT |  |  |
+| [sugarrush](https://crates.io/crates/sugarrush) | Terminal UI for viewing Nightscout continuous glucose monitor data. | CGM | MIT |  |  |
 
 ## CGM apps (direct sensor)
 
@@ -628,64 +833,6 @@ The open continuous-glucose and insulin stack.
 | [ahead-ble](https://github.com/NootedNoot/ahead-ble) | Android app that reads a Dexcom G7 directly over Bluetooth and writes readings to Health Connect. | Dexcom G7 | GPL-3.0 | 0 | 2026-11 |
 | [Pebbels](https://github.com/IT-Haase/Pebbels) | Pet CGM monitor for iOS and Android that reads Dexcom G7 and ONE+ sensors over Bluetooth; Aidex support in progress. | Dexcom G7, Dexcom ONE+ | GPL-3.0 | 0 | 2026-07 |
 
-## Glucose analysis
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [agata](https://github.com/gcappon/agata) (quiet) | MATLAB toolbox for automated glucose data analysis. | glucose | GPL-3.0 | 12 | 2023-10 |
-| [babelbetes](https://github.com/nudgebg/babelbetes) | Harmonises CGM and insulin-pump time series from public diabetes study datasets. | glucose | unknown | 10 | 2026-11 |
-| [glooko-reader](https://github.com/spamsch/glooko-reader) | Unofficial Python client for Glooko returning Omnipod 5 pump and CGM data. | Omnipod 5, Dexcom | MIT | 9 | 2026-03 |
-| [CGM_Performance_Assessment](https://github.com/IfDTUlm/CGM_Performance_Assessment) | Statistical tools for assessing CGM system accuracy in clinical studies. | glucose | MIT | 8 | 2026-02 |
-| [openaps-glucosetools](https://github.com/loudnate/openaps-glucosetools) (quiet) | Tools for cleaning and reformatting glucose sensor data in openaps. | glucose | MIT | 6 | 2016-03 |
-| [Bayesian-Denoising-CGM](https://github.com/NunzioCamer/Bayesian-Denoising-CGM) (quiet) | Bayesian denoising for coloured, non-stationary noise in CGM time series. | glucose | unknown | 5 | 2023-06 |
-| [py_agata](https://github.com/gcappon/py_agata) | Python port of the AGATA glucose analysis toolbox. | glucose | GPL-3.0 | 5 | 2024-12 |
-| [iglu_python](https://github.com/staskh/iglu_python) | Python version of the iglu CGM metrics package. | glucose | GPL-2.0 | 4 | 2025-11 |
-| [insulin-need](https://github.com/isabelladegen/insulin-need) (quiet) | Finds patterns in insulin need in the OpenAPS Data Commons (NeurIPS TS4H 2022 workshop code). | glucose | GPL-3.0 | 4 | 2023-02 |
-| [marjorie](https://github.com/jku-vds-lab/marjorie) (quiet) | Web-based visual exploration of patterns in type 1 diabetes data. | glucose | MIT | 4 | 2024-01 |
-| [cgm-data-processor](https://github.com/Warren8824/cgm-data-processor) | Python library processing diabetes device exports in SQLite, CSV and XML formats. | glucose | MIT | 2 | 2025-12 |
-| [diametrics-webapp](https://github.com/cafoala/diametrics-webapp) | Dash web app computing glycaemic control metrics from CGM data. | glucose | MIT | 2 | 2026-11 |
-| [glyculator](https://github.com/kpagacz/glyculator) (quiet) | Web tool computing glycaemic variability indices from CGM data. | glucose | unknown | 2 | 2020-08 |
-| [CGDA](https://github.com/EvdVossen/CGDA) (quiet) | Package for processing continuous glucose data. | glucose | unknown | 1 | 2022-01 |
-| [CGMTSA](https://github.com/RyanJ-Shao/CGMTSA) | Time-series analysis package for CGM data. | glucose | MIT | 1 | 2025-07 |
-
-## Follower and monitor apps
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [nightguard](https://github.com/nightscout/nightguard) | iOS and watchOS app that follows a Nightscout site with alarms, widgets and watch complications. | Apple Watch | AGPL-3.0 | 289 | 2026-12 |
-| [LoopFollow](https://github.com/loopandlearn/LoopFollow) | iOS app for caregivers that follows Loop, Trio or Nightscout data with alarms. | glucose | AGPL-3.0 | 158 | 2026-12 |
-| [NightWatch](https://github.com/StephenBlackWasAlreadyTaken/NightWatch) (quiet) | Early native Android Nightscout client with alerts and Android Wear support. | glucose | GPL-3.0 | 91 | 2018-07 |
-| [GlucoDataAuto](https://github.com/pachi81/GlucoDataAuto) | Android Auto extension for GlucoDataHandler that shows glucose on the car screen. | glucose | MIT | 58 | 2026-11 |
-| [LoopCaregiver](https://github.com/LoopKit/LoopCaregiver) | Caregiver app from the Loop project for following and remotely commanding a Loop user through Nightscout. | glucose | unknown | 40 | 2026-11 |
-| [ios-monitor](https://github.com/nightscout/ios-monitor) (quiet) | Early native iOS app for viewing Nightscout data. | glucose | unknown | 24 | 2018-03 |
-| [Nightscouter](https://github.com/someoneAnyone/Nightscouter) (quiet) | Native iOS app for displaying Nightscout site data. | glucose | MIT | 19 | 2021-02 |
-| [trndi](https://github.com/slicke/trndi) | Desktop app for Windows, macOS, Linux and Raspberry Pi that shows CGM data from Nightscout, Dexcom, Libre, Tandem Source, CareLink or xDrip. | glucose | GPL-3.0 | 14 | 2026-12 |
-| [strimma](https://github.com/psjostrom/strimma) | Android companion that reads glucose from other CGM apps' notifications or broadcasts, alerts, and pushes to Nightscout and Tidepool. | glucose | GPL-3.0 | 8 | 2026-12 |
-| [lasso](https://github.com/nightscout/lasso) (quiet) | Early Nightscout remote monitor for Android using MQTT. | glucose | GPL-3.0 | 4 | 2015-07 |
-| [spike](https://github.com/balajsebastian/spike) | Always-on glucose display and loud alarm app for iOS and Android fed by Dexcom, LibreLinkUp or Nightscout. | glucose | GPL-3.0 | 4 | 2026-12 |
-| [glance](https://github.com/taejeong1126/glance) | Wear OS glucose monitoring app reading Dexcom Share, Nightscout and other sources. | Wear OS | GPL-3.0 | 2 | 2026-06 |
-| [lfhub](https://github.com/loopandlearn/lfhub) | Per-family server that drives LoopFollow badges, live activities and alarms over Apple push (alpha). | glucose | AGPL-3.0 | 2 | 2026-12 |
-| [LoopFollowAndroid](https://github.com/loopandlearn/LoopFollowAndroid) | Android version of LoopFollow for following a Loop or Nightscout user. | glucose | AGPL-3.0 | 0 | 2026-12 |
-
-## Nightscout API clients
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [python-nightscout](https://github.com/ps2/python-nightscout) (quiet) | Python client for the Nightscout API. | glucose | unknown | 26 | 2023-10 |
-| [NightscoutKit](https://github.com/mpangburn/NightscoutKit) (quiet) | Swift wrapper around the Nightscout API. | glucose | MIT | 8 | 2024-01 |
-| [cinnamon](https://github.com/ItsLimeNade/cinnamon) | Type-safe Nightscout client library for Rust. | glucose | MIT | 5 | 2026-10 |
-| [dcalc](https://github.com/nightscout/dcalc) (quiet) | JavaScript library that computes insulin on board, carbs on board and profile values from Nightscout data. | glucose | MIT | 5 | 2016-01 |
-| [nightscout](https://github.com/ecc1/nightscout) (quiet) | Go package for sending data to and reading data from Nightscout. | glucose | MIT | 4 | 2023-02 |
-| [NightscoutAPIClient](https://github.com/ivalkou/NightscoutAPIClient) (quiet) | Nightscout API client that lets Loop use a Nightscout site as a remote CGM source. | glucose | unknown | 4 | 2022-03 |
-| [GlucoPy](https://github.com/Matze1985/GlucoPy) (quiet) | Python module for reading glucose from Nightscout. | glucose | MIT | 2 | 2019-07 |
-| [goscout](https://github.com/jwoglom/goscout) (quiet) | CGM data manager in Go that speaks a Nightscout-compatible API. | glucose | unknown | 2 | 2021-05 |
-| [nightscout-api-client](https://github.com/ella7/nightscout-api-client) (quiet) | PHP client for Nightscout generated from its Swagger description. | glucose | Apache-2.0 | 2 | 2016-12 |
-| [nightscout-go](https://github.com/adamlounds/nightscout-go) | Experimental Nightscout-compatible server written in Go. | glucose | AGPL-3.0 | 1 | 2025-11 |
-| [NightscoutKit](https://github.com/LoopKit/NightscoutKit) | iOS framework that uploads to and fetches from Nightscout sites; used by Loop. | glucose | unknown | 1 | 2026-12 |
-| [ns-rest-client-v3](https://github.com/tanja3981/ns-rest-client-v3) (quiet) | Java library for the Nightscout REST API v3. | glucose | Apache-2.0 | 1 | 2019-08 |
-| [nightscout-client-dotnet](https://github.com/aMoNsTeR-dev/nightscout-client-dotnet) (quiet) | .NET REST client library for Nightscout. | glucose | unknown | 0 | 2024-06 |
-| [nightscout-rs](https://github.com/E-Allie/nightscout-rs) | Alpha Rust client with typed models for the Nightscout v3 API. | glucose | AGPL-3.0 | 0 | 2026-05 |
-
 ## Autotune and settings tools
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -699,6 +846,20 @@ The open continuous-glucose and insulin stack.
 | [autotune-cloud](https://github.com/nielsmaerten/autotune-cloud) (archived) | Ran oref0 autotune daily as a cloud service. | glucose | unknown | 3 | 2022-12 |
 | [AutoTuneSharp](https://github.com/Suchiman/AutoTuneSharp) (quiet) | C# port of the oref0 autotune algorithm. | glucose | unknown | 1 | 2022-12 |
 | [GetProfileJVM](https://github.com/p5nbTgip0r/GetProfileJVM) (quiet) | Kotlin converter from a Nightscout profile to the OpenAPS profile format. | glucose | unknown | 0 | 2021-05 |
+
+## Dexcom official API
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [dexcom-js](https://github.com/cerealcoder/dexcom-js) (quiet) | JavaScript client for the official Dexcom API. | Dexcom G6, Dexcom G7 | unknown | 11 | 2022-12 |
+| [dexcom_flutter](https://github.com/gcappon/dexcom_flutter) (quiet) | Flutter package for the official Dexcom web APIs. | Dexcom G6, Dexcom G7 | BSD-3-Clause | 5 | 2022-02 |
+| [glucose-gpt](https://github.com/haseeb-heaven/glucose-gpt) | Chat app that answers questions about a user's CGM glucose data through the official Dexcom REST API. | Dexcom | MIT | 5 | 2026-04 |
+| [sugarpull](https://github.com/tjhorner/sugarpull) (quiet) | Command-line tool for downloading Dexcom Clarity data. | Dexcom G6, Dexcom G7 | MIT | 5 | 2024-05 |
+| [dexcom-openapi-schema](https://github.com/pfun-health/dexcom-openapi-schema) | OpenAPI schema for the official Dexcom Developer API. | Dexcom G6, Dexcom G7 | Apache-2.0 | 4 | 2025-05 |
+| [Dexcom.API](https://github.com/madenwala/Dexcom.API) (quiet) | .NET client for the official Dexcom API. | Dexcom G6, Dexcom G7 | unknown | 3 | 2019-05 |
+| [dexcom-php-sdk](https://github.com/craymend/dexcom-php-sdk) | PHP wrapper for the official Dexcom API. | Dexcom G6, Dexcom G7 | MIT | 2 | 2026-04 |
+| [dexcom-api-sample-node](https://github.com/srayanki-dexcom/dexcom-api-sample-node) | Sample Node.js app showing Dexcom API v3 OAuth and data access. | Dexcom G6, Dexcom G7 | unknown | 1 | 2026-02 |
+| [Dexcom Developer API](https://developer.dexcom.com/docs/dexcomv3/endpoint-overview) | Dexcom's official OAuth API (v3) for EGVs, events, calibrations and devices from G6, G7 and ONE; sandbox free, production needs approval. | Dexcom G6, Dexcom G7, Dexcom ONE, Dexcom ONE+ | proprietary, registration |  |  |
 
 ## Nightscout server
 
@@ -728,19 +889,6 @@ The open continuous-glucose and insulin stack.
 | [nightscout_exporter](https://github.com/dabear/nightscout_exporter) (quiet) | Prometheus exporter for Nightscout metrics. | glucose | unknown | 1 | 2016-11 |
 | [Nightscout Reporter](https://nightscout-reporter.zreptil.de) | Web app that builds printable PDF reports (AGP, daily graphs, statistics) from a Nightscout site. | glucose | unknown |  |  |
 
-## Dexcom official API
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [dexcom-js](https://github.com/cerealcoder/dexcom-js) (quiet) | JavaScript client for the official Dexcom API. | Dexcom G6, Dexcom G7 | unknown | 11 | 2022-12 |
-| [dexcom_flutter](https://github.com/gcappon/dexcom_flutter) (quiet) | Flutter package for the official Dexcom web APIs. | Dexcom G6, Dexcom G7 | BSD-3-Clause | 5 | 2022-02 |
-| [sugarpull](https://github.com/tjhorner/sugarpull) (quiet) | Command-line tool for downloading Dexcom Clarity data. | Dexcom G6, Dexcom G7 | MIT | 5 | 2024-05 |
-| [dexcom-openapi-schema](https://github.com/pfun-health/dexcom-openapi-schema) | OpenAPI schema for the official Dexcom Developer API. | Dexcom G6, Dexcom G7 | Apache-2.0 | 4 | 2025-05 |
-| [Dexcom.API](https://github.com/madenwala/Dexcom.API) (quiet) | .NET client for the official Dexcom API. | Dexcom G6, Dexcom G7 | unknown | 3 | 2019-05 |
-| [dexcom-php-sdk](https://github.com/craymend/dexcom-php-sdk) | PHP wrapper for the official Dexcom API. | Dexcom G6, Dexcom G7 | MIT | 2 | 2026-04 |
-| [dexcom-api-sample-node](https://github.com/srayanki-dexcom/dexcom-api-sample-node) | Sample Node.js app showing Dexcom API v3 OAuth and data access. | Dexcom G6, Dexcom G7 | unknown | 1 | 2026-02 |
-| [Dexcom Developer API](https://developer.dexcom.com/docs/dexcomv3/endpoint-overview) | Dexcom's official OAuth API (v3) for EGVs, events, calibrations and devices from G6, G7 and ONE; sandbox free, production needs approval. | Dexcom G6, Dexcom G7, Dexcom ONE, Dexcom ONE+ | proprietary, registration |  |  |
-
 ## Formats and standards
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -752,17 +900,6 @@ The open continuous-glucose and insulin stack.
 | [cgm](https://github.com/HL7/cgm) | HL7 FHIR implementation guide for exchanging continuous glucose monitoring data. | glucose | unknown | 2 | 2025-09 |
 | [gdef](https://github.com/glucometers-tech/gdef) (archived) | Draft Glucose Data Exchange Format. | glucose | unknown | 1 | 2017-09 |
 
-## Glucose prediction
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [T1DMAI](https://github.com/0xdeadf1sh/T1DMAI) | Model zoo of glucose forecasters trained and tested on one person's own data. | glucose | MIT | 89 | 2026-12 |
-| [Deep-Residual-Time-Series-Forecasting](https://github.com/MLD3/Deep-Residual-Time-Series-Forecasting) (quiet) | OhioT1DM 2020 challenge entry with pre-trained weights for glucose forecasting. | glucose | unknown | 10 | 2021-02 |
-| [Glucose-ML-Project](https://github.com/Augmented-Health-Lab/Glucose-ML-Project) | Evolving collection of public continuous-glucose datasets for machine learning. | glucose | MIT | 8 | 2026-10 |
-| [glucose-forecasting](https://github.com/GlucoseDAO/glucose-forecasting) | Multimodal glucose-forecasting pipeline with standard baselines and cross-cohort evaluation. | glucose | unknown | 4 | 2026-09 |
-| [phy-predict](https://github.com/checoisback/phy-predict) (quiet) | Glucose prediction with a physiological glucose-insulin model and a particle filter. | glucose | unknown | 1 | 2023-03 |
-| [awesome_diabetes_cgm_csii_datasets](https://github.com/janvv/awesome_diabetes_cgm_csii_datasets) | Review of public T1D datasets with CGM and insulin-pump data. | glucose | MIT | 0 | 2026-04 |
-
 ## Diabetes
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -770,6 +907,7 @@ The open continuous-glucose and insulin stack.
 | [T1DMDROID](https://github.com/0xdeadf1sh/T1DMDROID) | Personal Android app for Type 1 diabetes tracking. | glucose | MIT | 18 | 2026-12 |
 | [t1-arc](https://github.com/gregorgregor25/t1-arc) | Local-first Android app combining type 1 diabetes data with Health Connect health data. | Android | MIT | 17 | 2026-12 |
 | [ggc](https://github.com/andyrozman/ggc) (quiet) | GNU Gluco Control, a long-running Java diabetes management app. | glucose | GPL-2.0 | 4 | 2024-04 |
+| [Nov Open Reader](https://f-droid.org/packages/net.cacheux.nvp.app) | Reads dose and history data from Novo Nordisk NovoPen 6 and NovoPen Echo Plus insulin pens over NFC. | NovoPen 6, NovoPen Echo Plus | Apache-2.0 |  |  |
 
 ## Data donation
 

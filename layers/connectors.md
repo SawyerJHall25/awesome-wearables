@@ -2,9 +2,9 @@
 
 MCP servers and other bridges between health data and AI assistants.
 
-643 projects in 36 groups. Generated from [`data/projects/connectors.jsonl`](../data/projects/connectors.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+694 projects in 36 groups. Generated from [`data/projects/connectors.jsonl`](../data/projects/connectors.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[Garmin](#garmin) · [Dexcom, Libre and Nightscout](#dexcom-libre-and-nightscout) · [Multi-vendor](#multi-vendor) · [COROS](#coros) · [Apple Health](#apple-health) · [Zepp, Amazfit and Xiaomi](#zepp-amazfit-and-xiaomi) · [Withings](#withings) · [Oura](#oura) · [Strava](#strava) · [WHOOP](#whoop) · [AI pendants and glasses](#ai-pendants-and-glasses) · [Fitbit and Google Health](#fitbit-and-google-health) · [Health Connect](#health-connect) · [intervals.icu](#intervalsicu) · [Scales and blood pressure](#scales-and-blood-pressure) · [TrainingPeaks](#trainingpeaks) · [Huawei](#huawei) · [Polar](#polar) · [EEG and lab instruments](#eeg-and-lab-instruments) · [Samsung Health](#samsung-health) · [CPAP](#cpap) · [Ultrahuman](#ultrahuman) · [Hevy](#hevy) · [Suunto](#suunto) · [Eight Sleep](#eight-sleep) · [Nutrition](#nutrition) · [Peloton](#peloton) · [Gadgetbridge](#gadgetbridge) · [Other devices](#other-devices) · [Runalyze](#runalyze) · [Wahoo](#wahoo) · [Health record](#health-record) · [iGPSport](#igpsport) · [Training](#training) · [Wellness](#wellness) · [Zwift](#zwift)
+[Garmin](#garmin) · [Dexcom, Libre and Nightscout](#dexcom-libre-and-nightscout) · [Multi-vendor](#multi-vendor) · [Apple Health](#apple-health) · [COROS](#coros) · [Zepp, Amazfit and Xiaomi](#zepp-amazfit-and-xiaomi) · [Withings](#withings) · [Oura](#oura) · [Strava](#strava) · [WHOOP](#whoop) · [Fitbit and Google Health](#fitbit-and-google-health) · [AI pendants and glasses](#ai-pendants-and-glasses) · [Health Connect](#health-connect) · [Scales and blood pressure](#scales-and-blood-pressure) · [intervals.icu](#intervalsicu) · [TrainingPeaks](#trainingpeaks) · [Huawei](#huawei) · [Polar](#polar) · [EEG and lab instruments](#eeg-and-lab-instruments) · [Samsung Health](#samsung-health) · [CPAP](#cpap) · [Ultrahuman](#ultrahuman) · [Eight Sleep](#eight-sleep) · [Hevy](#hevy) · [Suunto](#suunto) · [Other devices](#other-devices) · [Nutrition](#nutrition) · [Peloton](#peloton) · [Gadgetbridge](#gadgetbridge) · [Runalyze](#runalyze) · [Wahoo](#wahoo) · [Health record](#health-record) · [iGPSport](#igpsport) · [Training](#training) · [Wellness](#wellness) · [Zwift](#zwift)
 
 ## Garmin
 
@@ -31,6 +31,7 @@ MCP servers and other bridges between health data and AI assistants.
 | [garmin-mcp](https://github.com/davidmosiah/garmin-mcp) | Local MCP server for Garmin Body Battery, HRV, sleep and training data. | Garmin watches, Garmin | MIT | 15 | 2026-12 |
 | [prompt-garmin-workout](https://github.com/veelenga/prompt-garmin-workout) | Chrome extension that asks GPT to write workouts into Garmin Connect. | Garmin watches | MIT | 14 | 2026-09 |
 | [kaiord](https://github.com/pablo-albaladejo/kaiord) | TypeScript SDK, command-line tool and MCP server that convert workouts and activities between FIT, TCX, ZWO and Garmin formats. | Garmin watches, Garmin, WHOOP | MIT | 13 | 2026-12 |
+| [garmin-express bridge to Strava](https://github.com/salomvary/gramin-express) (quiet) | Syncs activities from any Garmin device to Strava. | Garmin | MIT | 12 | 2022-04 |
 | [garmin-grafana-mcp-server](https://github.com/ghighi3f/garmin-grafana-mcp-server) | MCP server over the garmin-grafana InfluxDB store, so an agent reads already-synced Garmin data. | Garmin watches, Garmin | MIT | 12 | 2026-06 |
 | [Threshold](https://github.com/KareemmSayed/Threshold) | Garmin MCP server on Cloudflare Workers with readiness, HRV, training load and FIT file analysis. | Garmin watches, Garmin | MIT | 12 | 2026-11 |
 | [garmer](https://github.com/garrza/garmer) | Garmin data command-line tool meant for OpenClaw agents. | Garmin watches | unknown | 11 | 2026-02 |
@@ -51,18 +52,22 @@ MCP servers and other bridges between health data and AI assistants.
 | [garmin-stats-ai](https://github.com/dandwhelan/garmin-stats-ai) | Self-hosted Claude coach for Garmin data that also reads a Bluetooth smart scale and CGM data. | Garmin watches, Garmin | MIT | 7 | 2026-12 |
 | [garmin_mcp](https://github.com/k8sautom8/garmin_mcp) | Garmin MCP server with MFA support that can add weigh-ins and body composition. | Garmin watches | MIT | 7 | 2025-11 |
 | [go-garmin](https://github.com/llehouerou/go-garmin) | Go client library and command-line tool for Garmin Connect with an MCP server. | Garmin watches | unknown | 7 | 2026-02 |
+| [fitlek](https://github.com/sesh/fitlek) (quiet) | Adds a randomised workout to Garmin Connect. | Garmin | unknown | 6 | 2024-02 |
 | [garmin-cn-mcp](https://github.com/xinyuxinyuxintaihaohao/garmin-cn-mcp) | MCP server for Garmin Connect China accounts (Chinese README). | Garmin watches | MIT | 6 | 2026-06 |
 | [garmin-coach-mcp](https://github.com/Alejandrlucena/garmin-coach-mcp) | MCP server with 95 Garmin Connect tools and a web viewer (Spanish README). | Garmin watches | unknown | 6 | 2026-07 |
 | [garmin-personal-mcp](https://github.com/Shape-Calendar/garmin-personal-mcp) | MCP server for the user's own Garmin data using a Personal API key. | Garmin watches | MIT | 6 | 2026-10 |
 | [garmin-stride](https://github.com/tysee/garmin-stride) | Local-first Garmin training companion with a command-line tool and MCP server. | Garmin watches | MIT | 6 | 2026-12 |
 | [garmin-workouts-mcp](https://github.com/brunosantos/garmin-workouts-mcp) | MCP server that reads Garmin activities and writes workouts and plans to the Garmin calendar. | Garmin watches | MIT | 6 | 2026-04 |
+| [ha-garmin-dashboard](https://github.com/hozdemir/ha-garmin-dashboard) | Home Assistant panel that finds a user's Garmin Connect sensors automatically and shows them. | Garmin | MIT | 6 | 2026-11 |
 | [tracing-run](https://github.com/yuchong-li/tracing-run) | Mobile-first training analysis for runners built on Garmin data and the user's own LLM. | Garmin watches | MIT | 6 | 2026-06 |
 | [divetracx](https://github.com/michidk/divetracx) (archived) | Self-hosted dive log that imports from Garmin and DiveMate and serves a read-only MCP endpoint. | Garmin watches, Garmin | MIT | 5 | 2026-12 |
 | [garmin-connect-mcp](https://github.com/leewnsdud/garmin-connect-mcp) | MCP server that feeds Garmin running data to an LLM and creates running workouts (Korean README). | Garmin watches | unknown | 5 | 2026-02 |
 | [garmin-connect-skill](https://github.com/ZXFqwert/garmin-connect-skill) | Skill that connects Garmin watch data to OpenClaw, including mainland China accounts. | Garmin watches | unknown | 5 | 2026-03 |
 | [garmin-mcp](https://github.com/tamcore/garmin-mcp) | Garmin Connect MCP server written in Go. | Garmin watches | MIT | 5 | 2026-12 |
+| [mapmyrun-to-garmin](https://github.com/blaskovicz/mapmyrun-to-garmin) (quiet) | Website that exports MapMyRun routes and imports them into Garmin Connect. | Garmin Connect | unknown | 5 | 2018-07 |
 | [PenguCoach](https://github.com/Borderlane-HA/PenguCoach) | Self-hosted training platform with Garmin data, FIT analysis, recovery metrics and AI coaching. | Garmin watches | unknown | 5 | 2026-11 |
 | [ai-garmin-trainer](https://github.com/eye1/ai-garmin-trainer) | Private AI coach for Garmin data that runs on the user's computer with a model they choose. | Garmin watches | Apache-2.0 | 4 | 2026-12 |
+| [Coach-Claudio](https://github.com/Escoto/Coach-Claudio) | AI training coach that plans and reviews sessions from Garmin, Strava or CSV data. | Garmin, Strava | GPL-3.0 | 4 | 2026-04 |
 | [garmin-mcp-server](https://github.com/bmccarn/garmin-mcp-server) | MCP server with 34 tools for Garmin health metrics, workouts and reports, in Python with Docker. | Garmin watches | MIT | 4 | 2026-11 |
 | [garmin-skill](https://github.com/nftechie/garmin-skill) | Garmin Connect skill for Claude Code and OpenClaw. | Garmin watches | unknown | 4 | 2026-02 |
 | [Garmin-Workout-Pipeline](https://github.com/k-schmidt/Garmin-Workout-Pipeline) | Builds and uploads Garmin workouts from YAML or plain language through a command-line tool and MCP server. | Garmin watches | MIT | 4 | 2026-04 |
@@ -70,9 +75,13 @@ MCP servers and other bridges between health data and AI assistants.
 | [GC-MCP](https://github.com/macakdev/GC-MCP) | MCP server that connects assistants to Garmin Connect health metrics and training load. | Garmin watches | unknown | 4 | 2026-08 |
 | [local-fitness](https://github.com/natejswenson/local-fitness) | Running coach that turns Garmin data into daily briefings and an adaptive plan, driven over MCP. | Garmin watches | MIT | 4 | 2026-12 |
 | [mcp-garmin](https://github.com/StefanOOEOrg/mcp-garmin) | MCP server exposing eleven read-only Garmin Connect tools, built on garth-ng. | Garmin watches, Garmin | MIT | 4 | 2026-11 |
+| [ai-run-workout-builder-garmin](https://github.com/maidi29/ai-run-workout-builder-garmin) | Turns text, screenshots or mood notes into running workouts that are pushed to a Garmin watch. | Garmin | unknown | 3 | 2026-10 |
 | [athletly-backend](https://github.com/RnltLabs/athletly-backend) | Backend for an LLM coaching agent that talks with athletes about their Garmin data. | Garmin watches | MIT | 3 | 2026-05 |
+| [claude-coach](https://github.com/dwedigital/claude-coach) | Endurance coaching setup that runs in Claude Code and works from training files from Garmin and Strava. | Garmin, Strava | MIT | 3 | 2026-07 |
 | [claude-garmin-mcp](https://github.com/yershalom/claude-garmin-mcp) | Free, private MCP server on Cloudflare Workers using Garmin's official Personal API. | Garmin watches | MIT | 3 | 2026-11 |
+| [Claude4Garmin](https://github.com/beccasolomont/Claude4Garmin) | Connects Garmin sleep, recovery and training data to Claude for coaching questions. | Garmin | unknown | 3 | 2026-03 |
 | [coach-mcp](https://github.com/snoozelieb/coach-mcp) | Opinionated AI training coach as an MCP server over Garmin data. | Garmin watches | MIT | 3 | 2026-11 |
+| [fitness-monitor-and-assistant](https://github.com/fdsimoes-git/fitness-monitor-and-assistant) | Raspberry Pi platform that feeds Garmin metrics to a Claude-powered Telegram assistant and a dashboard. | Garmin | MIT | 3 | 2026-07 |
 | [garmin-cf-mcp](https://github.com/shyim/garmin-cf-mcp) | Multi-tenant Garmin Connect MCP server on Cloudflare Workers with a public hosted instance. | Garmin watches | MIT | 3 | 2026-11 |
 | [garmin-connect-health](https://github.com/dw1161/garmin-connect-health) | OpenClaw skill for 40-plus Garmin Connect metrics including sleep, HRV, stress and race predictions. | Garmin watches | unknown | 3 | 2026-08 |
 | [garmin-mcp](https://github.com/Sinfjell/garmin-mcp) | Read-only Garmin MCP server for activities, sleep, heart rate and Body Battery. | Garmin watches | MIT | 3 | 2026-11 |
@@ -80,16 +89,24 @@ MCP servers and other bridges between health data and AI assistants.
 | [garmin-sailing-mcp](https://github.com/vinicius-saraiva/garmin-sailing-mcp) | MCP server for sailing analysis from Garmin GPS tracks and Open-Meteo weather. | Garmin watches | unknown | 3 | 2026-03 |
 | [garmin-workouts-mcp](https://github.com/pranciskus/garmin-workouts-mcp) | Garmin Connect workouts MCP server with strength-workout support. | Garmin watches | MIT | 3 | 2026-03 |
 | [garmincn-mcp](https://github.com/guaidaoyiyoudao/garmincn-mcp) | MCP server for Garmin China users' health data (Chinese README). | Garmin watches | unknown | 3 | 2025-05 |
+| [ha-garmin-livetrack](https://github.com/tjuuljensen/ha-garmin-livetrack) | Home Assistant integration that brings Garmin LiveTrack sessions into Home Assistant. | Garmin | MIT | 3 | 2026-11 |
+| [ha-garmin-livetrack-monitor](https://github.com/aikrana/ha-garmin-livetrack-monitor) | Home Assistant integration that follows Garmin LiveTrack runs and rides in real time, with position, speed and heart rate. | Garmin | MIT | 3 | 2026-12 |
 | [openclaw-skill-garmin-connect](https://github.com/thebyteio/openclaw-skill-garmin-connect) | OpenClaw skill that fetches Garmin metrics, sleep and Body Battery for recovery-aware nudges. | Garmin watches | unknown | 3 | 2026-02 |
 | [slipstream](https://github.com/yhecht/slipstream) | Self-hosted Garmin training chat for Claude and ChatGPT, offered as a free alternative to Strava's paid MCP. | Garmin watches | MIT | 3 | 2026-09 |
+| [dsh-garmin-coach](https://github.com/csustyang/dsh-garmin-coach) | DeepSeek Harness plugin that syncs Garmin Connect activity, health and HRV data for AI training advice and plans. | Garmin | MIT | 2 | 2026-09 |
 | [garmin-ai-notifier](https://github.com/deep0410/garmin-ai-notifier) | Pulls Garmin Connect into SQLite and sends a daily AI brief. | Garmin | MIT | 2 | 2026-09 |
 | [garmin-connect-api](https://github.com/happyc0der/garmin-connect-api) | Reads and writes Garmin Connect activities, strength sets, health data, workouts and weigh-ins over MCP or HTTP. | Garmin watches | MIT | 2 | 2026-10 |
 | [garmin-insights-mcp](https://github.com/durely/garmin-insights-mcp) | MCP server on Garmin's Personal API that caches the full history locally. | Garmin watches | Apache-2.0 | 2 | 2026-11 |
 | [garmin-mcp](https://github.com/colincooperio/garmin-mcp) | MCP server for Garmin data on the official Personal API, with no password. | Garmin watches | unknown | 2 | 2026-12 |
 | [garmin-mcp](https://github.com/tomkp/garmin-mcp) | MCP server on Garmin's official Personal API for activities, sleep, HRV and health data. | Garmin watches | MIT | 2 | 2026-12 |
+| [paicer-claude-plugin](https://github.com/cvitan/paicer) | Claude Code skills that create training plans and sync them to Garmin Connect. | Garmin | MIT | 2 | 2026-09 |
+| [@duongtungls/garmin-mcp](https://github.com/duongtungls/garmin-mcp) | MCP server for Garmin Connect covering activities, sleep, weight, workouts and training metrics for an AI assistant. | Garmin | MIT | 1 | 2026-12 |
+| [@mrfentmen/tcx-mcp](https://github.com/mrfentmen/awesome-servers) | MCP server that parses TCX training files and validates activities, laps, time and distance for an AI assistant. | Garmin, Suunto | MIT | 1 | 2026-12 |
 | [coach-mcp-for-garmin](https://github.com/ivgenich/coach-mcp-for-garmin) | Self-hosted Garmin MCP server that computes daily and weekly training status with fixed rules on the server. | Garmin watches | MIT | 1 | 2026-12 |
+| [garmin-coach-mcp](https://github.com/Yeisonfjrd/garmin-coach-mcp) | MCP server that writes structured multi-sport training plans into Garmin Connect, with scheduling and performance metrics. | Garmin | MIT | 1 | 2026-10 |
 | [garmin-codemode-mcp](https://github.com/bidulelabs/garmin-codemode-mcp) | Garmin Connect MCP server in code mode: the model writes a script and only the answer enters its context. | Garmin watches | MIT | 1 | 2026-12 |
 | [garmin-dynamic-mcp](https://github.com/fabriziodebortoli/garmin-dynamic-mcp) (archived) | Read-only MCP server for the Garmin Personal API with the key kept in the OS keychain. | Garmin watches | MIT | 1 | 2026-11 |
+| [garmin-personal-api-mcp](https://github.com/aaronhaddad/garmin-connect-mcp-claude-connector) | MCP server for a person's Garmin Connect activities, sleep, HRV, Body Battery and weight via the Personal API. | Garmin | MIT | 1 | 2026-11 |
 | [hybridlog](https://github.com/Imgrund/hybridlog) | Mirrors Garmin Connect into PostgreSQL, computes training load and serves it to Claude and ChatGPT over MCP. | Garmin watches | MIT | 1 | 2026-12 |
 | [ownmetrics-mcp](https://github.com/badisbenhamida/ownmetrics-mcp) | MCP server for questions about the user's own Garmin data via the Personal API. | Garmin watches | MIT | 1 | 2026-10 |
 | [caddie-mcp](https://github.com/mbrionesalvarez/caddie-mcp) | AI golf caddie that reads the user's Garmin golf shot data over MCP. | Garmin watches | MIT | 0 | 2026-08 |
@@ -216,10 +233,13 @@ MCP servers and other bridges between health data and AI assistants.
 | [mcp](https://github.com/athletedata-health/mcp) | MCP server client for a hosted aggregator covering Garmin, Oura, WHOOP, Hevy and about 35 other apps. | Garmin, Oura, WHOOP | MIT | 3 | 2026-10 |
 | [mcp-server](https://github.com/tredict-com/mcp-server) | Docs and config for Tredict's official hosted MCP server. | heart-rate, hrv, sleep, steps, activity | registration | 3 | 2026-04 |
 | [strideflux](https://github.com/GbComG/strideflux) | Local-first running platform joining Garmin, COROS and manual data for agent-assisted training (Chinese README). | heart-rate, hrv, sleep, steps, activity | MIT | 3 | 2026-12 |
+| [tactwell](https://github.com/benkilcoyne10-dev/tactwell) | Self-hosted assistant that answers from Apple Health, WHOOP and Garmin data, using Claude or a local model. | Garmin, WHOOP | Apache-2.0 | 3 | 2026-12 |
 | [wearable-analysis-skill](https://github.com/tonyazhuuki/wearable-analysis-skill) | Literature-first n-of-1 analysis skill for WHOOP, Oura and Garmin exports in Claude Code. | heart-rate, hrv, sleep, steps, activity | unknown | 3 | 2026-07 |
 | [wellness-project-mcp](https://github.com/turnnoblindeye/wellness-project-mcp) | Hosted MCP server that connects Apple Health, Fitbit, Oura and Health Connect to Claude and ChatGPT. | Fitbit, Oura | MIT | 3 | 2026-11 |
 | [macrofactor-mcp](https://github.com/NasserAlbusaidi/macrofactor-mcp) | MCP server that joins MacroFactor nutrition with Garmin training for recovery and fuelling decisions. | heart-rate, hrv, sleep, steps, activity | MIT | 2 | 2026-07 |
 | [cadence](https://github.com/rajanshxrma/cadence) | Pulls WHOOP and Apple Health into one local store and serves it to Claude over MCP. | heart-rate, hrv, sleep, steps, activity | MIT | 1 | 2026-12 |
+| [catence](https://github.com/rifusaki/catence) | Local MCP server that gives AI assistants normalized Garmin, Intervals.icu and Strava data. | Garmin | AGPL-3.0 | 1 | 2026-12 |
+| [health-mcp](https://github.com/lukaisailovic/health-mcp) | Self-hosted MCP server that gives an assistant a person's nutrition, biomarkers and wearable data from Oura and WHOOP. | Oura Ring, WHOOP | MIT | 1 | 2026-07 |
 | [aidlab-mcp](https://github.com/Aidlab/aidlab-mcp) | Aidlab's own MCP server for data from its chest-strap wearable. | Aidlab | MIT | 0 | 2026-10 |
 | [claude-plugin](https://github.com/telo-inc/claude-plugin) | Telo's Claude plugin: skills plus an Apple Health connector for its hosted service. | heart-rate, hrv, sleep, steps, activity | MIT | 0 | 2026-10 |
 | [health-mcp](https://github.com/almostjacked/health-mcp) | Health data as an MCP layer in the user's own Supabase. | heart-rate, hrv, sleep, steps, activity | MIT | 0 | 2026-08 |
@@ -230,6 +250,55 @@ MCP servers and other bridges between health data and AI assistants.
 | [rn-connected-health](https://github.com/Sumeyya-Eser/rn-connected-health) | Claude Code plugin with skills for building React Native apps that read BLE health devices into HealthKit and Health Connect. | heart-rate, hrv, sleep, steps, activity | MIT | 0 | 2026-09 |
 | [vital-agent-sync](https://github.com/Coooder-Crypto/vital-agent-sync) | Local-first Apple Health connector for WorkBuddy and other MCP agents. | heart-rate, hrv, sleep, steps, activity | MIT | 0 | 2026-11 |
 | [Marrow Health: Apple Health for your AI](https://marrowhealthapp.com/connect) | Your Apple Health data, food diary and lifts, for ChatGPT, Claude and Gemini. Approved on iPhone. |  | unknown |  |  |
+
+## Apple Health
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [apple-health-mcp](https://github.com/neiltron/apple-health-mcp) | Local MCP server that loads an Apple Health export and answers questions about sleep, workouts and heart data. | Apple Watch | MIT | 580 | 2026-11 |
+| [apple-health-mcp-server](https://github.com/the-momentum/apple-health-mcp-server) | MCP server that queries an Apple Health XML export with DuckDB; from the team behind Open Wearables. | Apple Watch | MIT | 292 | 2026-07 |
+| [health-auto-export-mcp-server](https://github.com/HealthyApps/health-auto-export-mcp-server) | MCP server that reads data pushed by the paid Health Auto Export iPhone app. | Apple Watch | MIT | 73 | 2026-05 |
+| [apple-health-ai-bridge](https://github.com/roian6/apple-health-ai-bridge) | Open-source iPhone app plus MCP server that syncs Apple Health to the user's own computer for any AI agent. | Apple Watch | Apache-2.0 | 41 | 2026-12 |
+| [apple-health-ai-assistant](https://github.com/praveenweb/apple-health-ai-assistant) | Loads an Apple Health export into a database and lets an LLM answer questions over it. | Apple Watch | unknown | 23 | 2025-01 |
+| [apple-watch-health-mcp](https://github.com/ice-star-blue/apple-watch-health-mcp) | Self-hosted bridge that serves Apple Health and Apple Watch data from a companion app to ChatGPT and MCP clients. | Apple Watch | MIT | 21 | 2026-07 |
+| [applewatch-openclaw-health-adviser](https://github.com/sontjer/applewatch-openclaw-health-adviser) | OpenClaw and Hermes pipeline that scores Apple Watch data, raises alerts and pushes advice messages. | Apple Watch | MIT | 21 | 2026-08 |
+| [mibly-apple-health-mcp](https://github.com/littlenew117/mibly-apple-health-mcp) | MCP server that serves Apple Health data collected by the Mibly iPhone app. | Apple Watch | MIT | 17 | 2026-12 |
+| [health-export-mcp](https://github.com/PhilipAD/health-export-mcp) | MCP server for data exported by the MetricBridge iPhone app: 194 metrics and 21 tools over stdio or HTTP. | Apple Watch | MIT | 13 | 2026-12 |
+| [health4ai](https://github.com/jefflitt1/health4ai) | iPhone app and MCP server that put Apple Health data in reach of AI assistants. | Apple Watch | MIT | 13 | 2026-12 |
+| [loopback-training-server](https://github.com/aderaaij/loopback-training-server) | Self-hosted running-coach server: an assistant plans training from Apple Health data and sends workouts to the Watch. | Apple Watch | MIT | 12 | 2026-12 |
+| [healthmirror-mcp](https://github.com/mlyxz/healthmirror-mcp) | Local MCP server for Apple Health data that the HealthMirror iPhone app syncs to a Mac; makes no network calls. | Apple Watch | MIT | 11 | 2026-06 |
+| [apple-health-analysis](https://github.com/labrinyang/apple-health-analysis) | Claude Code skill that runs statistical analyses and charts on an Apple Health export. | Apple Watch | MIT | 10 | 2026-03 |
+| [apple-health-mcp-server](https://github.com/vpetersson/apple-health-mcp-server) | Fast MCP server that queries an Apple Health export from a local database. | Apple Watch | MIT | 10 | 2026-12 |
+| [pwa-health-auto-export](https://github.com/jenny369266-hash/pwa-health-auto-export) | Receiver that lets a web app or AI backend take data from the Health Auto Export iPhone app (Chinese README). | Apple Watch | MIT | 7 | 2026-12 |
+| [vital2ai](https://github.com/agalbourdin/vital2ai) | iPhone app that exports Apple Health data as clean CSV files for pasting into ChatGPT, Gemini or Claude. | Apple Watch | MIT | 7 | 2026-02 |
+| [HeartQL](https://github.com/byte/HeartQL) | Turns an Apple Health export into a SQLite database that coding agents can query. | Apple Watch | MIT | 6 | 2026-01 |
+| [loopback-training-app](https://github.com/aderaaij/loopback-training-app) | iPhone and Apple Watch app for the Loopback running coach; carries plans written by an assistant to the Watch. | Apple Watch | MIT | 6 | 2026-12 |
+| [Vitalink](https://github.com/RyanLisse/Vitalink) | macOS command-line tool and MCP server that reads HealthKit data on the Mac. | Apple Watch | unknown | 6 | 2026-01 |
+| [apple-health-mcp](https://github.com/davidmosiah/apple-health-mcp) | Local MCP server that parses an Apple Health export for activity, sleep, heart, HRV and workouts. | Apple Watch | MIT | 5 | 2026-12 |
+| [marrow-mcp](https://github.com/MarrowHealth/marrow-mcp) | Self-hosted mirror and MCP server for the Marrow app's copy of Apple Health data. | Apple Watch | MIT | 5 | 2026-12 |
+| [apple-watch-skill-for-openclaw-and-claude-code](https://github.com/LainNet-42/apple-watch-skill-for-openclaw-and-claude-code) | Skill for OpenClaw and Claude Code that syncs Apple Watch health data. | Apple Watch | unknown | 4 | 2026-02 |
+| [openclaw-healthsync](https://github.com/0xifis/openclaw-healthsync) | Sync between Apple HealthKit and OpenClaw agents. | Apple Watch | unknown | 4 | 2026-02 |
+| [relate-hackathon-team](https://github.com/ma3u/relate-hackathon-team) | Personal health graph joining lab reports and Apple Watch data, queried by Claude over MCP. | Apple Watch | Apache-2.0 | 4 | 2026-12 |
+| [apple-health-mcp](https://github.com/smarzola/apple-health-mcp) | MCP server that queries an Apple Health export. | Apple Watch | MIT | 3 | 2026-06 |
+| [apple-health-mcp-server](https://github.com/hanzoai/apple-health-mcp-server) | MCP server that indexes Apple Health XML exports in Elasticsearch for natural-language queries. | Apple Watch | MIT | 3 | 2026-11 |
+| [apple-health-shortcuts-mcp](https://github.com/Aimee1129/apple-health-shortcuts-mcp) | Cloudflare Worker MCP server fed by an Apple Shortcuts automation, exposing three read-only Apple Health tools. | Apple Watch | MIT | 3 | 2026-07 |
+| [apple-health-skill](https://github.com/nftechie/apple-health-skill) | Apple Health skill for Claude Code and OpenClaw covering workout insights and sleep trends. | Apple Watch | unknown | 3 | 2026-02 |
+| [dotworkout](https://github.com/javierferrersb/dotworkout) | MCP server that lets an assistant build custom Apple Watch workouts as .workout files, with a reverse-engineered codec. | Apple Watch | unknown | 3 | 2026-12 |
+| [healthsyncy](https://github.com/idan-rubin/healthsyncy) | Self-hosted Apple Health activity sync with a read-only MCP connector, in C# and .NET. | Apple Watch | MIT | 3 | 2026-11 |
+| [ActiveRings](https://github.com/MulletBoy/activerings) | Home Assistant integration for steps and exercise rings from Apple Health. | steps, activity | MIT | 2 | 2026-12 |
+| [apple-health-mcp](https://github.com/daveremy/apple-health-mcp) | MCP server that reads Apple Health CSV exports made by Health Auto Export for AI assistants. |  | MIT | 2 | 2026-08 |
+| [healthaccess-mcp](https://github.com/leonhardprinz/healthaccess-mcp) | Local MCP server over a folder of Apple Health JSON written by the Health Access app; sends plans back to the Watch. | Apple Watch | MIT | 2 | 2026-12 |
+| [healthkit-cli](https://github.com/rakshith48/healthkit-cli) | CLI that queries a person's Apple HealthKit data from their iPhone and works as a bridge for Claude Code. |  | MIT | 2 | 2026-04 |
+| [syncky-open](https://github.com/syncky/syncky-open) | Two-way Apple Health protocol, MCP server and reference agent, end-to-end encrypted. | Apple Watch | Apache-2.0 | 2 | 2026-12 |
+| [vaultbeat-apple-health](https://github.com/Fino-wind/vaultbeat-apple-health) | MCP server for Claude that decrypts end-to-end-encrypted HealthKit data from the VaultBeat app on the Mac. | Apple Watch | MIT | 2 | 2026-12 |
+| [VitalRings](https://github.com/MulletBoy/vitalrings) | Home Assistant integration that shows heart and fitness ring data from Apple Health. | heart-rate | MIT | 2 | 2026-12 |
+| [ownchart-hk-mcp-bridge](https://github.com/nickpdawson/ownchart-hk-mcp-bridge) | Local MCP bridge that connects Claude Desktop and Claude Code to an iOS app's HealthKit MCP server. |  | MIT | 1 | 2026-05 |
+| [apple-health-export-mcp](https://github.com/burakdirin/apple-health-export-mcp) | MCP server that queries an Apple Health export.zip through SQLite, with coaching prompts. | Apple Watch | MIT | 0 | 2026-06 |
+| [Coach](https://github.com/LeoBrunet/Coach) | iPhone and Watch training app whose coach is Claude, reached through a custom MCP connector. | Apple Watch | unknown | 0 | 2026-10 |
+| [healthfolder](https://github.com/CloudCorpRecords/healthfolder) | Reads a folder of Apple Watch workouts and vitals written by the Health Access app and writes training plans back. | Apple Watch | MIT | 0 | 2026-11 |
+| [HealthMCP](https://github.com/iddogino/HealthMCP) | Free iPhone app that bridges Apple Health to AI assistants over MCP with a user-held encryption key. | Apple Watch | MIT | 0 | 2026-12 |
+| [healthsql](https://github.com/declankra/healthsql) | Turns Apple Health into a local SQLite database that agents can query with SQL or over MCP. | Apple Watch | MIT | 0 | 2026-12 |
+| [vitals-for-ai-server](https://github.com/mengchangfeng/vitals-for-ai-server) | Self-hostable server for the Vitals for AI iPhone app: encrypted Apple Health summaries behind a remote MCP endpoint. | Apple Watch | MIT | 0 | 2026-12 |
 
 ## COROS
 
@@ -279,49 +348,6 @@ MCP servers and other bridges between health data and AI assistants.
 | [local-coros-mcp](https://github.com/zhaojingqian/local-coros-mcp) | Workspace for analysing COROS data that reads through the official MCP and keeps analysis on the user's server. | COROS watches | unknown | 0 | 2026-06 |
 | [recover-radar](https://github.com/AnpingWhale/recover-radar) | Native macOS sleep and recovery radar with widgets, fed by the COROS MCP. | COROS watches | MIT | 0 | 2026-10 |
 
-## Apple Health
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [apple-health-mcp](https://github.com/neiltron/apple-health-mcp) | Local MCP server that loads an Apple Health export and answers questions about sleep, workouts and heart data. | Apple Watch | MIT | 580 | 2026-11 |
-| [apple-health-mcp-server](https://github.com/the-momentum/apple-health-mcp-server) | MCP server that queries an Apple Health XML export with DuckDB; from the team behind Open Wearables. | Apple Watch | MIT | 292 | 2026-07 |
-| [health-auto-export-mcp-server](https://github.com/HealthyApps/health-auto-export-mcp-server) | MCP server that reads data pushed by the paid Health Auto Export iPhone app. | Apple Watch | MIT | 73 | 2026-05 |
-| [apple-health-ai-bridge](https://github.com/roian6/apple-health-ai-bridge) | Open-source iPhone app plus MCP server that syncs Apple Health to the user's own computer for any AI agent. | Apple Watch | Apache-2.0 | 41 | 2026-12 |
-| [apple-health-ai-assistant](https://github.com/praveenweb/apple-health-ai-assistant) | Loads an Apple Health export into a database and lets an LLM answer questions over it. | Apple Watch | unknown | 23 | 2025-01 |
-| [apple-watch-health-mcp](https://github.com/ice-star-blue/apple-watch-health-mcp) | Self-hosted bridge that serves Apple Health and Apple Watch data from a companion app to ChatGPT and MCP clients. | Apple Watch | MIT | 21 | 2026-07 |
-| [applewatch-openclaw-health-adviser](https://github.com/sontjer/applewatch-openclaw-health-adviser) | OpenClaw and Hermes pipeline that scores Apple Watch data, raises alerts and pushes advice messages. | Apple Watch | MIT | 21 | 2026-08 |
-| [mibly-apple-health-mcp](https://github.com/littlenew117/mibly-apple-health-mcp) | MCP server that serves Apple Health data collected by the Mibly iPhone app. | Apple Watch | MIT | 17 | 2026-12 |
-| [health-export-mcp](https://github.com/PhilipAD/health-export-mcp) | MCP server for data exported by the MetricBridge iPhone app: 194 metrics and 21 tools over stdio or HTTP. | Apple Watch | MIT | 13 | 2026-12 |
-| [health4ai](https://github.com/jefflitt1/health4ai) | iPhone app and MCP server that put Apple Health data in reach of AI assistants. | Apple Watch | MIT | 13 | 2026-12 |
-| [loopback-training-server](https://github.com/aderaaij/loopback-training-server) | Self-hosted running-coach server: an assistant plans training from Apple Health data and sends workouts to the Watch. | Apple Watch | MIT | 12 | 2026-12 |
-| [healthmirror-mcp](https://github.com/mlyxz/healthmirror-mcp) | Local MCP server for Apple Health data that the HealthMirror iPhone app syncs to a Mac; makes no network calls. | Apple Watch | MIT | 11 | 2026-06 |
-| [apple-health-analysis](https://github.com/labrinyang/apple-health-analysis) | Claude Code skill that runs statistical analyses and charts on an Apple Health export. | Apple Watch | MIT | 10 | 2026-03 |
-| [apple-health-mcp-server](https://github.com/vpetersson/apple-health-mcp-server) | Fast MCP server that queries an Apple Health export from a local database. | Apple Watch | MIT | 10 | 2026-12 |
-| [pwa-health-auto-export](https://github.com/jenny369266-hash/pwa-health-auto-export) | Receiver that lets a web app or AI backend take data from the Health Auto Export iPhone app (Chinese README). | Apple Watch | MIT | 7 | 2026-12 |
-| [vital2ai](https://github.com/agalbourdin/vital2ai) | iPhone app that exports Apple Health data as clean CSV files for pasting into ChatGPT, Gemini or Claude. | Apple Watch | MIT | 7 | 2026-02 |
-| [HeartQL](https://github.com/byte/HeartQL) | Turns an Apple Health export into a SQLite database that coding agents can query. | Apple Watch | MIT | 6 | 2026-01 |
-| [loopback-training-app](https://github.com/aderaaij/loopback-training-app) | iPhone and Apple Watch app for the Loopback running coach; carries plans written by an assistant to the Watch. | Apple Watch | MIT | 6 | 2026-12 |
-| [Vitalink](https://github.com/RyanLisse/Vitalink) | macOS command-line tool and MCP server that reads HealthKit data on the Mac. | Apple Watch | unknown | 6 | 2026-01 |
-| [apple-health-mcp](https://github.com/davidmosiah/apple-health-mcp) | Local MCP server that parses an Apple Health export for activity, sleep, heart, HRV and workouts. | Apple Watch | MIT | 5 | 2026-12 |
-| [marrow-mcp](https://github.com/MarrowHealth/marrow-mcp) | Self-hosted mirror and MCP server for the Marrow app's copy of Apple Health data. | Apple Watch | MIT | 5 | 2026-12 |
-| [apple-watch-skill-for-openclaw-and-claude-code](https://github.com/LainNet-42/apple-watch-skill-for-openclaw-and-claude-code) | Skill for OpenClaw and Claude Code that syncs Apple Watch health data. | Apple Watch | unknown | 4 | 2026-02 |
-| [openclaw-healthsync](https://github.com/0xifis/openclaw-healthsync) | Sync between Apple HealthKit and OpenClaw agents. | Apple Watch | unknown | 4 | 2026-02 |
-| [apple-health-mcp](https://github.com/smarzola/apple-health-mcp) | MCP server that queries an Apple Health export. | Apple Watch | MIT | 3 | 2026-06 |
-| [apple-health-mcp-server](https://github.com/hanzoai/apple-health-mcp-server) | MCP server that indexes Apple Health XML exports in Elasticsearch for natural-language queries. | Apple Watch | MIT | 3 | 2026-11 |
-| [apple-health-shortcuts-mcp](https://github.com/Aimee1129/apple-health-shortcuts-mcp) | Cloudflare Worker MCP server fed by an Apple Shortcuts automation, exposing three read-only Apple Health tools. | Apple Watch | MIT | 3 | 2026-07 |
-| [apple-health-skill](https://github.com/nftechie/apple-health-skill) | Apple Health skill for Claude Code and OpenClaw covering workout insights and sleep trends. | Apple Watch | unknown | 3 | 2026-02 |
-| [dotworkout](https://github.com/javierferrersb/dotworkout) | MCP server that lets an assistant build custom Apple Watch workouts as .workout files, with a reverse-engineered codec. | Apple Watch | unknown | 3 | 2026-12 |
-| [healthsyncy](https://github.com/idan-rubin/healthsyncy) | Self-hosted Apple Health activity sync with a read-only MCP connector, in C# and .NET. | Apple Watch | MIT | 3 | 2026-11 |
-| [healthaccess-mcp](https://github.com/leonhardprinz/healthaccess-mcp) | Local MCP server over a folder of Apple Health JSON written by the Health Access app; sends plans back to the Watch. | Apple Watch | MIT | 2 | 2026-12 |
-| [syncky-open](https://github.com/syncky/syncky-open) | Two-way Apple Health protocol, MCP server and reference agent, end-to-end encrypted. | Apple Watch | Apache-2.0 | 2 | 2026-12 |
-| [vaultbeat-apple-health](https://github.com/Fino-wind/vaultbeat-apple-health) | MCP server for Claude that decrypts end-to-end-encrypted HealthKit data from the VaultBeat app on the Mac. | Apple Watch | MIT | 2 | 2026-12 |
-| [apple-health-export-mcp](https://github.com/burakdirin/apple-health-export-mcp) | MCP server that queries an Apple Health export.zip through SQLite, with coaching prompts. | Apple Watch | MIT | 0 | 2026-06 |
-| [Coach](https://github.com/LeoBrunet/Coach) | iPhone and Watch training app whose coach is Claude, reached through a custom MCP connector. | Apple Watch | unknown | 0 | 2026-10 |
-| [healthfolder](https://github.com/CloudCorpRecords/healthfolder) | Reads a folder of Apple Watch workouts and vitals written by the Health Access app and writes training plans back. | Apple Watch | MIT | 0 | 2026-11 |
-| [HealthMCP](https://github.com/iddogino/HealthMCP) | Free iPhone app that bridges Apple Health to AI assistants over MCP with a user-held encryption key. | Apple Watch | MIT | 0 | 2026-12 |
-| [healthsql](https://github.com/declankra/healthsql) | Turns Apple Health into a local SQLite database that agents can query with SQL or over MCP. | Apple Watch | MIT | 0 | 2026-12 |
-| [vitals-for-ai-server](https://github.com/mengchangfeng/vitals-for-ai-server) | Self-hostable server for the Vitals for AI iPhone app: encrypted Apple Health summaries behind a remote MCP endpoint. | Apple Watch | MIT | 0 | 2026-12 |
-
 ## Zepp, Amazfit and Xiaomi
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -365,9 +391,12 @@ MCP servers and other bridges between health data and AI assistants.
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [withings-mcp](https://github.com/akutishevsky/withings-mcp) | MCP server for Withings health data. | Withings scales, Withings watches, Withings | MIT | 49 | 2026-09 |
+| [homebridge-withings-air-quality](https://github.com/dhayab/homebridge-withings-air-quality) (archived) | Homebridge plugin that shows air-quality data from a Withings WS-50 body analyser as HomeKit sensors. | Withings WS-50 | MIT | 17 | 2021-06 |
 | [withings-mcp](https://github.com/davidmosiah/withings-mcp) | Unofficial local-first Withings MCP server for health, sleep and activity. | Withings scales, Withings watches, Withings | MIT | 6 | 2026-12 |
 | [withings-agent-sync](https://github.com/yaeloss/withings-agent-sync) | Python command-line tool that syncs Withings metrics to local JSON for agents. | Withings scales, Withings watches | MIT | 2 | 2026-10 |
 | [withings-mcp](https://github.com/gchallen/withings-mcp) | MCP client for Withings scale weight and body composition. | Withings scales, Withings watches | unknown | 2 | 2025-09 |
+| [homebridge-withings-environment-data](https://github.com/LuudJacobs/homebridge-withings-environment-data) | Homebridge plugin that shows CO2 and room-temperature readings from a Withings WS-50 scale as HomeKit sensors. | Withings WS-50 | MIT | 1 | 2026-12 |
+| [n8n-nodes-withings](https://github.com/schimmmi/n8n-nodes-withings) | n8n node for the Withings API with built-in OAuth2 sign-in, for a person's Withings health data. | Withings | MIT | 1 | 2026-11 |
 | [withings-mcp](https://github.com/partymola/withings-mcp) | Withings MCP server with OAuth, a local cache and trend analysis. | Withings scales, Withings watches | GPL-3.0 | 1 | 2026-12 |
 | [withings-mcp](https://github.com/stefanocaronia/withings-mcp) | Local MCP server that gives Claude read access to Withings measurements, activity and sleep. | Withings scales, Withings watches | MIT | 1 | 2026-09 |
 | [withings-mcp-server](https://github.com/Schimmilab/withings-mcp-server) | MCP server for the Withings Health API. | Withings scales, Withings watches | MIT | 1 | 2026-11 |
@@ -413,6 +442,7 @@ MCP servers and other bridges between health data and AI assistants.
 | [open-oura](https://github.com/stanica/open-oura) | Clean-room Claude skill for rebuilding Oura Gen3 sleep tracking from the ring over Bluetooth, with no app or cloud. | Oura Ring | MIT | 3 | 2026-06 |
 | [oura-mcp-server](https://github.com/trenerok/oura-mcp-server) | MCP server for Oura API v2: sleep, activity, readiness, heart rate and stress. | Oura Ring | MIT | 3 | 2026-02 |
 | [oura-mcp](https://github.com/Rajskij/oura-mcp) | Remote MCP server for asking about Oura data in ChatGPT or Claude. | Oura Ring | MIT | 2 | 2026-11 |
+| [Sleep Climate](https://github.com/papptronix/ha-sleep-climate) | Home Assistant integration that adjusts bed heater and cooler programs using Oura sleep data. | Oura | MIT | 2 | 2026-12 |
 | [oura](https://github.com/ouracli/oura) | Agent-first command-line tool and MCP server for Oura API v2 that can run on Oura's sandbox. | Oura Ring | Apache-2.0 | 1 | 2026-12 |
 | [oura-mcp](https://github.com/YasuakiOmokawa/oura-mcp) | MCP server for Oura API v2. | Oura Ring | MIT | 1 | 2026-08 |
 | [oura-mcp-server](https://github.com/Schimmilab/oura-mcp-server) | MCP server for Oura data with analysis and recovery tools. | Oura | MIT | 1 | 2026-11 |
@@ -475,6 +505,7 @@ MCP servers and other bridges between health data and AI assistants.
 | [omi-whoop-app](https://github.com/BasedHardware/omi-whoop-app) | Omi app integration that answers questions about WHOOP recovery, strain and sleep in Omi chat. | WHOOP | unknown | 3 | 2026-01 |
 | [whoop-mcp](https://github.com/nchemb/whoop-mcp) | WHOOP MCP server with an OAuth relay so no WHOOP app registration is needed, and a SQLite cache. | WHOOP | MIT | 3 | 2026-09 |
 | [whoop-mcp-server](https://github.com/rajdeepmondaldotcom/whoop-mcp-server) | MCP server for questions about WHOOP data. | WHOOP | MIT | 2 | 2026-06 |
+| [@jorgecastilla/whoop-mcp](https://github.com/jorgedcb/whoop) | MCP server for the WHOOP API covering recovery, sleep, strain, workouts and profile. | WHOOP | MIT | 1 | 2026-09 |
 | [mcp-server-whoop](https://github.com/Yadheedhya06/mcp-server-whoop) | Local read-only WHOOP MCP server with OAuth. | WHOOP | MIT | 1 | 2026-10 |
 | [whoop-mcp](https://github.com/oryanomer1/whoop-mcp) | Read-only WHOOP MCP server for recovery, sleep, strain, workouts and trends. | WHOOP | MIT | 1 | 2026-11 |
 | [whoop-mcp](https://github.com/AshwanthramKL/whoop-mcp) | Read-only WHOOP v2 MCP server with a SQLite cache and CSV, JSONL and Parquet exports. | WHOOP | MIT | 0 | 2026-07 |
@@ -484,6 +515,37 @@ MCP servers and other bridges between health data and AI assistants.
 | [WHOOP MCP by usefulapi](https://usefulapi.io/whoop) | Read WHOOP recovery, sleep, cycles, workouts and body measurements. | WHOOP | unknown |  |  |
 | [WHOOP MCP Server and API by Cotlet](https://cotlet.dev/integrations/whoop-api-mcp-server) | WHOOP fitness and recovery tracking MCP server: get day summary, list recoveries, list sleeps. | WHOOP | unknown |  |  |
 | [WHOOP — MissingMCP](https://missingmcp.com/whoop) | WHOOP recovery, strain, sleep and workouts in Claude via official WHOOP OAuth. Free, open source. | WHOOP | unknown |  |  |
+| [whoop-mcp](https://crates.io/crates/whoop-mcp) | Read-only MCP server giving AI assistants WHOOP recovery, sleep, HRV, strain and workout data. | WHOOP | MIT |  |  |
+
+## Fitbit and Google Health
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [google-health-mcp](https://github.com/davidmosiah/google-health-mcp) | Local MCP server for the Google Health API v4 covering Fitbit trackers and Pixel Watch. | Fitbit, Pixel Watch | MIT | 91 | 2026-12 |
+| [mcp-fitbit](https://github.com/TheDigitalNinja/mcp-fitbit) | MCP server that gives assistants Fitbit activity, sleep and heart data. | Fitbit, Pixel Watch | MIT | 34 | 2025-05 |
+| [google-health-fitbit-mcp](https://github.com/BerkKilicoglu/google-health-fitbit-mcp) | Read-only MCP server for Fitbit and Pixel Watch data through the Google Health API, keeping tokens on the user's machine. | Fitbit, Pixel Watch | MIT | 20 | 2026-08 |
+| [resiyhome-health-sync](https://github.com/ResiyHome/resiyhome-health-sync) | Read-only Home Assistant integration for Google Health data. |  | MIT | 19 | 2026-08 |
+| [FitbitHRtoWS](https://github.com/200Tigersbloxed/FitbitHRtoWS) (quiet) | Forwards Fitbit heart-rate data to a WebSocket. | Fitbit | unknown | 12 | 2022-04 |
+| [fitbit-mcp](https://github.com/NitayRabi/fitbit-mcp) | Unofficial Fitbit MCP server. | Fitbit, Pixel Watch | MIT | 10 | 2025-08 |
+| [LLM_FitBit](https://github.com/Ildaron/LLM_FitBit) | Early project to feed Fitbit data to large language models. | Fitbit, Pixel Watch | unknown | 8 | 2026-03 |
+| [fitbit-air-coach](https://github.com/V4ikartana/fitbit-air-coach) | Unofficial toolkit that syncs Fitbit Air data from the Google Health API v4 into SQLite and coaches through Claude over MCP. | Fitbit, Pixel Watch, Fitbit Air | Apache-2.0 | 6 | 2026-10 |
+| [google-health-connector](https://github.com/bestony/google-health-connector) | MCP server that lets AI agents use a user's Google Health data. |  | unknown | 6 | 2026-11 |
+| [fitbit-google-health-mcp](https://github.com/deslabpro-max/fitbit-google-health-mcp) | Personal MCP connector for Google Health (Fitbit) data, self-hosted on Cloudflare, for Claude, ChatGPT and Gemini. | Fitbit, Pixel Watch | MIT | 5 | 2026-09 |
+| [fitbit-mcp](https://github.com/davidmosiah/fitbit-mcp) | MCP server for Fitbit activity, heart rate, sleep and body data. | Fitbit, Pixel Watch | MIT | 5 | 2026-11 |
+| [fitbit-googlehealth-mcp](https://github.com/tachibanayu24/fitbit-googlehealth-mcp) | Fitbit MCP server with photo-driven food logging for Claude mobile, prepared for the Google Health API move. | Fitbit, Pixel Watch | MIT | 4 | 2026-05 |
+| [fettle](https://github.com/Deekshith-Dade/fettle) | Local Google Health API sync with a readiness engine and an AI coach for Fitbit and Pixel data. | Fitbit, Pixel Watch | MIT | 3 | 2026-08 |
+| [fitbit-analytics-skill](https://github.com/kesslerio/fitbit-analytics-skill) | Agent skill pulling Fitbit sleep, activity and heart rate into reports. | Fitbit | Apache-2.0 | 3 | 2026-12 |
+| [google-health-broker](https://github.com/zhanjinfeng/google-health-broker) | Self-hosted multi-user OAuth broker for the Google Health API with a read-only agent API. | Fitbit, Pixel Watch | MIT | 3 | 2026-08 |
+| [google-health-hermes-agent-mcp](https://github.com/leo-pe2/google-health-hermes-agent-mcp) | Self-hosted Google Health daily digest with encrypted OAuth storage, baselines, Hermes, Discord and read-only MCP tools. | Fitbit, Pixel Watch | MIT | 3 | 2026-06 |
+| [google-health-mcp](https://github.com/gorban-dev/google-health-mcp) | Google Health API MCP server that logs meals from photos and reads sleep and activity. | Fitbit, Pixel Watch | MIT | 3 | 2026-07 |
+| [fitbit-mcp](https://github.com/partymola/fitbit-mcp) (archived) | Retired Fitbit Web API MCP server; its author points to partymola/google-health-mcp. | Fitbit, Pixel Watch | GPL-3.0 | 2 | 2026-08 |
+| [google-health-mcp](https://github.com/akshaygoyal/google-health-mcp) | Google Health API MCP server for self-hosting on Cloudflare Workers. | Fitbit, Pixel Watch | MIT | 1 | 2026-06 |
+| [google-health-mcp](https://github.com/partymola/google-health-mcp) | Google Health API MCP server with heart rate, SpO2, HRV, ECG and rhythm notifications plus a SQLite cache. | Fitbit, Pixel Watch | GPL-3.0 | 1 | 2026-12 |
+| [google-health-mcp](https://github.com/stasnowaczyk/google-health-mcp) | Self-hosted read-only MCP server for Fitbit and Google Health data, running on Cloudflare's free tier. | Fitbit, Pixel Watch | MIT | 1 | 2026-12 |
+| [mcp-google-health](https://github.com/amitray007/mcp-google-health) | MCP server for the Google Health API covering Fitbit and Pixel Watch data types, exercise TCX export and paired devices. | Fitbit, Pixel Watch | MIT | 1 | 2026-11 |
+| [wakehook](https://github.com/robbeverhelst/wakehook) | Self-hosted webhook that reads a person's sleep data and fires a signed event when they wake up. | Fitbit | MIT | 1 | 2026-12 |
+| [Fitbit MCP by usefulapi](https://usefulapi.io/fitbit) | Read Fitbit profile, activity, sleep, heart rate and device data. | Fitbit | unknown |  |  |
+| [Google Health Developer MCP](https://developers.google.com/health/mcp) | Google's MCP server that lets coding assistants search the Google Health API docs; it reads no user health data. |  | docs-only |  |  |
 
 ## AI pendants and glasses
 
@@ -512,35 +574,11 @@ MCP servers and other bridges between health data and AI assistants.
 | [nura-ambient](https://github.com/eddieg73/nura-ambient) | Self-hosted replacement for the Omi cloud pipeline: an Omi-compatible API over SQLite with a memory backend for agents. | Omi | Apache-2.0 | 0 | 2026-10 |
 | [omi-mcp](https://github.com/Rahulsharma0810/omi-mcp) | MCP server with extra Omi tools for building memories and conversations from transcript segments. | Omi | unknown | 0 | 2026-05 |
 
-## Fitbit and Google Health
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [google-health-mcp](https://github.com/davidmosiah/google-health-mcp) | Local MCP server for the Google Health API v4 covering Fitbit trackers and Pixel Watch. | Fitbit, Pixel Watch | MIT | 91 | 2026-12 |
-| [mcp-fitbit](https://github.com/TheDigitalNinja/mcp-fitbit) | MCP server that gives assistants Fitbit activity, sleep and heart data. | Fitbit, Pixel Watch | MIT | 34 | 2025-05 |
-| [google-health-fitbit-mcp](https://github.com/BerkKilicoglu/google-health-fitbit-mcp) | Read-only MCP server for Fitbit and Pixel Watch data through the Google Health API, keeping tokens on the user's machine. | Fitbit, Pixel Watch | MIT | 20 | 2026-08 |
-| [fitbit-mcp](https://github.com/NitayRabi/fitbit-mcp) | Unofficial Fitbit MCP server. | Fitbit, Pixel Watch | MIT | 10 | 2025-08 |
-| [LLM_FitBit](https://github.com/Ildaron/LLM_FitBit) | Early project to feed Fitbit data to large language models. | Fitbit, Pixel Watch | unknown | 8 | 2026-03 |
-| [fitbit-air-coach](https://github.com/V4ikartana/fitbit-air-coach) | Unofficial toolkit that syncs Fitbit Air data from the Google Health API v4 into SQLite and coaches through Claude over MCP. | Fitbit, Pixel Watch, Fitbit Air | Apache-2.0 | 6 | 2026-10 |
-| [fitbit-google-health-mcp](https://github.com/deslabpro-max/fitbit-google-health-mcp) | Personal MCP connector for Google Health (Fitbit) data, self-hosted on Cloudflare, for Claude, ChatGPT and Gemini. | Fitbit, Pixel Watch | MIT | 5 | 2026-09 |
-| [fitbit-mcp](https://github.com/davidmosiah/fitbit-mcp) | MCP server for Fitbit activity, heart rate, sleep and body data. | Fitbit, Pixel Watch | MIT | 5 | 2026-11 |
-| [fitbit-googlehealth-mcp](https://github.com/tachibanayu24/fitbit-googlehealth-mcp) | Fitbit MCP server with photo-driven food logging for Claude mobile, prepared for the Google Health API move. | Fitbit, Pixel Watch | MIT | 4 | 2026-05 |
-| [fettle](https://github.com/Deekshith-Dade/fettle) | Local Google Health API sync with a readiness engine and an AI coach for Fitbit and Pixel data. | Fitbit, Pixel Watch | MIT | 3 | 2026-08 |
-| [fitbit-analytics-skill](https://github.com/kesslerio/fitbit-analytics-skill) | Agent skill pulling Fitbit sleep, activity and heart rate into reports. | Fitbit | Apache-2.0 | 3 | 2026-12 |
-| [google-health-broker](https://github.com/zhanjinfeng/google-health-broker) | Self-hosted multi-user OAuth broker for the Google Health API with a read-only agent API. | Fitbit, Pixel Watch | MIT | 3 | 2026-08 |
-| [google-health-hermes-agent-mcp](https://github.com/leo-pe2/google-health-hermes-agent-mcp) | Self-hosted Google Health daily digest with encrypted OAuth storage, baselines, Hermes, Discord and read-only MCP tools. | Fitbit, Pixel Watch | MIT | 3 | 2026-06 |
-| [google-health-mcp](https://github.com/gorban-dev/google-health-mcp) | Google Health API MCP server that logs meals from photos and reads sleep and activity. | Fitbit, Pixel Watch | MIT | 3 | 2026-07 |
-| [fitbit-mcp](https://github.com/partymola/fitbit-mcp) (archived) | Retired Fitbit Web API MCP server; its author points to partymola/google-health-mcp. | Fitbit, Pixel Watch | GPL-3.0 | 2 | 2026-08 |
-| [google-health-mcp](https://github.com/akshaygoyal/google-health-mcp) | Google Health API MCP server for self-hosting on Cloudflare Workers. | Fitbit, Pixel Watch | MIT | 1 | 2026-06 |
-| [google-health-mcp](https://github.com/partymola/google-health-mcp) | Google Health API MCP server with heart rate, SpO2, HRV, ECG and rhythm notifications plus a SQLite cache. | Fitbit, Pixel Watch | GPL-3.0 | 1 | 2026-12 |
-| [google-health-mcp](https://github.com/stasnowaczyk/google-health-mcp) | Self-hosted read-only MCP server for Fitbit and Google Health data, running on Cloudflare's free tier. | Fitbit, Pixel Watch | MIT | 1 | 2026-12 |
-| [Fitbit MCP by usefulapi](https://usefulapi.io/fitbit) | Read Fitbit profile, activity, sleep, heart rate and device data. | Fitbit | unknown |  |  |
-| [Google Health Developer MCP](https://developers.google.com/health/mcp) | Google's MCP server that lets coding assistants search the Google Health API docs; it reads no user health data. |  | docs-only |  |  |
-
 ## Health Connect
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
+| [xiaomi-health-connect-bridge](https://github.com/OhiyoX/xiaomi-health-connect-bridge) | Bridge that writes Xiaomi Mi Fitness cloud data into Android Health Connect, with an MCP API. | Xiaomi Mi Band, Amazfit | MIT | 6 | 2026-12 |
 | [HealthConnectClaude](https://github.com/lorenzomp7/HealthConnectClaude) | MCP connector that lets Claude read Android Health Connect data synced to Cloudflare Workers (Italian README). | heart-rate, sleep, steps, activity, weight | unknown | 5 | 2026-11 |
 | [readme-health-mcp](https://github.com/camellia041002/readme-health-mcp) | Self-hosted read-only bridge that lets MCP clients query Health Connect and app-usage data (Chinese README). | heart-rate, sleep, steps, activity, weight | unknown | 4 | 2026-12 |
 | [health-conect-mcp](https://github.com/jellybrewer/health-conect-mcp) | Personal MCP server that ingests Health Connect data from an Android companion app. | heart-rate, sleep, steps, activity, weight | MIT | 2 | 2026-08 |
@@ -562,34 +600,19 @@ MCP servers and other bridges between health data and AI assistants.
 | [openclaw-health-fitness](https://github.com/br4vesirrobin/openclaw-health-fitness) | OpenClaw health and fitness agent with metric tracking and Health Connect import. | heart-rate, sleep, steps, activity, weight | MIT | 0 | 2026-06 |
 | [private-fitness-mcp](https://github.com/DavidVillero/private-fitness-mcp) | Self-hosted fitness store fed from Health Connect, with dashboards and MCP tools. | heart-rate, sleep, steps, activity, weight | unknown | 0 | 2026-12 |
 
-## intervals.icu
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [intervals-mcp-server](https://github.com/mvilanova/intervals-mcp-server) | The most widely used intervals.icu MCP server, for Claude and ChatGPT. | heart-rate, hrv, activity | GPL-3.0 | 402 | 2026-08 |
-| [intervals-icu-mcp](https://github.com/hhopke/intervals-icu-mcp) (archived) | Retired community intervals.icu MCP server; its author points users to the official connector. | heart-rate, hrv, activity | MIT | 126 | 2026-11 |
-| [enduragent](https://github.com/yerzhansa/enduragent) | Self-hosted AI cycling coach on intervals.icu with Telegram and desktop front ends. | heart-rate, hrv, activity | MIT | 54 | 2026-12 |
-| [icuvisor](https://github.com/ricardocabral/icuvisor) | Open-source intervals.icu MCP server, local or over HTTPS. | heart-rate, hrv, activity | MIT | 44 | 2026-12 |
-| [intervals-icu-mcp](https://github.com/eddmann/intervals-icu-mcp) | MCP server for intervals.icu training, wellness and workout planning. | heart-rate, hrv, activity | MIT | 41 | 2025-11 |
-| [intervals-icu-sync](https://github.com/rbrands/intervals-icu-sync) | Connects GenAI tools to intervals.icu with an MCP server, scripts and Friel-based coaching prompts. | heart-rate, hrv, activity | MIT | 27 | 2026-11 |
-| [Intervals-ICU-MCP](https://github.com/notvincent/Intervals-ICU-MCP) | MCP server for intervals.icu. | heart-rate, hrv, activity | unknown | 10 | 2025-10 |
-| [intervals-icu-mcp](https://github.com/mrgeorgegray/intervals-icu-mcp) | MCP server for intervals.icu activities, events and wellness. | heart-rate, hrv, activity | GPL-3.0 | 7 | 2025-07 |
-| [long-run-hybrid-coach](https://github.com/atomchung/long-run-hybrid-coach) | Hosted MCP server and skill that keeps a 28-day running and strength plan in step with intervals.icu. | heart-rate, hrv, activity | MIT | 7 | 2026-12 |
-| [intervals-icu-mcp](https://github.com/willtheodore/intervals-icu-mcp) | MCP server for talking to intervals.icu training data. | heart-rate, hrv, activity | MIT | 6 | 2026-05 |
-| [Intervals-MCP-Server-with-STRYD](https://github.com/methylone/Intervals-MCP-Server-with-STRYD) | Local intervals.icu MCP server with server-side fitness math and a Stryd power extension. | heart-rate, hrv, activity | AGPL-3.0 | 4 | 2026-12 |
-| [intervals-mcp-server](https://github.com/scorphus/intervals-mcp-server) | MCP server connecting Claude to the intervals.icu API. | heart-rate, hrv, activity | GPL-3.0 | 3 | 2026-11 |
-| [intervals.icu-mcp](https://github.com/fm4tt0s/intervals.icu-mcp) | Lightweight intervals.icu MCP server. | heart-rate, hrv, activity | unknown | 3 | 2026-07 |
-| [rusty-intervals-mcp](https://github.com/like-a-freedom/rusty-intervals-mcp) | Fast intervals.icu MCP server in Rust. | heart-rate, hrv, activity | unknown | 3 | 2026-12 |
-| [intervals-mcp](https://github.com/ljcl/intervals-mcp) | Remote MCP server for intervals.icu run data. | heart-rate, hrv, activity | MIT | 0 | 2026-12 |
-| [Intervals.icu Connector](https://www.intervals.icu/connector) | Intervals.icu's own hosted connector that gives Claude, ChatGPT, Gemini and Grok access to the user's training data. | heart-rate, hrv, activity | proprietary, paid |  |  |
-
 ## Scales and blood pressure
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
+| [eufy-sync](https://github.com/sturimcode/eufy-sync) | CLI that syncs Eufy smart-scale body composition to Garmin Connect and current weight to Strava and Zwift. | Eufy smart scale | MIT | 15 | 2026-12 |
+| [multi_user_scale_router](https://github.com/ronnnnnnnnnnnnn/multi_user_scale_router) | Home Assistant integration that assigns shared smart-scale readings to each household member. | weight | MIT | 12 | 2026-10 |
 | [renpho-mcp-server](https://github.com/StartupBros-com/renpho-mcp-server) | MCP server that reads Renpho smart-scale body composition. | Renpho scales | MIT | 10 | 2026-12 |
+| [bodycomposition-webapi](https://github.com/lswiderski/bodycomposition-webapi) (quiet) | Web API importing Garmin Connect body-composition data. | Garmin | Apache-2.0 | 8 | 2023-10 |
+| [tuya_scale](https://github.com/Korkuttum/tuya_scale) | Home Assistant integration for Tuya smart scales. | Tuya smart scale | MIT | 5 | 2025-07 |
+| [withings-aria-importer](https://github.com/triplepoint/withings-aria-importer) (quiet) | Procedure that moves Fitbit body-scale data into the Withings Health Mate app. | Fitbit body scale, Withings | MIT | 5 | 2024-10 |
 | [mcp-feelfit](https://github.com/tecnologicachile/mcp-feelfit) | MCP server for FeelFit smart-scale body composition with several accounts. | FeelFit scales | unknown | 2 | 2026-03 |
 | [renpho-health-mcp](https://github.com/aniruddh-jammoria/renpho-health-mcp) | Syncs Renpho scale data to local files and exposes it over MCP. | Renpho scales | MIT | 2 | 2026-07 |
+| [ha-fitage](https://github.com/lampje25/ha-fitage) | Home Assistant integration for FITAGE smart scales with body-composition sensors and history. | FITAGE | MIT | 1 | 2026-11 |
 | [Luma](https://github.com/d3mocide/Luma) | Self-hosted assistant for long-term weight and nutrition management from scales and wearables. | weight | GPL-3.0 | 1 | 2026-12 |
 | [bp-health-coach](https://github.com/Redders75/bp-health-coach) | AI blood pressure coaching that works with several language models. | blood-pressure | unknown | 0 | 2026-01 |
 | [bptool](https://github.com/mclarkson/bptool) | MCP server for recording and reading blood pressure entries. | blood-pressure | unknown | 0 | 2026-01 |
@@ -600,6 +623,29 @@ MCP servers and other bridges between health data and AI assistants.
 | [picooc-mcp-go](https://github.com/kondratjev/picooc-mcp-go) | Read-only Picooc MCP server in Go for weight, body composition and blood pressure. | Picooc scales | MIT | 0 | 2026-12 |
 | [renpho-mcp](https://github.com/jegork/renpho-mcp) | Read-only MCP server for Renpho scale measurements. | Renpho scales | MIT | 0 | 2026-09 |
 | [renpho-mcp-server](https://github.com/ifthenelse/renpho-mcp-server) | Read-only MCP server for Renpho scale and tape data, wrapping an unofficial SDK. | Renpho scales | unknown | 0 | 2026-12 |
+
+## intervals.icu
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [intervals-mcp-server](https://github.com/mvilanova/intervals-mcp-server) | The most widely used intervals.icu MCP server, for Claude and ChatGPT. | heart-rate, hrv, activity | GPL-3.0 | 402 | 2026-08 |
+| [intervals-icu-mcp](https://github.com/hhopke/intervals-icu-mcp) (archived) | Retired community intervals.icu MCP server; its author points users to the official connector. | heart-rate, hrv, activity | MIT | 126 | 2026-11 |
+| [enduragent](https://github.com/yerzhansa/enduragent) | Self-hosted AI cycling coach on intervals.icu with Telegram and desktop front ends. | heart-rate, hrv, activity | MIT | 54 | 2026-12 |
+| [intervalsicugptcoach-public](https://github.com/revo2wheels/intervalsicugptcoach-public) | Deterministic endurance coaching engine over Intervals.icu data, exposed to AI assistants through MCP. | Intervals.icu | MIT | 53 | 2026-12 |
+| [icuvisor](https://github.com/ricardocabral/icuvisor) | Open-source intervals.icu MCP server, local or over HTTPS. | heart-rate, hrv, activity | MIT | 44 | 2026-12 |
+| [intervals-icu-mcp](https://github.com/eddmann/intervals-icu-mcp) | MCP server for intervals.icu training, wellness and workout planning. | heart-rate, hrv, activity | MIT | 41 | 2025-11 |
+| [intervals-icu-sync](https://github.com/rbrands/intervals-icu-sync) | Connects GenAI tools to intervals.icu with an MCP server, scripts and Friel-based coaching prompts. | heart-rate, hrv, activity | MIT | 27 | 2026-11 |
+| [Intervals-ICU-MCP](https://github.com/notvincent/Intervals-ICU-MCP) | MCP server for intervals.icu. | heart-rate, hrv, activity | unknown | 10 | 2025-10 |
+| [intervals-icu-mcp](https://github.com/mrgeorgegray/intervals-icu-mcp) | MCP server for intervals.icu activities, events and wellness. | heart-rate, hrv, activity | GPL-3.0 | 7 | 2025-07 |
+| [long-run-hybrid-coach](https://github.com/atomchung/long-run-hybrid-coach) | Hosted MCP server and skill that keeps a 28-day running and strength plan in step with intervals.icu. | heart-rate, hrv, activity | MIT | 7 | 2026-12 |
+| [intervals-icu-mcp](https://github.com/willtheodore/intervals-icu-mcp) | MCP server for talking to intervals.icu training data. | heart-rate, hrv, activity | MIT | 6 | 2026-05 |
+| [igpsport_to_intervals_icu](https://github.com/Liki4/igpsport_to_intervals_icu) | Exports FIT files from an iGPSPORT bike computer to intervals.icu, keeping pedal data Strava drops. | iGPSPORT | unknown | 4 | 2026-09 |
+| [Intervals-MCP-Server-with-STRYD](https://github.com/methylone/Intervals-MCP-Server-with-STRYD) | Local intervals.icu MCP server with server-side fitness math and a Stryd power extension. | heart-rate, hrv, activity | AGPL-3.0 | 4 | 2026-12 |
+| [intervals-mcp-server](https://github.com/scorphus/intervals-mcp-server) | MCP server connecting Claude to the intervals.icu API. | heart-rate, hrv, activity | GPL-3.0 | 3 | 2026-11 |
+| [intervals.icu-mcp](https://github.com/fm4tt0s/intervals.icu-mcp) | Lightweight intervals.icu MCP server. | heart-rate, hrv, activity | unknown | 3 | 2026-07 |
+| [rusty-intervals-mcp](https://github.com/like-a-freedom/rusty-intervals-mcp) | Fast intervals.icu MCP server in Rust. | heart-rate, hrv, activity | unknown | 3 | 2026-12 |
+| [intervals-mcp](https://github.com/ljcl/intervals-mcp) | Remote MCP server for intervals.icu run data. | heart-rate, hrv, activity | MIT | 0 | 2026-12 |
+| [Intervals.icu Connector](https://www.intervals.icu/connector) | Intervals.icu's own hosted connector that gives Claude, ChatGPT, Gemini and Grok access to the user's training data. | heart-rate, hrv, activity | proprietary, paid |  |  |
 
 ## TrainingPeaks
 
@@ -709,6 +755,19 @@ MCP servers and other bridges between health data and AI assistants.
 | [ultrahuman-mcp](https://github.com/shreeramexpo-lab/ultrahuman-mcp) | Read-only Ultrahuman Ring to Claude connector using a Partner API token (Hinglish README). | Ultrahuman Ring | unknown | 0 | 2026-10 |
 | [ultrahuman_mcp](https://github.com/crixalis17/ultrahuman_mcp) | MCP server exposing Ultrahuman Ring data. | Ultrahuman Ring | unknown | 0 | 2026-02 |
 
+## Eight Sleep
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [eight-plus](https://github.com/nexon3223/eight-plus) | Home Assistant integration for the Eight Sleep Pod with guided setup, sleep reports and an app card. | Eight Sleep Pod | MIT | 19 | 2026-11 |
+| [8sleep-mcp](https://github.com/guglielmofonda/8sleep-mcp) | Eight Sleep Pod MCP server with a Hermes agent integration that can change temperature and power. | Eight Sleep Pod | unknown | 10 | 2026-04 |
+| [eight-sleep-mcp](https://github.com/davidmosiah/eight-sleep-mcp) | Unofficial Eight Sleep MCP server with sleep trends, temperature programme and alarms behind an explicit write gate. | Eight Sleep Pod | MIT | 6 | 2026-11 |
+| [mcp-eightsleep](https://github.com/StefanOOEOrg/mcp-eightsleep) | Read-only MCP server that turns one night of Eight Sleep data into ready-made text: scores, stages, HRV and temperatures. | Eight Sleep Pod | MIT | 3 | 2026-11 |
+| [eight-sleep-reliable-skill](https://github.com/w2478328197-arch/eight-sleep-reliable-skill) | Guarded Eight Sleep skill and command-line tool with setup notes for MCP tools. | Eight Sleep Pod | MIT | 1 | 2026-07 |
+| [eight-sleep-mcp](https://github.com/atfinke/eight-sleep-mcp) | Unofficial Eight Sleep MCP server reverse-engineered from the mobile app's traffic. | Eight Sleep Pod | MIT | 0 | 2026-10 |
+| [eightctl-skill](https://github.com/slandau3/eightctl-skill) | Eight Sleep agent skill that controls the Smart Alarm. | Eight Sleep Pod | MIT | 0 | 2026-08 |
+| [eightsleep-claw-plugin](https://github.com/zjorichardson/eightsleep-claw-plugin) | OpenClaw plugin for managing an Eight Sleep system. | Eight Sleep Pod | MIT | 0 | 2026-02 |
+
 ## Hevy
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -735,17 +794,17 @@ MCP servers and other bridges between health data and AI assistants.
 | [suunto-mcp](https://github.com/tonivinci/suunto-mcp) | Personal MCP server for analysing Suunto workouts with Claude. | Suunto watches | unknown | 0 | 2026-11 |
 | [MCP for Suunto](https://suunto.mcp.visin.ch) | Independent, not by Suunto: read your Suunto workouts, sleep and recovery, and add routes. | Suunto | unknown |  |  |
 
-## Eight Sleep
+## Other devices
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
-| [8sleep-mcp](https://github.com/guglielmofonda/8sleep-mcp) | Eight Sleep Pod MCP server with a Hermes agent integration that can change temperature and power. | Eight Sleep Pod | unknown | 10 | 2026-04 |
-| [eight-sleep-mcp](https://github.com/davidmosiah/eight-sleep-mcp) | Unofficial Eight Sleep MCP server with sleep trends, temperature programme and alarms behind an explicit write gate. | Eight Sleep Pod | MIT | 6 | 2026-11 |
-| [mcp-eightsleep](https://github.com/StefanOOEOrg/mcp-eightsleep) | Read-only MCP server that turns one night of Eight Sleep data into ready-made text: scores, stages, HRV and temperatures. | Eight Sleep Pod | MIT | 3 | 2026-11 |
-| [eight-sleep-reliable-skill](https://github.com/w2478328197-arch/eight-sleep-reliable-skill) | Guarded Eight Sleep skill and command-line tool with setup notes for MCP tools. | Eight Sleep Pod | MIT | 1 | 2026-07 |
-| [eight-sleep-mcp](https://github.com/atfinke/eight-sleep-mcp) | Unofficial Eight Sleep MCP server reverse-engineered from the mobile app's traffic. | Eight Sleep Pod | MIT | 0 | 2026-10 |
-| [eightctl-skill](https://github.com/slandau3/eightctl-skill) | Eight Sleep agent skill that controls the Smart Alarm. | Eight Sleep Pod | MIT | 0 | 2026-08 |
-| [eightsleep-claw-plugin](https://github.com/zjorichardson/eightsleep-claw-plugin) | OpenClaw plugin for managing an Eight Sleep system. | Eight Sleep Pod | MIT | 0 | 2026-02 |
+| [NRCToStrava](https://github.com/opierre/NRCToStrava) (quiet) | Exports Nike Run Club runs to Strava. | Nike Run Club | unknown | 15 | 2020-05 |
+| [aitoy_client](https://github.com/FunnySaltyFish/aitoy_client) | Remote MCP and Bluetooth controller for adult toys and heart-rate wearables; reads standard BLE heart-rate straps live. | heart-rate | unknown | 11 | 2026-11 |
+| [akari-pulse](https://github.com/yoruuuchan/akari-pulse) | Research notes and working code for getting health data off a vivo WATCH GT into a self-hosted backend and MCP. | vivo WATCH GT | AGPL-3.0 | 10 | 2026-11 |
+| [Karoo-KSafe](https://github.com/lockevod/Karoo-KSafe) | Karoo cycling-computer extension that sends crash, heart-rate and check-in alerts, with FIT export to Strava. | Karoo, Strava, Intervals.icu | unknown | 10 | 2026-12 |
+| [mcp-fitbod](https://github.com/Muno459/mcp-fitbod) | MCP server that reads Fitbod training history and body composition for an AI assistant, built by reverse-engineering its API. | Fitbod | MIT | 4 | 2026-08 |
+| [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes) | MCP server for Wear OS watches that reads heart rate, buzzes the wrist and speaks. | Wear OS watches | MIT | 3 | 2026-12 |
+| [ha-braun-ble](https://github.com/cedhuf/ha-braun-ble) | Home Assistant integration for Braun ThermoScan thermometers and blood pressure monitors over BLE. | Braun ThermoScan | MIT | 2 | 2026-11 |
 
 ## Nutrition
 
@@ -773,14 +832,6 @@ MCP servers and other bridges between health data and AI assistants.
 | [VitaBridge](https://github.com/Loo1015/VitaBridge) | Android companion for wearables and smart scales, based on Gadgetbridge, with a remote MCP server. | heart-rate, sleep, steps, gps, weight | AGPL-3.0 | 6 | 2026-12 |
 | [health-ai](https://github.com/christinetyip/health-ai) | Dashboard that joins a Xiaomi Smart Band, read through Gadgetbridge and Syncthing, to AI coaching over MCP. | Xiaomi Smart Band | unknown | 2 | 2026-03 |
 | [watch-companion](https://github.com/small2cats/watch-companion) | Rootless Xiaomi wearable vault and AI health coach app built around Gadgetbridge and Health Connect. | heart-rate, sleep, steps | GPL-3.0 | 0 | 2026-12 |
-
-## Other devices
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [aitoy_client](https://github.com/FunnySaltyFish/aitoy_client) | Remote MCP and Bluetooth controller for adult toys and heart-rate wearables; reads standard BLE heart-rate straps live. | heart-rate | unknown | 11 | 2026-11 |
-| [akari-pulse](https://github.com/yoruuuchan/akari-pulse) | Research notes and working code for getting health data off a vivo WATCH GT into a self-hosted backend and MCP. | vivo WATCH GT | AGPL-3.0 | 10 | 2026-11 |
-| [WristEyes](https://github.com/iachimciucprojects-netizen/WristEyes) | MCP server for Wear OS watches that reads heart rate, buzzes the wrist and speaks. | Wear OS watches | MIT | 3 | 2026-12 |
 
 ## Runalyze
 

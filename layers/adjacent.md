@@ -2,9 +2,9 @@
 
 EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing.
 
-453 projects in 16 groups. Generated from [`data/projects/adjacent.jsonl`](../data/projects/adjacent.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+493 projects in 16 groups. Generated from [`data/projects/adjacent.jsonl`](../data/projects/adjacent.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[EEG](#eeg) · [CPAP](#cpap) · [Smart glasses](#smart-glasses) · [Lab Streaming Layer](#lab-streaming-layer) · [Hearing](#hearing) · [AI pendants](#ai-pendants) · [HRV biofeedback](#hrv-biofeedback) · [Cycle tracking](#cycle-tracking) · [Camera vital signs](#camera-vital-signs) · [ECG viewers](#ecg-viewers) · [Run and ride sensors](#run-and-ride-sensors) · [fNIRS](#fnirs) · [Wi-Fi sensing](#wi-fi-sensing) · [EMG](#emg) · [Light exposure](#light-exposure) · [Personal analytics](#personal-analytics)
+[EEG](#eeg) · [CPAP](#cpap) · [Smart glasses](#smart-glasses) · [Lab Streaming Layer](#lab-streaming-layer) · [Camera vital signs](#camera-vital-signs) · [Hearing](#hearing) · [AI pendants](#ai-pendants) · [HRV biofeedback](#hrv-biofeedback) · [Cycle tracking](#cycle-tracking) · [ECG viewers](#ecg-viewers) · [Run and ride sensors](#run-and-ride-sensors) · [fNIRS](#fnirs) · [Wi-Fi sensing](#wi-fi-sensing) · [EMG](#emg) · [Light exposure](#light-exposure) · [Personal analytics](#personal-analytics)
 
 ## EEG
 
@@ -89,6 +89,7 @@ EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing.
 | [Ear-EEG sleep knowledge distillation](https://github.com/Mithunjha/EarEEG_KnowledgeDistillation) (quiet) | Sleep-staging model that transfers scalp-EEG knowledge to ear-EEG recordings. | sleep, eeg | unknown | 22 | 2022-11 |
 | [Muse EEG Toolkit (Android)](https://github.com/padster/Muse-EEG-Toolkit) (quiet) | Utilities for building Muse apps on Android. | Muse 2016 | MIT | 22 | 2018-02 |
 | [MuseLSL2](https://github.com/DominiqueMakowski/MuseLSL2) | Lighter, updated muse-lsl interface for streaming and recording Muse EEG. | Muse 2, Muse S | MIT | 21 | 2025-10 |
+| [cnn_eeg](https://github.com/smellslikeml/cnn_eeg) (quiet) | Wearable EEG device on a Raspberry Pi that runs a CNN to predict seizures. | eeg | unknown | 20 | 2020-01 |
 | [uvicMuse](https://github.com/Venryx/uvicMuse) (quiet) | Connects a Muse headband and streams to LSL or MATLAB. | Muse 2016, Muse 2 | BSD-3-Clause | 18 | 2020-04 |
 | [ESPMuseOSC](https://github.com/Enigma644/ESPMuseOSC) (quiet) | ESP8266 receiver for Mind Monitor's OSC stream. | Muse 2, Muse S | unknown | 17 | 2021-05 |
 | [UnicornHybridBlack tools](https://github.com/mattpontifex/UnicornHybridBlack) (quiet) | EEGLAB and Python functions for the Unicorn Hybrid Black. | g.tec Unicorn | GPL-3.0 | 17 | 2024-04 |
@@ -101,6 +102,7 @@ EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing.
 | [fNIRS-EEG-Server](https://github.com/CaydenPierce/fNIRS-EEG-Server) (quiet) | Live-streams fNIRS from Blueberry glasses and EEG from a Muse. | Muse 2, Blueberry glasses | GPL-3.0 | 12 | 2023-07 |
 | [BrainFlow Android example](https://github.com/brainflow-dev/BrainFlowAndroidTest) | Android example app streaming Muse EEG and accelerometer through BrainFlow over BLE. | Muse 2, Muse S | MIT | 10 | 2026-09 |
 | [MaxMuse](https://github.com/lched/MaxMuse) | Max/MSP externals for Muse 2 or any LSL EEG stream. | Muse 2 | MIT | 10 | 2026-09 |
+| [nosc-toolkit](https://github.com/roberttwomey/nosc-toolkit) (quiet) | Unity toolkit for consciousness-state work that reads Muse EEG and Polar heart-rate variability. | Muse, Polar | unknown | 10 | 2019-03 |
 | [Lucid Scribe Muse plugin](https://github.com/lucidcode/LucidScribe-InteraXon-Muse-EEG) (quiet) | Lucid Scribe plugin that monitors Muse EEG and motion during sleep. | Muse 2, Muse S | unknown | 9 | 2015-05 |
 | [DreemEEG](https://github.com/jabituyaben/DreemEEG) (quiet) | Proof-of-concept scripts that capture the Dreem headband's low-quality fitting-check EEG stream over Bluetooth. | Dreem, Dreem 2 | unknown | 8 | 2022-02 |
 | [ESP-BlueMuse](https://github.com/pkerspe/ESP-BlueMuse) (archived) | ESP32 library that reads EEG, gyro and accelerometer from a Muse over BLE. | Muse 2016 | unknown | 8 | 2020-07 |
@@ -108,13 +110,19 @@ EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing.
 | [Muse Athena data format parser](https://github.com/AbosaSzakal/MuseAthenaDataformatParser) | Early public write-up and parser of the Muse S Athena Bluetooth packet format. | Muse S Athena | unknown | 8 | 2025-10 |
 | [Muse.Net](https://github.com/mharthoorn/Muse.Net) (quiet) | C# .NET client library for Muse headbands. | Muse 2016, Muse 2 | MIT | 8 | 2018-11 |
 | [oyu EEG](https://github.com/enkhbold470/oyu) | ESP32-S3 EEG front end with an alpha-wave eyes-open/closed test in the README. | oyu | MIT | 8 | 2026-08 |
+| [muse-athena-test](https://github.com/OliverACollins/muse-athena-test) | Experiment code that records EEG from a Muse S Athena headband with stimulus markers in a face-categorisation task. | Muse S Athena | unknown | 7 | 2026-07 |
 | [Neurosity pylsl starter](https://github.com/neurosity/neurosity-pylsl-starter) (quiet) | Starter project for reading a Crown's LSL stream in Python for custom analysis. | Neurosity Crown | MIT | 7 | 2020-02 |
 | [remind-eeg](https://github.com/yuriy-mikityuk/remind-eeg) | REM-gated targeted memory reactivation research engine for Muse S Athena. | Muse S Athena | MIT | 7 | 2026-10 |
+| [Altiumeeg 32-channel EEG board](https://github.com/shiva16/Altiumeeg) | Open-hardware 32-channel EEG and BCI acquisition board using four ADS1299 front ends and an ARM Cortex-M3. | eeg | Apache-2.0 | 6 | 2026-08 |
+| [ChannelSigExplorer](https://github.com/listplot3d/ChannelSigExplorer) | Real-time processing and display of biosignal channels, aimed at a DIY EEG headband. | eeg | MIT | 6 | 2025-11 |
 | [CyKit](https://github.com/CymatiCorp/CyKit-Python-3.3) (quiet) | Python tool for raw Emotiv EPOC data without the vendor SDK. | Emotiv EPOC, Emotiv EPOC+ | unknown | 6 | 2018-12 |
+| [EEG-ECG-TGAM-Toolkit](https://github.com/ChenYY-Offical/EEG-ECG-TGAM-Toolkit) | Real-time visualization and analysis for single-channel EEG and ECG from TGAM-protocol sensors, for research use. | ecg, eeg | unknown | 6 | 2026-01 |
 | [FreeMyZeo](https://github.com/ericblue/FreeMyZeo) (quiet) | Exporter for sleep data from the defunct myzeo.com. | Zeo | unknown | 6 | 2013-05 |
 | [mendi-ble-python](https://github.com/BioMycoBit/mendi-ble-python) | Unofficial Python BLE client that streams Mendi fNIRS headband optics with browser visualisation. | Mendi | MIT | 6 | 2025-08 |
 | [muse (Athena recorder)](https://github.com/antonio-pedro-ribeiro/muse) | Records, views and analyses Muse S Athena EEG on your own computer over direct Bluetooth. | Muse S Athena | unknown | 6 | 2026-12 |
 | [unicorn-lsl](https://github.com/mesca/unicorn-lsl) (quiet) | Streams a g.tec Unicorn into Lab Streaming Layer. | g.tec Unicorn | unknown | 6 | 2019-11 |
+| [pieeg-home-lab](https://github.com/jurecerkez-code/pieeg-home-lab) | Setup guide, streaming, recording and NWB conversion for an 8-channel PiEEG-8 EEG on a Raspberry Pi. | PiEEG-8 | MIT | 5 | 2026-11 |
+| [Sleep-Apnea-Guardian](https://github.com/dreambigzhang/Sleep-Apnea-Guardian) (quiet) | Hackathon app that monitors sleep apnea from EEG streamed through BrainFlow, with a sleep quality report. | eeg | unknown | 5 | 2023-05 |
 | [sleep-waffle](https://github.com/chadjoan/sleep-waffle) (quiet) | C reimplementation of the Zeo Raw Data Library under the Boost licence. | Zeo | BSL-1.0 | 5 | 2012-01 |
 | [DIY 8-channel EEG](https://github.com/RauLLorenzon/DIY_EEG) | Personal eight-channel ADS1299 EEG board with bipolar supply. | DIY_EEG | unknown | 4 | 2026-05 |
 | [Muse OSC to LSL](https://github.com/StefanieStoppel/Muse-OSC-to-LSL) (quiet) | Forwards Muse EEG OSC messages into an LSL outlet. | Muse 2 | unknown | 4 | 2015-04 |
@@ -126,6 +134,7 @@ EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing.
 | [emotiv-rs](https://github.com/eugenehp/emotiv-rs) | Async Rust client, CLI and TUI for Emotiv headsets via the Cortex API. | Emotiv Insight, Emotiv EPOC X | MIT | 3 | 2026-10 |
 | [Lucid Scribe BrainFlow plugin](https://github.com/lucidcode/LucidScribe-BrainFlow) (quiet) | Lucid Scribe plugin for any BrainFlow-supported EEG device. | sleep, eeg | unknown | 3 | 2024-10 |
 | [NeuEEG](https://github.com/NeuPivot/NeuEEG) | Open BCI hardware stack from NeuPivot built on an STM32F103. | NeuEEG | unknown | 3 | 2026-09 |
+| [neuroscope](https://github.com/dopalici/neuroscope) | Real-time Muse 2 EEG pipeline with spectral analysis, PPG and IMU context, and a React view. | Muse 2 | unknown | 3 | 2026-11 |
 | [openbci (Rust)](https://github.com/nataliyakosmyna/openbci) | Native Rust driver for OpenBCI Cyton, Cyton+Daisy, Ganglion and Galea boards. | OpenBCI Cyton, OpenBCI Ganglion, OpenBCI Galea | unknown | 3 | 2026-03 |
 | [BrainBit neurosdk2](https://github.com/BrainbitLLC/neurosdk2-cpp) | Vendor SDK for BrainBit, BrainBit Black and Callibri sensors. | BrainBit, BrainBit Black, Callibri | unknown | 2 | 2025-04 |
 | [Lucid Scribe ZMax plugin](https://github.com/lucidcode/LucidScribe-Hypnodyne-ZMax) (quiet) | Lucid Scribe plugin that watches ZMax EEG for REM eye movements and plays cues. | Hypnodyne ZMax | unknown | 2 | 2023-09 |
@@ -165,6 +174,7 @@ EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing.
 | [frenztoolkit](https://pypi.org/project/frenztoolkit) | Earable's Python toolkit for streaming and processing FRENZ brainband signals. | FRENZ Brainband | unknown |  |  |
 | [Mobile SSVEP EEG (HardwareX)](https://doi.org/10.17605/OSF.IO/UN5YA) | Low-cost mobile EEG hardware for SSVEP experiments. | SSVEP EEG | unknown |  |  |
 | [Muse SDK](https://choosemuse.com/pages/developers) | Interaxon's SDK for iOS, Android, Windows and macOS that handles the Muse Bluetooth link and .muse files. | Muse 2, Muse S, Muse S Athena | proprietary, registration |  |  |
+| [OPM-Array-Opt](https://zenodo.org/doi/10.5281/zenodo.18091627) | Single-file optimiser for wearable MEG sensor-array layouts built from optically pumped magnetometers. |  | MIT |  |  |
 
 ## CPAP
 
@@ -291,19 +301,28 @@ EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing.
 | [g2-kit-unofficial](https://github.com/Commute773/g2-kit-unofficial) | Direct-BLE transport and UI libraries for Even Realities G2, reverse-engineered. | Even Realities G2 | MIT | 43 | 2026-04 |
 | [eveng1_python_sdk](https://github.com/binarythinktank/eveng1_python_sdk) | Python SDK for the Even Realities G1. | Even Realities G1 | unknown | 42 | 2025-12 |
 | [SidekickOS](https://github.com/siersidekick/SidekickOS) | Open hardware and software for a camera-and-audio smart-glasses clip. | Sidekick | unknown | 42 | 2025-08 |
+| [FirstSight](https://github.com/safishamsi/FirstSight) | Meta Ray-Ban app that estimates heart rate from video (rPPG) and runs a first-aid voice agent. | Meta Ray-Ban | unknown | 33 | 2026-04 |
 | [Mentra Bluetooth SDK starter kit](https://github.com/Mentra-Community/Mentra-Bluetooth-SDK-Starter-Kit) | Connects to smart glasses over BLE from Android, iOS or React Native using MentraOS's SDK. | audio | Apache-2.0 | 22 | 2026-12 |
 | [g1-basis-android](https://github.com/rodrigofalvarez/g1-basis-android) | Low-level library and Android service for the Even Realities G1. | Even Realities G1 | BSD-2-Clause | 18 | 2025-02 |
 | [frame-sdk-python](https://github.com/OkGoDoIt/frame-sdk-python) | Python SDK for Brilliant Labs Frame. | Brilliant Labs Frame | MIT | 17 | 2025-04 |
+| [T-Glass-Applications](https://github.com/0015/T-Glass-Applications) | Application code for LilyGO T-Glass V2 smart glasses on ESP-IDF. | LilyGO T-Glass V2 | MIT | 17 | 2025-02 |
 | [Vuzix Ultralite SDK (iOS)](https://github.com/Vuzix/UltraliteSDK-releases-iOS) | Vendor library for connecting iOS and watchOS apps to Vuzix Z100 glasses. | Vuzix Z100 | unknown | 16 | 2025-03 |
 | [G1 Extended](https://github.com/LabbeSimon/G1_Extended) | Telemetry-free Android client for Even Realities G1 with low-level BLE control. | Even Realities G1 | EUPL-1.2 | 12 | 2026-12 |
+| [Smart glasses translation app](https://github.com/Mentra-Community/SmartGlassesLanguageTranslation) (quiet) | Example app that overlays translations on smart glasses through the Smart Glasses Manager. |  | MIT | 12 | 2023-04 |
 | [Edge AI Smart Glasses](https://github.com/Mentra-Community/Edge_AI_SmartGlasses) | Fully offline speech, language and vision assistant for MentraOS glasses. | audio | Apache-2.0 | 10 | 2026-09 |
 | [glxss-client](https://github.com/happyme531/glxss-client) | Open client for llvision Glxss Me smart glasses. | llvision Glxss Me | AGPL-3.0 | 9 | 2026-10 |
+| [spectra](https://github.com/jacksonmafra-umain/spectra) | Kotlin Multiplatform wrapper around Meta's Wearables Device Access Toolkit for smart glasses. | Meta Wearables | MIT | 9 | 2026-06 |
 | [Even G1 firmware](https://github.com/JohnRThomas/Even-G1-Firmware) | Unofficial open firmware for Even Realities G1 that stays compatible with the official app. | Even Realities G1 | unknown | 8 | 2026-11 |
 | [openg1-sdk](https://github.com/gabrielevierti/openg1-sdk) | Open Python SDK and emulator for Even Realities G1. | Even Realities G1 | MIT | 8 | 2026-11 |
+| [rayban-meta-mac](https://github.com/yass-dev/rayban-meta-mac) | Mac app and CLI that imports photos and videos from Ray-Ban Meta Gen 2 glasses over Bluetooth and Wi-Fi. | Ray-Ban Meta Gen 2 | AGPL-3.0 | 8 | 2026-11 |
+| [Rokid AI glasses guide](https://github.com/aimindseye/rokid-ai-glasses) | Consumer and developer guide to Rokid AI Glasses, with independently validated notes. | Rokid AI Glasses | unknown | 8 | 2026-08 |
 | [brilliant-monocle-driver-python](https://github.com/fixermark/brilliant-monocle-driver-python) (quiet) | Python driver for the Brilliant Labs Monocle. | Brilliant Labs Monocle | ISC | 7 | 2024-05 |
+| [even-terminal-pi](https://github.com/lallenlowe/even-terminal-pi) | Provider that runs the pi coding agent on Even Realities G2 smart glasses and R1 ring. | Even Realities G2, Even Realities R1 | unknown | 7 | 2026-06 |
 | [frame_msg](https://github.com/CitizenOneX/frame_msg) | Message types and Lua parsers for exchanging data with Frame glasses. | Brilliant Labs Frame | BSD-3-Clause | 5 | 2025-04 |
+| [SmartGlassesStream](https://github.com/edsonlima2000/SmartGlassesStream) | Android app that streams a live camera preview from Ray-Ban Meta smart glasses. | Ray-Ban Meta | unknown | 5 | 2026-08 |
 | [OpenRing meeting recorder](https://github.com/NexusGPT/openring) | Complete design of a ring-worn meeting recorder with joystick, screen and two microphones. | OpenRing | unknown | 3 | 2026-11 |
 | [OpenZilo ring](https://github.com/ziloai/OpenZilo-Hardware) | Mechanical STEP models and assembly guide for the OpenZilo AI ring. | OpenZilo | CERN-OHL-W-2.0 | 3 | 2026-12 |
+| [SmartGlassesNotes](https://github.com/edsonlima2000/SmartGlassesNotes) | Offline voice notes for Android, tested with Ray-Ban Meta glasses. | Ray-Ban Meta | MIT | 3 | 2026-08 |
 | [Even enterprise SDK](https://github.com/even-realities/enterprise_sdk) | Native Android and iOS SDKs for authorised enterprise Even G2 glasses. | Even Realities G2 | Apache-2.0 | 2 | 2026-12 |
 | [EDGE glasses SDK](https://github.com/narbiscorp/edge-SDK) | Python and JavaScript SDKs for LCD-lens glasses driven by EEG, HRV or GSR feedback from OpenBCI, Muse or Polar. | Narbis EDGE, Muse 2, Polar H10, OpenBCI Cyton | unknown | 0 | 2026-09 |
 
@@ -344,6 +363,43 @@ EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing.
 | [PolarMobile](https://github.com/markspan/PolarMobile) | Android relay from a Polar H10 to LSL, the mobile counterpart of PolarBLE. | Polar H10 | LGPL-2.1 | 0 | 2026-11 |
 | [streaminghub](https://github.com/bwmabe/streaminghub) (quiet) | Python connectors that stream Empatica E4 and other device data through LSL. | Empatica E4 | MIT | 0 | 2020-01 |
 | [Wearable Sensing LSL](https://github.com/WearableSensing/LSL) | Vendor's current LSL app for Wearable Sensing DSI dry EEG headsets. | Wearable Sensing DSI | BSD-3-Clause | 0 | 2025-12 |
+
+## Camera vital signs
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [rPPG-Toolbox](https://github.com/ubicomplab/rPPG-Toolbox) | Deep-learning and classic toolbox for training and testing camera-based pulse and breathing models on public datasets. | heart-rate, ppg-raw, respiration | unknown | 1.3k | 2025-09 |
+| [heartbeat](https://github.com/prouast/heartbeat) | Desktop app that measures heart rate from facial video. | heart-rate, ppg-raw | GPL-3.0 | 631 | 2026-03 |
+| [pyVHR](https://github.com/phuselab/pyVHR) (quiet) | Python framework for heart rate from face video, with classic and deep methods and benchmarking. | heart-rate, ppg-raw | GPL-3.0 | 601 | 2024-11 |
+| [rppg benchmark](https://github.com/remotebiosensing/rppg) | Benchmark framework for fair evaluation of camera pulse methods. | heart-rate, ppg-raw | Apache-2.0 | 344 | 2025-12 |
+| [MMPD dataset](https://github.com/McJackTang/MMPD_rPPG_dataset) (quiet) | Mobile phone video dataset with physiological ground truth for camera vital-sign research. | heart-rate, ppg-raw | MIT, application | 195 | 2024-09 |
+| [open-rppg](https://github.com/KegangWangCCNU/open-rppg) | Easy rPPG inference toolbox that returns pulse and HRV from video with pretrained models. | heart-rate, hrv | MIT | 102 | 2026-11 |
+| [rppg-web](https://github.com/ubicomplab/rppg-web) (quiet) | Browser demo of camera-based pulse sensing from the rPPG-Toolbox group. | heart-rate, ppg-raw | unknown | 96 | 2021-03 |
+| [vitallens-python](https://github.com/Rouast-Labs/vitallens-python) | Official Python client for the VitalLens API, with batch and real-time streaming estimates of pulse, breathing and HRV. | heart-rate, hrv, ppg-raw, respiration | MIT, registration | 89 | 2026-12 |
+| [yarppg](https://github.com/SamProell/yarppg) (quiet) | Python implementation of remote photoplethysmography with a live webcam viewer. | heart-rate, ppg-raw | MIT | 84 | 2024-12 |
+| [DeepPulse-pytorch](https://github.com/Oichii/DeepPulse-pytorch) | PyTorch implementation of neural networks measuring pulse from face video. | heart-rate | unknown | 40 | 2025-05 |
+| [Heart-Rate-Monitor (Flutter)](https://github.com/7-USH/Heart-Rate-Monitor) (quiet) | Flutter app estimating heart rate from PPG-style signal data. | heart-rate | GPL-3.0 | 38 | 2022-07 |
+| [Corvo](https://github.com/Ayushxxy/Corvo) | Offline Android running companion that estimates heart rate from the phone camera and tracks GPS. | heart-rate, gps | GPL-3.0 | 20 | 2026-12 |
+| [vitallens.js](https://github.com/Rouast-Labs/vitallens.js) | Official JavaScript client for the VitalLens API for vital-sign estimates in the browser. | heart-rate, hrv, ppg-raw, respiration | MIT, registration | 18 | 2026-12 |
+| [rppg-datasets](https://github.com/Simplar/rppg-datasets) (quiet) | Notes and loaders for public camera-pulse datasets. | heart-rate | MIT | 15 | 2021-08 |
+| [StreamMyHeart](https://github.com/maciejrytlewski/StreamMyHeart) | OBS plugin that estimates heart rate in real time from webcam video of the face. | heart-rate | GPL-2.0 | 11 | 2025-03 |
+| [Video-based blood pressure estimate](https://github.com/iAmGiG/ImproveBloodPressureMeasurements) (quiet) | Estimates heart rate from facial video with face tracking, then derives blood pressure from it. | heart-rate, blood-pressure | unknown | 11 | 2024-06 |
+| [webcam-heart-rate-monitor](https://github.com/pamudu123/webcam-heart-rate-monitor) (quiet) | Measures heart rate from a webcam video. | heart-rate | MIT | 11 | 2023-06 |
+| [Heart rate from facial video](https://github.com/ArvindSubramaniam/Heart_Rate_from_Facial_Video) (quiet) | Estimates heart rate from facial video, robust to motion and lighting, using independent component analysis. | heart-rate | unknown | 10 | 2020-08 |
+| [LifeLens](https://github.com/zalo/LifeLens) (quiet) | Browser demo estimating heart rate from webcam face video. | heart-rate | MIT | 8 | 2021-07 |
+| [rPPG blood pressure](https://github.com/DanilLugli/rPPG_BloodPressure) | Estimates blood pressure from camera-based remote PPG, as a university affective-computing project. | blood-pressure | unknown | 8 | 2025-03 |
+| [HeartBest](https://github.com/0ry0n/HeartBest) (quiet) | Android app that estimates heart rate from the phone camera with face detection. | heart-rate | MIT | 7 | 2021-05 |
+| [VitalSense rPPG](https://github.com/Arhamurrahemeen/VitalSense) | Webcam-based vital-signs monitor using rPPG that estimates heart rate, HRV and stress without sensors. | heart-rate, hrv, stress | MIT | 7 | 2026-08 |
+| [Ip_Project](https://github.com/sauravrao637/Ip_Project) (quiet) | Android app computing HRV from a fingertip over the phone camera. | hrv | unknown | 6 | 2022-06 |
+| [remotePPG](https://github.com/dnwjddl/remotePPG) (quiet) | Estimates heart rate from subtle skin-colour changes in camera video. | heart-rate | unknown | 6 | 2020-12 |
+| [vitalcamera-sdk](https://github.com/KegangWangCCNU/vitalcamera-sdk) | Browser SDK that estimates heart rate, HRV and emotion from a webcam picture in real time. | heart-rate, hrv | MIT | 6 | 2026-08 |
+| [gd-mobile-physiology](https://github.com/kiwijuice56/gd-mobile-physiology) | Godot library that turns smartphone sensor data into heart and respiratory rate estimates. | heart-rate, respiration | unknown | 5 | 2025-05 |
+| [vault-vital-trace](https://github.com/Primatio/vault-vital-trace) | Flutter collector that records face video in sync with Polar H10 ground truth. | Polar H10 | Apache-2.0 | 0 | 2026-09 |
+| [Blood pressure data acquisition app](https://figshare.com/articles/bpdataacquisition_apk/7725320) | Android app that records fingertip camera and microphone signals to support blood pressure estimation. | Android phone | CC-BY-4.0 |  |  |
+| [rt-rppg](https://zenodo.org/doi/10.5281/zenodo.23485902) | C++ real-time app estimating heart rate from a webcam video of the face, with a REST API. | heart-rate | unknown |  |  |
+| [Three-wavelength camera-PPG lighting](https://doi.org/10.1016/j.ohx.2026.e00787) | Low-cost three-wavelength illumination system for camera-based PPG. | camera PPG light | unknown |  |  |
+| [VitalLens API](https://www.rouast.com/api) | Hosted API estimating heart rate, breathing rate and HRV from face video; free key tier, HRV on paid plans. | heart-rate, hrv, respiration | proprietary, registration |  |  |
+| [VitRad Doppler radar](https://doi.org/10.17605/OSF.IO/8D429) | Low-cost continuous-wave Doppler radar with 3D-printed horn antennas for contactless vital signs. | VitRad | unknown |  |  |
 
 ## Hearing
 
@@ -458,35 +514,18 @@ EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing.
 | [LyfeCycle](https://github.com/annamariahadj/LyfeCycle) | React Native prototype that reads BBT from a Bluetooth fertility ring and predicts ovulation. | skin-temperature, cycle | unknown | 0 | 2025-04 |
 | [Ondea](https://github.com/0x0SegFault/Ondea) | Android and iPhone tracker built on basal temperature and cervical mucus charts. | skin-temperature, cycle | EUPL-1.2 | 0 | 2026-12 |
 
-## Camera vital signs
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [rPPG-Toolbox](https://github.com/ubicomplab/rPPG-Toolbox) | Deep-learning and classic toolbox for training and testing camera-based pulse and breathing models on public datasets. | heart-rate, ppg-raw, respiration | unknown | 1.3k | 2025-09 |
-| [heartbeat](https://github.com/prouast/heartbeat) | Desktop app that measures heart rate from facial video. | heart-rate, ppg-raw | GPL-3.0 | 631 | 2026-03 |
-| [pyVHR](https://github.com/phuselab/pyVHR) (quiet) | Python framework for heart rate from face video, with classic and deep methods and benchmarking. | heart-rate, ppg-raw | GPL-3.0 | 601 | 2024-11 |
-| [rppg benchmark](https://github.com/remotebiosensing/rppg) | Benchmark framework for fair evaluation of camera pulse methods. | heart-rate, ppg-raw | Apache-2.0 | 344 | 2025-12 |
-| [MMPD dataset](https://github.com/McJackTang/MMPD_rPPG_dataset) (quiet) | Mobile phone video dataset with physiological ground truth for camera vital-sign research. | heart-rate, ppg-raw | MIT, application | 195 | 2024-09 |
-| [open-rppg](https://github.com/KegangWangCCNU/open-rppg) | Easy rPPG inference toolbox that returns pulse and HRV from video with pretrained models. | heart-rate, hrv | MIT | 102 | 2026-11 |
-| [rppg-web](https://github.com/ubicomplab/rppg-web) (quiet) | Browser demo of camera-based pulse sensing from the rPPG-Toolbox group. | heart-rate, ppg-raw | unknown | 96 | 2021-03 |
-| [vitallens-python](https://github.com/Rouast-Labs/vitallens-python) | Official Python client for the VitalLens API, with batch and real-time streaming estimates of pulse, breathing and HRV. | heart-rate, hrv, ppg-raw, respiration | MIT, registration | 89 | 2026-12 |
-| [yarppg](https://github.com/SamProell/yarppg) (quiet) | Python implementation of remote photoplethysmography with a live webcam viewer. | heart-rate, ppg-raw | MIT | 84 | 2024-12 |
-| [vitallens.js](https://github.com/Rouast-Labs/vitallens.js) | Official JavaScript client for the VitalLens API for vital-sign estimates in the browser. | heart-rate, hrv, ppg-raw, respiration | MIT, registration | 18 | 2026-12 |
-| [rppg-datasets](https://github.com/Simplar/rppg-datasets) (quiet) | Notes and loaders for public camera-pulse datasets. | heart-rate | MIT | 15 | 2021-08 |
-| [vault-vital-trace](https://github.com/Primatio/vault-vital-trace) | Flutter collector that records face video in sync with Polar H10 ground truth. | Polar H10 | Apache-2.0 | 0 | 2026-09 |
-| [Three-wavelength camera-PPG lighting](https://doi.org/10.1016/j.ohx.2026.e00787) | Low-cost three-wavelength illumination system for camera-based PPG. | camera PPG light | unknown |  |  |
-| [VitalLens API](https://www.rouast.com/api) | Hosted API estimating heart rate, breathing rate and HRV from face video; free key tier, HRV on paid plans. | heart-rate, hrv, respiration | proprietary, registration |  |  |
-| [VitRad Doppler radar](https://doi.org/10.17605/OSF.IO/8D429) | Low-cost continuous-wave Doppler radar with 3D-printed horn antennas for contactless vital signs. | VitRad | unknown |  |  |
-
 ## ECG viewers
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [loophole](https://github.com/rsc-dev/loophole) (quiet) | Python API and CLI for Polar devices. | Polar H10, Polar | MIT | 146 | 2021-01 |
 | [Einthoven](https://github.com/ylboerner/Einthoven) (quiet) | iOS app converting Apple Watch ECG recordings to FHIR and sending them to a FHIR server. | Apple Watch | MIT | 27 | 2021-04 |
+| [ECG-Viewer](https://github.com/HTM-Workshop/ECG-Viewer) | PyQt viewer that plots live data from an Arduino ECG Reader sensor. | ECG Reader sensor | GPL-2.0 | 11 | 2025-03 |
 | [FingerPulseLatency](https://github.com/cjs30/FingerPulseLatency) (quiet) | Browser tool timing the gap between Polar H10 ECG R-waves and finger pulse. | Polar H10 | GPL-3.0 | 11 | 2023-12 |
+| [gtk-ecg-viewer](https://github.com/kirushyk/gtk-ecg-viewer) (quiet) | Desktop viewer for Holter monitor ECG recordings. | ecg | MIT | 10 | 2024-12 |
 | [kardia-rs](https://github.com/ShaneBreazeale/kardia-rs) | Rust BLE workbench for the KardiaMobile 6L ECG. | Kardia 6L, KardiaMobile 6L | unknown | 9 | 2026-07 |
 | [SJLIFE Apple Watch ECG data](https://github.com/akbilgic/SJLIFE-Paired-Clinical-and-Apple-Watch-ECG-Repository) | Paired Apple Watch and clinical ECG recordings for research. | Apple Watch | unknown | 7 | 2025-07 |
+| [Real-time ECG processing app](https://github.com/zakaria-aabbou/Real-time_ECG_signal_processing) (quiet) | Android app that processes live ECG streamed from an Arduino sensor. | ecg | unknown | 6 | 2022-11 |
 | [AppleWatchECG-Insights](https://github.com/ale-giustina/AppleWatchECG-Insights) (quiet) | Visualisation tools for Apple Watch ECG waveform exports. | Apple Watch | MIT | 4 | 2024-12 |
 | [EKGextractor](https://github.com/horrion/EKGextractor) (quiet) | Extracts Apple Watch ECG data into CSV. | Apple Watch | unknown | 3 | 2021-03 |
 | [KardiaMobile 6L reverse engineering](https://github.com/ipanalytics/KardiaMobile-6L-Unlocked-Reverse-Engineering) | Notes and code on the KardiaMobile 6L's BLE handshake and ECG stream layout. | KardiaMobile 6L | MIT | 2 | 2026-09 |
@@ -502,6 +541,7 @@ EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing.
 | [ANT+ Plugins Service](https://github.com/ant-wireless/Android_ANTPlusPluginsService) (quiet) | Official ANT+ plugin service for Android apps that talk to ANT+ sensors. | heart-rate | unknown | 12 | 2019-11 |
 | [obs-ant-hrm](https://github.com/julr/obs-ant-hrm) (quiet) | Shows heart rate from an ANT+ strap as an OBS overlay. | heart-rate | MIT | 9 | 2022-02 |
 | [stryd (Go client)](https://github.com/leeeboo/stryd) (quiet) | Go client for the Stryd running-power API. | Stryd | MIT | 8 | 2022-09 |
+| [bike_computer](https://github.com/adrian-soch/bike_computer) (quiet) | Head-up display for a cycling computer showing cadence and heart rate from BLE sensors. | heart-rate | MIT | 5 | 2021-08 |
 | [footpod-power](https://github.com/olympum/footpod-power) (quiet) | Re-broadcasts running footpod power as a BLE cycling power service. | Stryd | MIT | 2 | 2016-01 |
 | [fitsim](https://github.com/michidk/fitsim) | ESP32 test bench emulating a smart trainer, heart-rate strap and power meter over BLE. | heart-rate | Apache-2.0 | 1 | 2026-12 |
 

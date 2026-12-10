@@ -92,7 +92,7 @@ against the vendor's own numbers.
   Gadgetbridge or another open device client.
 - The only links are seven small single-purpose scripts that read Gadgetbridge's database export.
   Gadgetbridge itself has no API another program can call.
-- Of 643 open AI connectors, 20 work from a direct device client or a store one fills. None of
+- Of the 643 open AI connectors the first scan found, 20 work from a direct device client or a store one fills. None of
   those covers Garmin, WHOOP, Fitbit, COROS, Suunto or Withings.
 
 **What could be built:** the wearable equivalent of Nightscout: a small self-hosted store with a

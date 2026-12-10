@@ -2,9 +2,9 @@
 
 Leaderboards, challenges and shared tasks for comparing methods on wearable data.
 
-68 projects in 15 groups. Generated from [`data/projects/benchmarks.jsonl`](../data/projects/benchmarks.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+75 projects in 15 groups. Generated from [`data/projects/benchmarks.jsonl`](../data/projects/benchmarks.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[Challenges](#challenges) · [Activity](#activity) · [Glucose](#glucose) · [Foundation-model suites](#foundation-model-suites) · [Signal benchmarks](#signal-benchmarks) · [LLM health evals](#llm-health-evals) · [Kaggle](#kaggle) · [ECG](#ecg) · [Digital phenotyping](#digital-phenotyping) · [Sleep](#sleep) · [Biosignals](#biosignals) · [EEG](#eeg) · [Emotion](#emotion) · [Research platforms](#research-platforms) · [Time series](#time-series)
+[Challenges](#challenges) · [Activity](#activity) · [Signal benchmarks](#signal-benchmarks) · [Glucose](#glucose) · [Foundation-model suites](#foundation-model-suites) · [LLM health evals](#llm-health-evals) · [Kaggle](#kaggle) · [ECG](#ecg) · [Digital phenotyping](#digital-phenotyping) · [Sleep](#sleep) · [Biosignals](#biosignals) · [EEG](#eeg) · [Emotion](#emotion) · [Research platforms](#research-platforms) · [Time series](#time-series)
 
 ## Challenges
 
@@ -15,6 +15,8 @@ Leaderboards, challenges and shared tasks for comparing methods on wearable data
 | [EEG/EMG Foundation Challenge 2026](https://neural-interfaces26.github.io) | NeurIPS 2026 competition with a sleep-onset track on consumer Muse headband EEG and a wrist sEMG-to-pose track. | Muse headband | unknown |  |  |
 | [George B. Moody PhysioNet Challenge 2026: cognitive impairment from sleep](https://moody-challenge.physionet.org/2026) | Predict future cognitive impairment from a sleep study plus demographics; training PSG on Kaggle, example and scoring code, official leaderboard. | ecg, respiration, sleep, eeg | mixed, registration |  |  |
 | [IEEE Signal Processing Cup 2015 (IEEEPPG)](https://zenodo.org/records/3902710) | Wrist PPG (two channels) and accelerometer with chest ECG reference at 125 Hz during running; the standard test for heart rate under motion. | wristband PPG prototype | CC-BY-4.0 |  |  |
+| [IEEE Signal Processing Cup 2015 PPG](https://sites.google.com/site/researchbyzhang/ieeespcup2015) | Competition training and test recordings of wrist PPG during exercise, for heart-rate tracking at 125 Hz. | heart-rate, ppg-raw | application |  |  |
+| [Muse sleep-onset EEG challenge dataset](https://nemar.org/dataset/nm000287) | 540 at-home four-channel Muse headband EEG recordings from 203 participants, for sleep-onset prediction. | Muse | CC-BY-NC-SA-4.0 |  |  |
 | [Parkinson's Disease Digital Biomarker DREAM Challenge](https://www.synapse.org/Synapse:syn8717496) | Extract features from phone accelerometer and gyroscope walking and balance tests (mPower) that predict Parkinson's diagnosis. | accelerometer, gyroscope | proprietary, application |  |  |
 | [PhysioNet/CinC Challenge 2000: Apnea-ECG](https://physionet.org/content/challenge-2000) | Screen and annotate sleep apnea minute by minute from a single overnight ECG lead at 100 Hz; open data and results tables. | ecg, respiration, sleep | ODC-By-1.0 |  |  |
 | [PhysioNet/CinC Challenge 2011: ECG quality on mobile phones](https://physionet.org/content/challenge-2011) | Judge whether an ECG captured by a layperson is good enough to read, with an on-phone event; open data and final score tables. | ecg | ODC-By-1.0 |  |  |
@@ -22,6 +24,7 @@ Leaderboards, challenges and shared tasks for comparing methods on wearable data
 | [PhysioNet/CinC Challenge 2017: AF from a short single-lead ECG](https://physionet.org/content/challenge-2017) | Classify AF, normal, other and noisy rhythms from 8,528 short single-lead ECGs recorded on an AliveCor handheld device; scoring code and ranked entries. | AliveCor | ODC-By-1.0 |  |  |
 | [PhysioNet/CinC Challenge 2018: You Snooze You Win](https://physionet.org/content/challenge-2018) | Detect arousals in 1,985 overnight sleep-lab recordings (EEG, EOG, EMG, ECG, SpO2 at 200 Hz); scoring code in Python and MATLAB plus results. | ecg, spo2, sleep, eeg | ODC-By-1.0 |  |  |
 | [PhysioNet/CinC Challenge 2021: Will Two Do?](https://physionet.org/content/challenge-2021) | ECG diagnosis from 12, 6, 4, 3 and 2 leads over 88,000 training records, testing how far reduced-lead devices can go; evaluation code and leaderboard. | ecg | CC-BY-4.0 |  |  |
+| [SPHERE challenge activity dataset](https://data.bris.ac.uk/data/dataset/8gccwpx47rav19vk8x4xapcog) | Wrist acceleration in an instrumented home, with environmental and vision sensors, for daily-living activity recognition. | accelerometer | application |  |  |
 
 ## Activity
 
@@ -38,6 +41,22 @@ Leaderboards, challenges and shared tasks for comparing methods on wearable data
 | [OpenWatch](https://huggingface.co/datasets/pietrobonazzi/openwatch) | Benchmark of 59 hand gestures recorded by a custom smartwatch with PPG, accelerometer and gyroscope, for wrist gesture recognition. | ppg-raw, accelerometer, gyroscope | CC-BY-4.0, registration |  |  |
 | [SHL Activity Recognition Challenge](http://www.shl-dataset.org/challenges) | Yearly challenge on recognising eight locomotion and transport modes from smartphone motion data; 2025-2026 editions require frozen foundation models. | accelerometer, gyroscope, activity, gps | registration |  |  |
 | [WristHARBench](https://huggingface.co/datasets/Zipeng365/WristHARBench) | Suite of wrist-accelerometer activity tasks built from public datasets (CAPTURE-24, WISDM watch and others) with fixed participant-held-out splits. | accelerometer, activity | unknown |  |  |
+
+## Signal benchmarks
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [PulseImpute](https://github.com/rehg-lab/pulseimpute) (quiet) | Benchmark for filling gaps in ECG and PPG using missingness patterns taken from real mobile-health recordings; data scripts and checkpoints. | ppg-raw, ecg | MIT | 29 | 2024-11 |
+| [ecg-representation-clustering](https://github.com/TheAxeC/ecg-representation-clustering) | Benchmark of ECG representations for unsupervised arrhythmia clustering on PTB-XL and MIT-BIH data. | ecg | MIT | 3 | 2026-12 |
+| [MIMIC-III-Ext-PPG benchmarks](https://github.com/AI4HealthUOL/MIMIC-III-Ext-PPG_benchmarking) | Baselines for deriving AF, heart rate, respiratory rate, blood pressure and more from PPG on the MIMIC-III-Ext-PPG dataset. | heart-rate, ppg-raw, respiration, blood-pressure | MIT, credentialed | 1 | 2026-03 |
+| [UTSA-PPG](https://github.com/utsanpb2-234/UTSA-PPG) | Wrist and finger PPG with accelerometer, Holter ECG reference, and Fitbit Charge 6 and O2Ring outputs, for testing HR and HRV estimation. | Fitbit Charge 6, Wellue O2Ring | MIT | 1 | 2025-08 |
+| [PPG-PRV Benchmark](https://github.com/aphassler/ppg-prv-benchmark) | Scores six PPG beat detectors on beat-interval and HRV (RMSSD) error rather than detection F1, on resting finger PPG with ECG reference. | heart-rate, hrv, ppg-raw | MIT | 0 | 2026-09 |
+| [BigIdeasLab_STEP: smartwatch heart rate vs ECG](https://physionet.org/content/bigideaslab-step-hr-smartwatch/1.0) | Heart rate from six consumer wearables (Apple Watch 4, Fitbit, Garmin, Mi Band, Empatica, Biovotion) against an ECG patch across skin tones and activities. | Apple Watch 4, Fitbit Charge 2, Garmin Vivosmart 3, Xiaomi Mi Band, Empatica E4, Biovotion Everion | proprietary, registration |  |  |
+| [EgoInertia-MI motor impairment benchmark](https://zenodo.org/doi/10.5281/zenodo.21128232) | Synchronized egocentric video and inertial sensor recordings of daily and motor tasks under simulated impairment. | accelerometer, gyroscope | unknown |  |  |
+| [Monash/UEA/UCR TSER archive (PPG tasks)](http://tseregression.org) | Regression benchmark archive with published results for 13 methods; includes heart rate from PPG-DaLiA and IEEE SP Cup PPG, and BIDMC HR, RR and SpO2. | heart-rate, ppg-raw, accelerometer, spo2, respiration | mixed |  |  |
+| [OpenOximetry Repository](https://physionet.org/content/openox-repo/1.1.1) | Paired pulse-oximeter SpO2 and arterial SaO2 with PPG, skin-colour measurements and vitals, for checking oximeter accuracy across skin tones. | ppg-raw, spo2 | proprietary, registration |  |  |
+| [PRISM heart-rate imputation benchmark](https://zenodo.org/doi/10.5281/zenodo.21241007) | Benchmark built from two public wearable heart-rate datasets for scoring heart-rate imputation methods. | heart-rate | CC-BY-4.0 |  |  |
+| [WBAN-OBAB on-body attack benchmark](https://ieee-dataport.org/documents/wban-obab-body-attack-benchmark-wireless-body-area-network-intrusion-detection) | Intrusion-detection benchmark with features from wearable physiological recordings of 22 healthy subjects, plus synthetic attacks. |  | CC-BY-4.0, registration |  |  |
 
 ## Glucose
 
@@ -63,18 +82,6 @@ Leaderboards, challenges and shared tasks for comparing methods on wearable data
 | [leaf-eeg](https://github.com/yyds-8686/leaf-eeg) | Tests how EEG foundation models (LaBraM, CBraMod, BIOT, EEGPT) hold up at the few channels a wearable headset has. | eeg | MIT | 2 | 2026-12 |
 | [PPG foundation models for biological age (ppg-age-benchmark)](https://github.com/Misterbra/ppg-age-benchmark) | Linear-probe comparison of open PPG foundation models (Pulse-PPG, PaPaGei-S) and HR/HRV baselines for predicting age from PPG on VitalDB. | hrv, ppg-raw | MIT | 1 | 2026-03 |
 | [IMU-Bench](https://github.com/SPICExLAB/imubench) | Benchmark of wrist IMU representations over kinematic, activity and clinical tasks; this repo is the static site holding its task cards and leaderboard. | accelerometer, gyroscope, activity | unknown | 0 | 2026-12 |
-
-## Signal benchmarks
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [PulseImpute](https://github.com/rehg-lab/pulseimpute) (quiet) | Benchmark for filling gaps in ECG and PPG using missingness patterns taken from real mobile-health recordings; data scripts and checkpoints. | ppg-raw, ecg | MIT | 29 | 2024-11 |
-| [MIMIC-III-Ext-PPG benchmarks](https://github.com/AI4HealthUOL/MIMIC-III-Ext-PPG_benchmarking) | Baselines for deriving AF, heart rate, respiratory rate, blood pressure and more from PPG on the MIMIC-III-Ext-PPG dataset. | heart-rate, ppg-raw, respiration, blood-pressure | MIT, credentialed | 1 | 2026-03 |
-| [UTSA-PPG](https://github.com/utsanpb2-234/UTSA-PPG) | Wrist and finger PPG with accelerometer, Holter ECG reference, and Fitbit Charge 6 and O2Ring outputs, for testing HR and HRV estimation. | Fitbit Charge 6, Wellue O2Ring | MIT | 1 | 2025-08 |
-| [PPG-PRV Benchmark](https://github.com/aphassler/ppg-prv-benchmark) | Scores six PPG beat detectors on beat-interval and HRV (RMSSD) error rather than detection F1, on resting finger PPG with ECG reference. | heart-rate, hrv, ppg-raw | MIT | 0 | 2026-09 |
-| [BigIdeasLab_STEP: smartwatch heart rate vs ECG](https://physionet.org/content/bigideaslab-step-hr-smartwatch/1.0) | Heart rate from six consumer wearables (Apple Watch 4, Fitbit, Garmin, Mi Band, Empatica, Biovotion) against an ECG patch across skin tones and activities. | Apple Watch 4, Fitbit Charge 2, Garmin Vivosmart 3, Xiaomi Mi Band, Empatica E4, Biovotion Everion | proprietary, registration |  |  |
-| [Monash/UEA/UCR TSER archive (PPG tasks)](http://tseregression.org) | Regression benchmark archive with published results for 13 methods; includes heart rate from PPG-DaLiA and IEEE SP Cup PPG, and BIDMC HR, RR and SpO2. | heart-rate, ppg-raw, accelerometer, spo2, respiration | mixed |  |  |
-| [OpenOximetry Repository](https://physionet.org/content/openox-repo/1.1.1) | Paired pulse-oximeter SpO2 and arterial SaO2 with PPG, skin-colour measurements and vitals, for checking oximeter accuracy across skin tones. | ppg-raw, spo2 | proprietary, registration |  |  |
 
 ## LLM health evals
 

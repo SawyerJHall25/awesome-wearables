@@ -2,9 +2,9 @@
 
 Schemas, file formats, device profiles and validation protocols.
 
-217 projects in 40 groups. Generated from [`data/projects/standards.jsonl`](../data/projects/standards.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+241 projects in 40 groups. Generated from [`data/projects/standards.jsonl`](../data/projects/standards.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[Validation](#validation) · [Bluetooth health services](#bluetooth-health-services) · [FHIR](#fhir) · [File formats](#file-formats) · [FIT](#fit) · [Data standards](#data-standards) · [BLE](#ble) · [IEEE](#ieee) · [Raw signal containers](#raw-signal-containers) · [Regulatory](#regulatory) · [Google](#google) · [Open mHealth](#open-mhealth) · [Apple](#apple) · [Clinical codes](#clinical-codes) · [Concept2](#concept2) · [OMOP](#omop) · [Phone health stores](#phone-health-stores) · [Unified schemas](#unified-schemas) · [WHOOP](#whoop) · [ANT](#ant) · [Empatica](#empatica) · [Garmin](#garmin) · [GPX](#gpx) · [Hevy](#hevy) · [Huawei](#huawei) · [iHealth](#ihealth) · [intervals.icu](#intervalsicu) · [Omron](#omron) · [Oura](#oura) · [PineTime / InfiniTime](#pinetime--infinitime) · [Polar](#polar) · [Samsung](#samsung) · [Sleep as Android](#sleep-as-android) · [Strava](#strava) · [Suunto](#suunto) · [Training data](#training-data) · [TrainingPeaks](#trainingpeaks) · [Ultrahuman](#ultrahuman) · [Wahoo](#wahoo) · [Withings](#withings)
+[Validation](#validation) · [Bluetooth health services](#bluetooth-health-services) · [FIT](#fit) · [File formats](#file-formats) · [FHIR](#fhir) · [Raw signal containers](#raw-signal-containers) · [Data standards](#data-standards) · [BLE](#ble) · [IEEE](#ieee) · [Regulatory](#regulatory) · [Google](#google) · [Open mHealth](#open-mhealth) · [Apple](#apple) · [Clinical codes](#clinical-codes) · [Concept2](#concept2) · [OMOP](#omop) · [Phone health stores](#phone-health-stores) · [Unified schemas](#unified-schemas) · [WHOOP](#whoop) · [ANT](#ant) · [Empatica](#empatica) · [Garmin](#garmin) · [GPX](#gpx) · [Hevy](#hevy) · [Huawei](#huawei) · [iHealth](#ihealth) · [intervals.icu](#intervalsicu) · [Omron](#omron) · [Oura](#oura) · [PineTime / InfiniTime](#pinetime--infinitime) · [Polar](#polar) · [Samsung](#samsung) · [Sleep as Android](#sleep-as-android) · [Strava](#strava) · [Suunto](#suunto) · [Training data](#training-data) · [TrainingPeaks](#trainingpeaks) · [Ultrahuman](#ultrahuman) · [Wahoo](#wahoo) · [Withings](#withings)
 
 ## Validation
 
@@ -28,6 +28,7 @@ Schemas, file formats, device profiles and validation protocols.
 | [ANSI/CTA/NSF-2052.2-A sleep measurement methods](https://www.cta.tech/standards/ansictansf-20522-a) | How to measure a consumer sleep tracker's performance against a sleep-lab reference: study design, metrics and reporting. | sleep | proprietary |  |  |
 | [ANSI/CTA/NSF-2052.3-A sleep performance criteria](https://www.cta.tech/standards/ctansf-20523-a) | Minimum accuracy criteria a consumer sleep tracker should meet, building on the 2052 definitions and test methods. | sleep | proprietary, paid |  |  |
 | [BigIdeasLab_STEP](https://physionet.org/content/bigideaslab-step-hr-smartwatch) | Heart rate from six wearables recorded beside an ECG patch across skin tones and activities, for checking optical HR accuracy. | Apple Watch 4, Fitbit Charge 2, Garmin Vivosmart 3, Xiaomi Mi Band, Empatica E4, Biovotion Everion | proprietary, registration |  |  |
+| [bpAcc](https://cran.r-project.org/package=bpAcc) | R package for statistical accuracy evaluation of blood pressure devices under the AAMI/ANSI SP10 method. | blood-pressure | GPL-2.0 |  |  |
 | [CTA-2128 gait biomechanics](https://www.cta.tech/standards/cta-2128) | Covers measuring human gait biomechanics with networked wearable sensors as a physical activity measure. | accelerometer, gyroscope, activity | proprietary, paid |  |  |
 | [DATAcc Core Digital Measures of Sleep](https://dimesociety.org/core-measures-sleep) | Resources for using DATAcc's agreed core set of sleep measures from digital tools. | sleep | unknown |  |  |
 | [DATAcc Digital Measures: Physical Activity](https://dimesociety.org/digital-measures-physical-activity) | Strategy and resources to standardize how physical activity is measured with digital tools. | activity | unknown |  |  |
@@ -45,8 +46,10 @@ Schemas, file formats, device profiles and validation protocols.
 | [Living umbrella review of wearable accuracy](https://pmc.ncbi.nlm.nih.gov/articles/PMC11560992) | Living umbrella review of how accurately consumer wearables measure heart rate, sleep, activity and more, updated as new reviews appear. | heart-rate, sleep, activity | CC-BY-4.0 |  |  |
 | [Living wearable review working files (OSF)](https://osf.io/fqvms) | Working files for the living wearable accuracy review: protocol, screening logs, extraction sheets and change logs. | heart-rate, sleep, activity | unknown |  |  |
 | [Mobilise-D Technical Validation Study dataset](https://zenodo.org/records/15861907) | Lower-back IMU recordings in lab and free living with motion-capture and multi-sensor references, for validating real-world gait measures. | McRoberts MoveMonitor+, lower-back wearable, multi-sensor reference system | CC-BY-NC-ND-4.0 |  |  |
+| [SCOPE-MOVE](https://zenodo.org/doi/10.5281/zenodo.18704633) | Interactive web app exploring how well wrist-accelerometer models classify 24-hour movement behaviour. | wrist accelerometer | GPL-3.0 |  |  |
 | [sDHT Adoption Navigator](https://navigator.dimesociety.org) | Guide for building or adopting sensor-based digital health technologies in clinical trials for medical products. |  | unknown |  |  |
 | [Sleep tracker testing framework (Menghini et al.)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7879416) | Step-by-step guide to testing a sleep tracker against polysomnography, epoch by epoch and for whole-night measures. | sleep | unknown |  |  |
+| [Sleep-tracker performance testing pipeline](https://zenodo.org/record/3762086) | R functions implementing a standard framework for testing consumer sleep-tracker accuracy. | consumer sleep trackers | GPL-3.0 |  |  |
 | [The Playbook: digital clinical measures](https://playbook.dimesociety.org) | Shared foundation for remote monitoring and digital clinical measures across research, care and public health. |  | unknown |  |  |
 | [V3 framework](https://www.nature.com/articles/s41746-020-0260-4) | Framework for judging whether a sensor-based health tool fits its purpose: verify the sensor, validate the algorithm, then validate clinically. |  | CC-BY-4.0 |  |  |
 | [V3+ framework](https://www.nature.com/articles/s41746-024-01322-2) | Extends V3 with usability validation, so a wearable measure is shown to work for the people who will actually wear it. |  | CC-BY-NC-ND-4.0 |  |  |
@@ -83,29 +86,36 @@ Schemas, file formats, device profiles and validation protocols.
 | [Bluetooth User Data Service](https://www.bluetooth.com/specifications/specs/user-data-service-1-1) | Bluetooth service for user attributes (age, weight, height) that health sensors need. |  | docs-only |  |  |
 | [Bluetooth Weight Scale Service](https://www.bluetooth.com/specifications/specs/weight-scale-service-1-0-1) | Standard Bluetooth service for weight and BMI from scales. | weight | docs-only |  |  |
 
-## FHIR
+## FIT
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
-| [hapi-fhir](https://github.com/hapifhir/hapi-fhir) | Java API and server for HL7 FHIR. |  | Apache-2.0 | 2.5k | 2026-12 |
-| [android-fhir](https://github.com/ohs-foundation/android-fhir) | Android FHIR SDK for offline-first health apps. |  | Apache-2.0 | 613 | 2026-03 |
-| [kotlin-fhir](https://github.com/ohs-foundation/kotlin-fhir) | Kotlin Multiplatform implementation of the HL7 FHIR data model. |  | Apache-2.0 | 72 | 2026-11 |
-| [HealthKitOnFHIR](https://github.com/StanfordBDHG/HealthKitOnFHIR) | Swift package that converts Apple HealthKit samples into FHIR Observations. | Apple Watch | MIT | 30 | 2026-12 |
-| [Open mHealth to FHIR mapping (mFHIR)](https://github.com/Healthedata1/mFHIR) (quiet) | Draft mapping of Open mHealth schemas onto FHIR resources by an HL7 contributor. | heart-rate, hrv, sleep, steps, activity | unknown | 12 | 2022-12 |
-| [HealthConnectOnFHIR](https://github.com/vishnuravi/HealthConnectOnFHIR) | Converts Android Health Connect records into FHIR resources. | Health Connect | unknown | 1 | 2025-08 |
-| [CardinalKit OMH-to-FHIR](https://github.com/CardinalKit/CardinalKit-OMH-to-FHIR) (quiet) | Converts Open mHealth data into HL7 FHIR resources. | heart-rate, hrv, sleep, steps, activity | unknown | 0 | 2022-04 |
-| [Apple Health Records (HealthKit)](https://developer.apple.com/documentation/healthkit/accessing-health-records) | Apple docs for reading clinical FHIR records in HealthKit; they sit beside, not inside, wearable samples. | iPhone | proprietary |  |  |
-| [FHIR core vital-signs profiles](https://hl7.org/fhir/R4/observation-vitalsigns.html) | Base FHIR R4 profiles and LOINC codes every vital-sign Observation must use, including heart rate and SpO2. | heart-rate, spo2, skin-temperature, respiration, blood-pressure, weight | CC0-1.0 |  |  |
-| [HL7 CardX hypertension management IG](https://hl7.org/fhir/uv/cardx-htn-mng) | FHIR guide for home blood-pressure readings and hypertension care plans. | blood-pressure | CC0-1.0 |  |  |
-| [HL7 CGM IG](https://hl7.org/fhir/uv/cgm) | FHIR guide for sharing continuous glucose monitor data and summary reports with clinicians. | glucose | CC0-1.0 |  |  |
-| [HL7 mHealth App Data Exchange Framework](https://hl7.org/fhir/uv/mhealth-framework) | Early FHIR draft for exchanging data between mobile health apps and EHRs. |  | CC0-1.0 |  |  |
-| [HL7 Personal Health Device IG](https://hl7.org/fhir/uv/phd) | FHIR guide for representing data from personal health devices (IEEE 11073 and Bluetooth) as FHIR Observations and Devices. | heart-rate, spo2, skin-temperature, glucose, blood-pressure, weight | CC0-1.0 |  |  |
-| [HL7 Personal Health Record Format IG](https://hl7.org/fhir/uv/phr) | FHIR guide for a portable personal health record that a person can hold and move between systems. |  | CC0-1.0 |  |  |
-| [HL7 Physical Activity IG](https://hl7.org/fhir/us/physical-activity) | US FHIR guide for exchanging physical-activity measures, prescriptions and goals between patients, devices and clinicians. | heart-rate, steps, activity | CC0-1.0 |  |  |
-| [HL7 Point-of-Care Device IG](https://hl7.org/fhir/uv/pocd) | FHIR guide for mapping IEEE 11073 point-of-care device data; hospital devices, but the same modelling as wearables. | heart-rate, ecg, spo2 | CC0-1.0 |  |  |
-| [HL7 Vital Signs IG](https://hl7.org/fhir/us/vitals) | US FHIR guide for vital signs beyond the core profiles, including device and measurement context. | heart-rate, spo2, skin-temperature, respiration, blood-pressure, weight | CC0-1.0 |  |  |
-| [IHE Remote Patient Monitoring](https://wiki.ihe.net/index.php/Remote_Patient_Monitoring) | IHE profile for moving personal health device readings from home to clinical systems. | spo2, glucose, blood-pressure, weight | docs-only |  |  |
-| [MedCom HomeCareObservation IG](http://medcomfhir.dk/ig/homecareobservation) | Danish national FHIR guide for sharing measurements taken at home by patients and care staff. | heart-rate, spo2, blood-pressure, weight | unknown |  |  |
+| [GarminTools](https://github.com/jpickup/GarminTools) | Suite of tools for creating Garmin FIT files for workouts, schedules and courses. | Garmin | GPL-3.0 | 67 | 2026-10 |
+| [fit-sdk-tools](https://github.com/garmin/fit-sdk-tools) | Garmin's official FIT SDK tools, including FIT-to-CSV conversion. | Garmin watches, Garmin | unknown | 61 | 2026-12 |
+| [fit-java-sdk](https://github.com/garmin/fit-java-sdk) | Garmin's official FIT SDK for Java. | Garmin watches, Garmin | unknown | 38 | 2026-12 |
+| [fit-objective-c-sdk](https://github.com/garmin/fit-objective-c-sdk) | Garmin's official FIT SDK for Objective-C. | Garmin watches, Garmin | unknown | 35 | 2026-12 |
+| [fit-csharp-sdk](https://github.com/garmin/fit-csharp-sdk) | Garmin's official FIT SDK for C#. | Garmin watches, Garmin | unknown | 28 | 2026-12 |
+| [fit-swift-sdk](https://github.com/garmin/fit-swift-sdk) | Garmin's official FIT SDK for Swift. | Garmin watches, Garmin | unknown | 26 | 2026-12 |
+| [fitplotter](https://github.com/karaul/fitplotter) | Plots and compares FIT and TKL activity files from Garmin and Suunto devices. | Garmin, Suunto | MIT | 17 | 2025-04 |
+| [FIT test files](https://github.com/ThomasKuehne/FIT-test-files) | Corpus of FIT activity files for testing parser interoperability. |  | unknown | 14 | 2026-10 |
+| [fit](https://github.com/lindig/fit) | Minimal OCaml library to parse Garmin FIT files. | Garmin | unknown | 11 | 2026-09 |
+| [Rowing data standard](https://github.com/Rowing-Industry-Trade-Association/rowing-data-standard) | Open, vendor-neutral spec for rowing session data in Garmin FIT developer fields, still a release candidate. |  | unknown | 11 | 2026-12 |
+| [FIT-to-GPX](https://github.com/jeffrey-friedl/FIT-to-GPX) (quiet) | Converts Garmin FIT files (versions 1 and 2) into GPX tracks for upload to Strava. | Garmin | MIT | 10 | 2017-05 |
+| [f4r](https://github.com/jpablobr/f4r) (quiet) | Ruby library that encodes, decodes and edits FIT and ANT+ binary files. |  | MIT | 6 | 2020-12 |
+| [fit-c-sdk](https://github.com/garmin/fit-c-sdk) | Garmin's official FIT SDK for C. | Garmin watches, Garmin | unknown | 5 | 2026-12 |
+| [fit-cpp-sdk](https://github.com/garmin/fit-cpp-sdk) | Garmin's official FIT SDK for C++. | Garmin watches, Garmin | unknown | 3 | 2026-12 |
+| [derailleur](https://crates.io/crates/derailleur) | Fast no_std Rust deserializer for Garmin's FIT file protocol. | Garmin | MIT |  |  |
+| [fit](https://central.sonatype.com/artifact/com.garmin/fit) | Maven Central package of Garmin's FIT SDK for Java. | Garmin watches | unknown |  |  |
+| [fit-encoder](https://crates.io/crates/fit-encoder) | no_std Rust encoder that writes Garmin FIT activity files as a stream, independent of Garmin. | Garmin | MIT OR Apache-2.0 |  |  |
+| [fit-route](https://gitlab.com/nwholloway/fit-route) | Turns a GPX route into a FIT course file for Garmin devices. | Garmin | unknown |  |  |
+| [fit-sdk-rust](https://crates.io/crates/fit-sdk-rust) | Pure-Rust encoder and decoder for Garmin's FIT activity file protocol. | Garmin | Apache-2.0 |  |  |
+| [fitfile4j-parser](https://codeberg.org/meistermeier/fitfile4j-parser) | Java library for parsing Garmin .FIT files. | Garmin | unknown |  |  |
+| [fitparse](https://crates.io/crates/fitparse) | Rust library parsing Garmin FIT activity files. | Garmin | MIT |  |  |
+| [Garmin FIT file types](https://developer.garmin.com/fit/file-types) | Reference for the FIT file types (activity, monitoring, sleep, HRV and others). | Garmin watches | docs-only |  |  |
+| [Garmin.FIT.Sdk](https://www.nuget.org/packages/Garmin.FIT.Sdk) | NuGet package of Garmin's FIT SDK for .NET. | Garmin watches | unknown |  |  |
+| [GPX 1.1](https://www.topografix.com/gpx.asp) | Home of the GPX 1.1 schema used for GPS tracks, often extended with heart rate. | Garmin watches | docs-only |  |  |
+| [pace2fit](https://codeberg.org/Solal/pace2fit) | Generates Garmin FIT workout files from a plain text description. | Garmin | unknown |  |  |
+| [rusty-but-fit](https://crates.io/crates/rusty-but-fit) | Reads Garmin FIT files and writes their contents out as JSON. | Garmin | MIT |  |  |
 
 ## File formats
 
@@ -120,35 +130,64 @@ Schemas, file formats, device profiles and validation protocols.
 | [NWB schema](https://github.com/NeurodataWithoutBorders/nwb-schema) | Schema of Neurodata Without Borders, an HDF5-based format for neurophysiology data and metadata. | eeg | unknown | 67 | 2026-11 |
 | [phys2bids](https://github.com/physiopy/phys2bids) | Converts physiological recordings from lab systems into BIDS format. | ppg-raw, ecg, respiration | Apache-2.0 | 67 | 2026-12 |
 | [edfio](https://github.com/the-siesta-group/edfio) | Fast, lightweight Python library for EDF and EDF+ files. | ecg, eeg | Apache-2.0 | 40 | 2026-10 |
+| [running_skyline](https://github.com/yihong0618/running_skyline) (quiet) | Turns a running GPX track into a 3D skyline STL file for printing. | gps | MIT | 21 | 2021-04 |
 | [WFDB specification](https://github.com/wfdb/wfdb-spec) | Specification of the PhysioNet WFDB format for signals and annotations such as ECG beats. | ppg-raw, ecg, respiration | MIT | 18 | 2026-12 |
+| [gpxcsv](https://github.com/astrowonk/gpxcsv) | Python module that converts Garmin GPX activity files to CSV. | Garmin | MIT | 16 | 2026-10 |
+| [derive.rs](https://github.com/erik/derive.rs) (quiet) | Generates heatmap images and videos from GPX tracks. | gps | MIT | 13 | 2018-01 |
+| [gpx3d](https://github.com/matt-dray/gpx3d) (quiet) | R package that draws an interactive 3D chart of a workout route from a GPX file. | gps | unknown | 9 | 2021-12 |
+| [maph](https://github.com/JeffIrwin/maph) (quiet) | Heat-map tool that draws fitness GPX tracks as a density map. | gps | BSD-3-Clause | 8 | 2022-02 |
 | [BDF (BioSemi)](https://www.biosemi.com/faq/file_format.htm) | 24-bit variant of EDF used by BioSemi and some research wearables. | ecg, eeg | docs-only |  |  |
 | [BIDS motion](https://bids-specification.readthedocs.io/en/stable/modality-specific-files/motion.html) | BIDS rules for storing motion-capture and IMU recordings with channel and tracking-system metadata. | accelerometer, gyroscope | CC-BY-4.0 |  |  |
 | [BIDS physiological recordings](https://bids-specification.readthedocs.io/en/stable/modality-specific-files/physiological-recordings.html) | BIDS rules for continuous physiological recordings such as cardiac and respiratory traces. | ppg-raw, ecg, respiration | CC-BY-4.0 |  |  |
 | [EDF and EDF+](https://www.edfplus.info) | European Data Format for multichannel biosignals such as EEG, ECG and polysomnography. | ecg, spo2, respiration, sleep, eeg | docs-only |  |  |
 | [FIT protocol](https://developer.garmin.com/fit/protocol) | Garmin's binary file protocol for activity, health and sensor records, used by most sport watches and bike computers. | Garmin watches, Wahoo ELEMNT, Coros watches, Suunto watches, Polar watches, Garmin and 3 more | proprietary |  |  |
 | [GPX 1.1](https://www.topografix.com/GPX/1/1) | XML schema for GPS tracks, routes and waypoints; heart rate rides in vendor extensions. | gps | docs-only |  |  |
+| [tcx](https://crates.io/crates/tcx) | Rust reader for TCX (Garmin Training Center XML) activity files. | Garmin | MIT |  |  |
 | [TCX schema](https://www8.garmin.com/xmlschemas/TrainingCenterDatabasev2.xsd) | XML schema for Garmin Training Center files, an older text format for laps, tracks and heart rate. | Garmin watches, Garmin | docs-only |  |  |
 
-## FIT
+## FHIR
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
-| [GarminTools](https://github.com/jpickup/GarminTools) | Suite of tools for creating Garmin FIT files for workouts, schedules and courses. | Garmin | GPL-3.0 | 67 | 2026-10 |
-| [fit-sdk-tools](https://github.com/garmin/fit-sdk-tools) | Garmin's official FIT SDK tools, including FIT-to-CSV conversion. | Garmin watches, Garmin | unknown | 61 | 2026-12 |
-| [fit-java-sdk](https://github.com/garmin/fit-java-sdk) | Garmin's official FIT SDK for Java. | Garmin watches, Garmin | unknown | 38 | 2026-12 |
-| [fit-objective-c-sdk](https://github.com/garmin/fit-objective-c-sdk) | Garmin's official FIT SDK for Objective-C. | Garmin watches, Garmin | unknown | 35 | 2026-12 |
-| [fit-csharp-sdk](https://github.com/garmin/fit-csharp-sdk) | Garmin's official FIT SDK for C#. | Garmin watches, Garmin | unknown | 28 | 2026-12 |
-| [fit-swift-sdk](https://github.com/garmin/fit-swift-sdk) | Garmin's official FIT SDK for Swift. | Garmin watches, Garmin | unknown | 26 | 2026-12 |
-| [fit](https://github.com/lindig/fit) | Minimal OCaml library to parse Garmin FIT files. | Garmin | unknown | 11 | 2026-09 |
-| [fit-c-sdk](https://github.com/garmin/fit-c-sdk) | Garmin's official FIT SDK for C. | Garmin watches, Garmin | unknown | 5 | 2026-12 |
-| [fit-cpp-sdk](https://github.com/garmin/fit-cpp-sdk) | Garmin's official FIT SDK for C++. | Garmin watches, Garmin | unknown | 3 | 2026-12 |
-| [fit](https://central.sonatype.com/artifact/com.garmin/fit) | Maven Central package of Garmin's FIT SDK for Java. | Garmin watches | unknown |  |  |
-| [fit-route](https://gitlab.com/nwholloway/fit-route) | Turns a GPX route into a FIT course file for Garmin devices. | Garmin | unknown |  |  |
-| [fitfile4j-parser](https://codeberg.org/meistermeier/fitfile4j-parser) | Java library for parsing Garmin .FIT files. | Garmin | unknown |  |  |
-| [Garmin FIT file types](https://developer.garmin.com/fit/file-types) | Reference for the FIT file types (activity, monitoring, sleep, HRV and others). | Garmin watches | docs-only |  |  |
-| [Garmin.FIT.Sdk](https://www.nuget.org/packages/Garmin.FIT.Sdk) | NuGet package of Garmin's FIT SDK for .NET. | Garmin watches | unknown |  |  |
-| [GPX 1.1](https://www.topografix.com/gpx.asp) | Home of the GPX 1.1 schema used for GPS tracks, often extended with heart rate. | Garmin watches | docs-only |  |  |
-| [pace2fit](https://codeberg.org/Solal/pace2fit) | Generates Garmin FIT workout files from a plain text description. | Garmin | unknown |  |  |
+| [hapi-fhir](https://github.com/hapifhir/hapi-fhir) | Java API and server for HL7 FHIR. |  | Apache-2.0 | 2.5k | 2026-12 |
+| [android-fhir](https://github.com/ohs-foundation/android-fhir) | Android FHIR SDK for offline-first health apps. |  | Apache-2.0 | 613 | 2026-03 |
+| [kotlin-fhir](https://github.com/ohs-foundation/kotlin-fhir) | Kotlin Multiplatform implementation of the HL7 FHIR data model. |  | Apache-2.0 | 72 | 2026-11 |
+| [HealthKitOnFHIR](https://github.com/StanfordBDHG/HealthKitOnFHIR) | Swift package that converts Apple HealthKit samples into FHIR Observations. | Apple Watch | MIT | 30 | 2026-12 |
+| [Open mHealth to FHIR mapping (mFHIR)](https://github.com/Healthedata1/mFHIR) (quiet) | Draft mapping of Open mHealth schemas onto FHIR resources by an HL7 contributor. | heart-rate, hrv, sleep, steps, activity | unknown | 12 | 2022-12 |
+| [HealthConnectOnFHIR](https://github.com/vishnuravi/HealthConnectOnFHIR) | Converts Android Health Connect records into FHIR resources. | Health Connect | unknown | 1 | 2025-08 |
+| [CardinalKit OMH-to-FHIR](https://github.com/CardinalKit/CardinalKit-OMH-to-FHIR) (quiet) | Converts Open mHealth data into HL7 FHIR resources. | heart-rate, hrv, sleep, steps, activity | unknown | 0 | 2022-04 |
+| [fhir-converter](https://github.com/fhirfli/fhir-converter) | Converter that maps health and lifestyle data, including Fitbit exports, into FHIR resources. | Fitbit | MIT |  |  |
+| [Apple Health Records (HealthKit)](https://developer.apple.com/documentation/healthkit/accessing-health-records) | Apple docs for reading clinical FHIR records in HealthKit; they sit beside, not inside, wearable samples. | iPhone | proprietary |  |  |
+| [FHIR core vital-signs profiles](https://hl7.org/fhir/R4/observation-vitalsigns.html) | Base FHIR R4 profiles and LOINC codes every vital-sign Observation must use, including heart rate and SpO2. | heart-rate, spo2, skin-temperature, respiration, blood-pressure, weight | CC0-1.0 |  |  |
+| [HL7 CardX hypertension management IG](https://hl7.org/fhir/uv/cardx-htn-mng) | FHIR guide for home blood-pressure readings and hypertension care plans. | blood-pressure | CC0-1.0 |  |  |
+| [HL7 CGM IG](https://hl7.org/fhir/uv/cgm) | FHIR guide for sharing continuous glucose monitor data and summary reports with clinicians. | glucose | CC0-1.0 |  |  |
+| [HL7 mHealth App Data Exchange Framework](https://hl7.org/fhir/uv/mhealth-framework) | Early FHIR draft for exchanging data between mobile health apps and EHRs. |  | CC0-1.0 |  |  |
+| [HL7 Personal Health Device IG](https://hl7.org/fhir/uv/phd) | FHIR guide for representing data from personal health devices (IEEE 11073 and Bluetooth) as FHIR Observations and Devices. | heart-rate, spo2, skin-temperature, glucose, blood-pressure, weight | CC0-1.0 |  |  |
+| [HL7 Personal Health Record Format IG](https://hl7.org/fhir/uv/phr) | FHIR guide for a portable personal health record that a person can hold and move between systems. |  | CC0-1.0 |  |  |
+| [HL7 Physical Activity IG](https://hl7.org/fhir/us/physical-activity) | US FHIR guide for exchanging physical-activity measures, prescriptions and goals between patients, devices and clinicians. | heart-rate, steps, activity | CC0-1.0 |  |  |
+| [HL7 Point-of-Care Device IG](https://hl7.org/fhir/uv/pocd) | FHIR guide for mapping IEEE 11073 point-of-care device data; hospital devices, but the same modelling as wearables. | heart-rate, ecg, spo2 | CC0-1.0 |  |  |
+| [HL7 Vital Signs IG](https://hl7.org/fhir/us/vitals) | US FHIR guide for vital signs beyond the core profiles, including device and measurement context. | heart-rate, spo2, skin-temperature, respiration, blood-pressure, weight | CC0-1.0 |  |  |
+| [IHE Remote Patient Monitoring](https://wiki.ihe.net/index.php/Remote_Patient_Monitoring) | IHE profile for moving personal health device readings from home to clinical systems. | spo2, glucose, blood-pressure, weight | docs-only |  |  |
+| [MedCom HomeCareObservation IG](http://medcomfhir.dk/ig/homecareobservation) | Danish national FHIR guide for sharing measurements taken at home by patients and care staff. | heart-rate, spo2, blood-pressure, weight | unknown |  |  |
+
+## Raw signal containers
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Lab Streaming Layer](https://github.com/sccn/labstreaminglayer) | Network protocol and tools for streaming time-synchronised sensor data between devices, with many wearable apps. | OpenBCI, Muse | unknown | 804 | 2026-11 |
+| [XDF format](https://github.com/sccn/xdf) (quiet) | Extensible Data Format for multi-stream recordings with clock offsets, written by Lab Streaming Layer recorders. | ppg-raw, ecg, accelerometer, eeg | BSD-2-Clause | 106 | 2020-12 |
+| [pyxdf](https://github.com/xdf-modules/pyxdf) | Python reader for XDF multi-stream recordings. | ecg, accelerometer, eeg | BSD-2-Clause | 59 | 2026-10 |
+| [GT3X file format](https://github.com/actigraph/GT3X-File-Format) (quiet) | ActiGraph's public description of its GT3X raw accelerometer file format. | ActiGraph | MIT | 27 | 2022-08 |
+| [pygt3x](https://github.com/actigraph/pygt3x) | ActiGraph's Python reader for GT3X raw accelerometer files. | ActiGraph | GPL-3.0 | 18 | 2025-04 |
+| [pcore_cpp](https://github.com/preventicus/pcore_cpp) | C++ library that reads, writes and validates Pcore sensor time-series files. | ppg-raw, ecg, accelerometer | BSD-3-Clause | 5 | 2026-12 |
+| [pyunisens](https://github.com/Unisens/pyunisens) | Python library for reading and writing Unisens recordings. | movisens | MIT | 5 | 2026-10 |
+| [pcore](https://github.com/preventicus/pcore) | Protobuf file format and compression spec for PPG, accelerometer and ECG time series. | ppg-raw, ecg, accelerometer | BSD-3-Clause | 4 | 2026-12 |
+| [pcore_ts](https://github.com/preventicus/pcore_ts) | TypeScript library that reads and writes Pcore sensor time-series files. | ppg-raw, ecg, accelerometer | BSD-3-Clause | 3 | 2026-12 |
+| [pcore_vsce](https://github.com/preventicus/pcore_vsce) | VS Code extension that opens and edits Pcore sensor data files as JSON. | ppg-raw, ecg, accelerometer | BSD-3-Clause | 3 | 2026-12 |
+| [tsdf](https://github.com/biomarkersParkinson/tsdf) | Time Series Data Format: binary files with JSON metadata for raw wearable sensor data. | ppg-raw, accelerometer, gyroscope | Apache-2.0 | 3 | 2026-02 |
+| [SensoMatrix sensocore](https://github.com/sensomatrix/sensocore) (quiet) | Attempt at a unifying data format and framework for wearable physiological sensors. | ppg-raw, ecg, accelerometer, eda | MIT | 2 | 2020-10 |
+| [ndx-wearables](https://github.com/BCM-Neurosurgery/ndx-wearables) | NWB extension for storing data from human wearables alongside neural recordings. | heart-rate, ppg-raw, accelerometer, sleep | BSD-3-Clause | 0 | 2026-09 |
+| [Unisens](https://www.unisens.org) | Open format for multi-sensor recordings: XML header with CSV or binary signal files, used by movisens devices. | movisens | unknown |  |  |
 
 ## Data standards
 
@@ -198,21 +237,6 @@ Schemas, file formats, device profiles and validation protocols.
 | [IEEE P1752.2 Open mHealth schemas (draft)](https://opensource.ieee.org/omh/1752-2) | Draft next set of Open mHealth schemas: sleep, activity, environment and survey schemas with sample data and a validator. | sleep, activity | Apache-2.0 |  |  |
 | [IEEE/ISO 11073-10206 ACOM](https://standards.ieee.org/ieee/11073-10206/11702) | Transport-independent information model for personal health device data; the model behind Bluetooth's Generic Health Sensor. |  | proprietary, paid |  |  |
 | [IEEE/UL 2933 clinical IoT interoperability (TIPPSS)](https://standards.ieee.org/ieee/2933/7592) | Framework for trust, identity, privacy, protection, safety and security in clinical IoT devices and wearables that share data. |  | proprietary, paid |  |  |
-
-## Raw signal containers
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [Lab Streaming Layer](https://github.com/sccn/labstreaminglayer) | Network protocol and tools for streaming time-synchronised sensor data between devices, with many wearable apps. | OpenBCI, Muse | unknown | 804 | 2026-11 |
-| [XDF format](https://github.com/sccn/xdf) (quiet) | Extensible Data Format for multi-stream recordings with clock offsets, written by Lab Streaming Layer recorders. | ppg-raw, ecg, accelerometer, eeg | BSD-2-Clause | 106 | 2020-12 |
-| [pyxdf](https://github.com/xdf-modules/pyxdf) | Python reader for XDF multi-stream recordings. | ecg, accelerometer, eeg | BSD-2-Clause | 59 | 2026-10 |
-| [GT3X file format](https://github.com/actigraph/GT3X-File-Format) (quiet) | ActiGraph's public description of its GT3X raw accelerometer file format. | ActiGraph | MIT | 27 | 2022-08 |
-| [pygt3x](https://github.com/actigraph/pygt3x) | ActiGraph's Python reader for GT3X raw accelerometer files. | ActiGraph | GPL-3.0 | 18 | 2025-04 |
-| [pyunisens](https://github.com/Unisens/pyunisens) | Python library for reading and writing Unisens recordings. | movisens | MIT | 5 | 2026-10 |
-| [tsdf](https://github.com/biomarkersParkinson/tsdf) | Time Series Data Format: binary files with JSON metadata for raw wearable sensor data. | ppg-raw, accelerometer, gyroscope | Apache-2.0 | 3 | 2026-02 |
-| [SensoMatrix sensocore](https://github.com/sensomatrix/sensocore) (quiet) | Attempt at a unifying data format and framework for wearable physiological sensors. | ppg-raw, ecg, accelerometer, eda | MIT | 2 | 2020-10 |
-| [ndx-wearables](https://github.com/BCM-Neurosurgery/ndx-wearables) | NWB extension for storing data from human wearables alongside neural recordings. | heart-rate, ppg-raw, accelerometer, sleep | BSD-3-Clause | 0 | 2026-09 |
-| [Unisens](https://www.unisens.org) | Open format for multi-sensor recordings: XML header with CSV or binary signal files, used by movisens devices. | movisens | unknown |  |  |
 
 ## Regulatory
 

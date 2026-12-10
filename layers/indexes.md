@@ -2,9 +2,9 @@
 
 Other lists and catalogues of open wearables work.
 
-70 projects in 41 groups. Generated from [`data/projects/indexes.jsonl`](../data/projects/indexes.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+72 projects in 41 groups. Generated from [`data/projects/indexes.jsonl`](../data/projects/indexes.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[Activity recognition](#activity-recognition) · [Dataset catalogues](#dataset-catalogues) · [Wearables](#wearables) · [Garmin](#garmin) · [Lists](#lists) · [PPG](#ppg) · [rPPG](#rppg) · [Hardware](#hardware) · [Healthcare](#healthcare) · [HRV](#hrv) · [PineTime](#pinetime) · [Quantified self](#quantified-self) · [Time-series foundation models and LLMs](#time-series-foundation-models-and-llms) · [Zepp OS](#zepp-os) · [Agents](#agents) · [Biomarkers](#biomarkers) · [Biosignals](#biosignals) · [Connectors](#connectors) · [Device extraction](#device-extraction) · [Digital health](#digital-health) · [ECG](#ecg) · [EMA tools](#ema-tools) · [Fall detection](#fall-detection) · [FHIR](#fhir) · [Gadgetbridge](#gadgetbridge) · [HarmonyOS / Huawei](#harmonyos--huawei) · [Health and fitness](#health-and-fitness) · [Health data](#health-data) · [Models](#models) · [Motion capture](#motion-capture) · [Multimodal biosignals](#multimodal-biosignals) · [Muse gadgets](#muse-gadgets) · [Open algorithms and data](#open-algorithms-and-data) · [PineTime / InfiniTime](#pinetime--infinitime) · [Self-experimentation](#self-experimentation) · [Self-hosted](#self-hosted) · [Signal-specific lists](#signal-specific-lists) · [Sleep](#sleep) · [Smart glasses](#smart-glasses) · [Wear OS](#wear-os) · [Wearable AI](#wearable-ai)
+[Activity recognition](#activity-recognition) · [Wearables](#wearables) · [Dataset catalogues](#dataset-catalogues) · [Garmin](#garmin) · [Lists](#lists) · [PPG](#ppg) · [rPPG](#rppg) · [Hardware](#hardware) · [Healthcare](#healthcare) · [HRV](#hrv) · [PineTime](#pinetime) · [Quantified self](#quantified-self) · [Time-series foundation models and LLMs](#time-series-foundation-models-and-llms) · [Zepp OS](#zepp-os) · [Agents](#agents) · [Biomarkers](#biomarkers) · [Biosignals](#biosignals) · [Connectors](#connectors) · [Device extraction](#device-extraction) · [Digital health](#digital-health) · [ECG](#ecg) · [EMA tools](#ema-tools) · [Fall detection](#fall-detection) · [FHIR](#fhir) · [Gadgetbridge](#gadgetbridge) · [HarmonyOS / Huawei](#harmonyos--huawei) · [Health and fitness](#health-and-fitness) · [Health data](#health-data) · [Models](#models) · [Motion capture](#motion-capture) · [Multimodal biosignals](#multimodal-biosignals) · [Muse gadgets](#muse-gadgets) · [Open algorithms and data](#open-algorithms-and-data) · [PineTime / InfiniTime](#pinetime--infinitime) · [Self-experimentation](#self-experimentation) · [Self-hosted](#self-hosted) · [Signal-specific lists](#signal-specific-lists) · [Sleep](#sleep) · [Smart glasses](#smart-glasses) · [Wear OS](#wear-os) · [Wearable AI](#wearable-ai)
 
 ## Activity recognition
 
@@ -17,6 +17,17 @@ Other lists and catalogues of open wearables work.
 | [awesome-efficient-har](https://github.com/sumeyye-agac/awesome-efficient-har) | List of papers, datasets and tools for efficient sensor-based activity recognition. |  | MIT | 3 | 2026-08 |
 | [Curated list of HAR datasets](https://zenodo.org/records/3831958) | A curated table of human activity recognition datasets. | activity | CC-BY-4.0 |  |  |
 
+## Wearables
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [awesome-wearables-health-monitoring](https://github.com/awelist/awesome-wearables-health-monitoring) | Short list of wearable devices, platforms and tools for health tracking. |  | unknown | 6 | 2026-12 |
+| [wearable-device-arxiv-paper-daily](https://github.com/wanghaisheng/wearable-device-arxiv-paper-daily) (quiet) | Daily-updated list of arXiv papers on wearable device research. |  | MIT | 5 | 2023-07 |
+| [awesome-wearable-device](https://github.com/wanghaisheng/awesome-wearable-device) | Short list of wearable device resources. |  | MIT | 1 | 2024-12 |
+| [awesome-health-wearables](https://github.com/bkowshik/awesome-health-wearables) | Placeholder list on health wearables with almost no content. |  | CC0-1.0 | 0 | 2026-03 |
+| [Awesome-Wearable-Computing-Health-Telemetry](https://github.com/ishandutta2007/Awesome-Wearable-Computing-Health-Telemetry) | Short list of open-source wearable health telemetry projects. |  | MIT | 0 | 2026-11 |
+| [awesome-wearable-fitness-analytics](https://github.com/jeff3388/awesome-wearable-fitness-analytics) | Physiology-oriented list on HRV, VO2 max and wearable fitness data. |  | unknown | 0 | 2026-04 |
+
 ## Dataset catalogues
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -26,16 +37,6 @@ Other lists and catalogues of open wearables work.
 | [Awesome-Open-Sleep-Datasets](https://github.com/Kevin11Kaikai/Awesome-Open-Sleep-Datasets) | A checked catalogue of open sleep and polysomnography datasets, with controlled-access cohorts kept separate. | sleep, eeg | unknown | 0 | 2026-11 |
 | [NSRR datasets](https://sleepdata.org/datasets) | The National Sleep Research Resource catalogue of PSG cohorts, many with actigraphy, under data use agreements. | accelerometer, sleep, eeg | docs-only, application |  |  |
 | [PhysioNet databases](https://physionet.org/about/database) | PhysioNet's catalogue of open, credentialed and restricted physiological databases, many from wearables and Holters. | ppg-raw, ecg, accelerometer, sleep | docs-only |  |  |
-
-## Wearables
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [awesome-wearables-health-monitoring](https://github.com/awelist/awesome-wearables-health-monitoring) | Short list of wearable devices, platforms and tools for health tracking. |  | unknown | 6 | 2026-12 |
-| [awesome-wearable-device](https://github.com/wanghaisheng/awesome-wearable-device) | Short list of wearable device resources. |  | MIT | 1 | 2024-12 |
-| [awesome-health-wearables](https://github.com/bkowshik/awesome-health-wearables) | Placeholder list on health wearables with almost no content. |  | CC0-1.0 | 0 | 2026-03 |
-| [Awesome-Wearable-Computing-Health-Telemetry](https://github.com/ishandutta2007/Awesome-Wearable-Computing-Health-Telemetry) | Short list of open-source wearable health telemetry projects. |  | MIT | 0 | 2026-11 |
-| [awesome-wearable-fitness-analytics](https://github.com/jeff3388/awesome-wearable-fitness-analytics) | Physiology-oriented list on HRV, VO2 max and wearable fitness data. |  | unknown | 0 | 2026-04 |
 
 ## Garmin
 
@@ -52,6 +53,7 @@ Other lists and catalogues of open wearables work.
 | --- | --- | --- | --- | ---: | --- |
 | [ElectrophysiologyData](https://github.com/openlists/ElectrophysiologyData) | List of openly available electrophysiology datasets. | ecg, eeg | unknown | 554 | 2026-06 |
 | [ossapps](https://github.com/Google-Health-API/ossapps) (archived) | Archived list of open-source Fitbit clock faces, apps and modules. | Fitbit Versa, Fitbit Versa 2, Fitbit Versa 3, Fitbit Sense, Fitbit Ionic, Fitbit | unknown | 530 | 2024-12 |
+| [awesome-strava](https://github.com/dariusz-wozniak/awesome-strava) | Curated list of Strava tools and resources. |  | Apache-2.0 | 60 | 2026-11 |
 | [Wearable-Physiological-Foundation-Models](https://github.com/tujy859/Wearable-Physiological-Foundation-Models) | Guide to wearable and physiological foundation models with papers, code and weights. | ppg-raw, ecg, accelerometer, sleep, glucose, eeg | MIT | 19 | 2026-12 |
 
 ## PPG

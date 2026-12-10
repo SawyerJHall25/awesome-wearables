@@ -2,9 +2,9 @@
 
 Protocol write-ups, courses, books, talks and communities.
 
-431 projects in 53 groups. Generated from [`data/projects/learning.jsonl`](../data/projects/learning.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+434 projects in 53 groups. Generated from [`data/projects/learning.jsonl`](../data/projects/learning.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[Protocol write-ups](#protocol-write-ups) · [Teardowns](#teardowns) · [BLE reverse-engineering tools](#ble-reverse-engineering-tools) · [SDK docs](#sdk-docs) · [Legal and terms](#legal-and-terms) · [Communities](#communities) · [Talks](#talks) · [Teardowns and reverse engineering](#teardowns-and-reverse-engineering) · [BLE guides](#ble-guides) · [Security papers](#security-papers) · [AFE design notes](#afe-design-notes) · [Courses](#courses) · [Docs and wikis](#docs-and-wikis) · [Events](#events) · [Sensor selection](#sensor-selection) · [Bluetooth specifications](#bluetooth-specifications) · [Podcasts and newsletters](#podcasts-and-newsletters) · [Surveys with companion lists](#surveys-with-companion-lists) · [Validation reviews](#validation-reviews) · [Huami / Zepp](#huami--zepp) · [Auth keys](#auth-keys) · [Books](#books) · [Device-to-sensor tables](#device-to-sensor-tables) · [FCC filings](#fcc-filings) · [Gadgetbridge](#gadgetbridge) · [Withings](#withings) · [Apple](#apple) · [Google](#google) · [Huawei](#huawei) · [Rings](#rings) · [Xiaomi](#xiaomi) · [AsteroidOS](#asteroidos) · [Berry](#berry) · [Bluetooth health services](#bluetooth-health-services) · [Comparisons](#comparisons) · [ECG](#ecg) · [Empatica](#empatica) · [Fossil](#fossil) · [Gadgetbridge database](#gadgetbridge-database) · [Garmin](#garmin) · [Linux on watches](#linux-on-watches) · [Movesense](#movesense) · [Ollee](#ollee) · [Oura](#oura) · [Peloton](#peloton) · [PineTime / InfiniTime](#pinetime--infinitime) · [Polar](#polar) · [Raw sensor loggers](#raw-sensor-loggers) · [Samsung](#samsung) · [Sleep Number](#sleep-number) · [Suunto](#suunto) · [Ultrahuman](#ultrahuman) · [WHOOP](#whoop)
+[Protocol write-ups](#protocol-write-ups) · [Teardowns](#teardowns) · [BLE reverse-engineering tools](#ble-reverse-engineering-tools) · [SDK docs](#sdk-docs) · [Legal and terms](#legal-and-terms) · [Communities](#communities) · [Talks](#talks) · [Teardowns and reverse engineering](#teardowns-and-reverse-engineering) · [BLE guides](#ble-guides) · [Docs and wikis](#docs-and-wikis) · [Security papers](#security-papers) · [AFE design notes](#afe-design-notes) · [Courses](#courses) · [Events](#events) · [Sensor selection](#sensor-selection) · [Bluetooth specifications](#bluetooth-specifications) · [Podcasts and newsletters](#podcasts-and-newsletters) · [Surveys with companion lists](#surveys-with-companion-lists) · [Validation reviews](#validation-reviews) · [Huami / Zepp](#huami--zepp) · [Auth keys](#auth-keys) · [Books](#books) · [Device-to-sensor tables](#device-to-sensor-tables) · [FCC filings](#fcc-filings) · [Gadgetbridge](#gadgetbridge) · [Withings](#withings) · [Apple](#apple) · [Google](#google) · [Huawei](#huawei) · [Rings](#rings) · [Xiaomi](#xiaomi) · [AsteroidOS](#asteroidos) · [Berry](#berry) · [Bluetooth health services](#bluetooth-health-services) · [Comparisons](#comparisons) · [ECG](#ecg) · [Empatica](#empatica) · [Fossil](#fossil) · [Gadgetbridge database](#gadgetbridge-database) · [Garmin](#garmin) · [Linux on watches](#linux-on-watches) · [Movesense](#movesense) · [Ollee](#ollee) · [Oura](#oura) · [Peloton](#peloton) · [PineTime / InfiniTime](#pinetime--infinitime) · [Polar](#polar) · [Raw sensor loggers](#raw-sensor-loggers) · [Samsung](#samsung) · [Sleep Number](#sleep-number) · [Suunto](#suunto) · [Ultrahuman](#ultrahuman) · [WHOOP](#whoop)
 
 ## Protocol write-ups
 
@@ -189,7 +189,9 @@ Protocol write-ups, courses, books, talks and communities.
 | [Versa 4 / Sense 2 SDK guide](https://github.com/yeohongred/fitbit-versa4-sense2-sdk) | Unofficial guide to SDK development for the Fitbit Versa 4 and Sense 2. | Fitbit Versa 4, Fitbit Sense 2 | MIT | 21 | 2025-06 |
 | [HarmonyOS wearable dev guide](https://github.com/megaacheyounes/harmonyos-dev-guide) | Getting-started guide for HarmonyOS development on wearables and lite wearables. | Huawei Watch (HarmonyOS), Huawei Watch GT (Lite Wearable) | unknown | 11 | 2025-10 |
 | [Pebble health watchface example](https://github.com/pebble-examples/health-watchface) (quiet) | Reference source of Pebble's Stride health watch face, showing the HealthService API. | Pebble, Pebble Time, Pebble Time Steel, Pebble 2 | MIT | 10 | 2016-10 |
+| [HarmonyOS wearable developer guides](https://github.com/Explore-In-HMOS/hmos-user-guides) | Developer guides for Huawei wearables covering Health Service Kit and sport-watch development. | Huawei wearables | unknown | 9 | 2026-08 |
 | [Pebble health steps remote](https://github.com/pebble-examples/health-steps-remote) (quiet) | Official Pebble example watch face that uploads step data to a server. | Pebble, Pebble Time, Pebble Time Steel, Pebble 2 | MIT | 8 | 2016-10 |
+| [polar](https://github.com/api-evangelist/polar) | Independent profile of Polar's public API surface, from an APIs.json catalogue. | Polar | unknown | 3 | 2026-10 |
 | [CMBatchedSensorManager](https://developer.apple.com/documentation/coremotion/cmbatchedsensormanager) | Apple API that delivers high-rate accelerometer and device-motion batches to a watchOS app during a workout session. | Apple Watch, Apple Watch Series 8+, Apple Watch Ultra | proprietary |  |  |
 | [CMSensorRecorder](https://developer.apple.com/documentation/coremotion/cmsensorrecorder) | Core Motion's sensor recorder: Apple Watch logs raw accelerometer samples in the background for later retrieval by your app. | Apple Watch | proprietary |  |  |
 | [Connect IQ SDK overview](https://developer.garmin.com/connect-iq/overview) | Garmin's documentation for Connect IQ, the Monkey C app platform for watch faces, data fields, widgets and apps on Garmin watches. | Garmin Connect IQ watches | proprietary, registration |  |  |
@@ -332,6 +334,25 @@ Protocol write-ups, courses, books, talks and communities.
 | [Web Bluetooth samples (Chrome)](https://googlechrome.github.io/samples/web-bluetooth) | Runnable browser samples for reading characteristics, notifications and device info over Web Bluetooth. |  | Apache-2.0 |  |  |
 | [Wireshark Bluetooth wiki](https://wiki.wireshark.org/Bluetooth) | Wireshark's page on capturing and dissecting Bluetooth, including btsnoop files from phones. |  | unknown |  |  |
 
+## Docs and wikis
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Pebble development wiki](https://github.com/pebble-dev/wiki) (quiet) | Community wiki of Pebble hardware and protocol knowledge gathered after Pebble closed. | Pebble, Pebble Time, Pebble Time Steel, Pebble Time Round, Pebble 2 | unknown | 331 | 2017-05 |
+| [fitbit](https://github.com/yukikitayama/fitbit) (quiet) | Notes on using the Fitbit web API. | Fitbit | unknown | 19 | 2022-02 |
+| [banglejs-docs (community)](https://github.com/radical-data/banglejs-docs) | Community-written documentation for Bangle.js. | Bangle.js 2, Bangle.js 1 | unknown | 2 | 2025-06 |
+| [AsteroidOS documentation wiki](https://wiki.asteroidos.org/index.php/Documentation) | AsteroidOS wiki: building images, porting to a new watch, app development and the BLE sync protocol. | TicWatch Pro 2018/2020, Google Pixel Watch 2, OPPO Watch, TicWatch C2/C2+, Huawei Watch, TicWatch E2/S2 and 22 more | docs-only |  |  |
+| [Bangle.js 2 software reference](https://www.espruino.com/ReferenceBANGLEJS2) | Full JavaScript API reference for Bangle.js 2, including HRM, HRM-raw, accel and health events. | Bangle.js 2 | docs-only |  |  |
+| [Bangle.js data streaming tutorial](https://www.espruino.com/Bangle.js+Data+Streaming) | Tutorial for streaming accelerometer and heart-rate readings from a Bangle.js to a web page over Web Bluetooth. | Bangle.js 2, Bangle.js 1 | docs-only |  |  |
+| [Bangle.js development guide](https://www.espruino.com/Bangle.js+Development) | How to write, test and publish Bangle.js apps, including the emulator and the app loader workflow. | Bangle.js 2, Bangle.js 1 | docs-only |  |  |
+| [Open-SmartWatch documentation](https://open-smartwatch.github.io) | Build, flashing and hardware documentation for Open-SmartWatch. | Open-SmartWatch | docs-only |  |  |
+| [PebbleOS documentation](https://pebbleos.readthedocs.io/latest) | Build, flash and architecture documentation for the open PebbleOS firmware. | Pebble, Pebble Time, Pebble Time Steel, Pebble Time Round, Pebble 2, Pebble 2 Duo and 2 more | Apache-2.0 |  |  |
+| [PineTime documentation (Pine64)](https://pine64.org/documentation/PineTime) | Pine64's PineTime documentation: hardware specs, pinout, sensors, flashing, and pages for each firmware and companion app. | PineTime | docs-only |  |  |
+| [Sensor Watch documentation](https://www.sensorwatch.net) | Sensor Watch site with build, flashing and Movement firmware docs. | Sensor Watch (Casio F-91W board), Sensor Watch Pro | docs-only |  |  |
+| [wasp-os documentation](https://wasp-os.readthedocs.io) | wasp-os manual: supported watches, install steps, app-writing guide and the hardware abstraction for sensors. | PineTime, P8 | GPL-3.0 |  |  |
+| [Watchy documentation](https://watchy.sqfmi.com) | Getting-started, hardware and programming documentation for Watchy. | Watchy | MIT |  |  |
+| [ZSWatch documentation](https://zswatch.dev) | ZSWatch project site with build guides, hardware docs and the companion-app setup. | ZSWatch, ZSWatch WatchDK | docs-only |  |  |
+
 ## Security papers
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -386,24 +407,6 @@ Protocol write-ups, courses, books, talks and communities.
 | [MIT OCW HST.582J Biomedical Signal and Image Processing](https://ocw.mit.edu/courses/hst-582j-biomedical-signal-and-image-processing-spring-2007) | Free MIT course with lecture notes and an ECG lab on the signal processing behind physiological sensing. | ecg | CC-BY-NC-SA-4.0 |  |  |
 | [TU Graz Biomedical Sensor Systems lab: pulse oximetry](https://www.tugraz.at/fileadmin/user_upload/Institute/HCE/Pulse_Oximetry.pdf) | 18-page lab tutorial where students measure SpO2 with a pulse oximeter and process the raw red/IR signals themselves. | heart-rate, ppg-raw, spo2 | unknown |  |  |
 | [WPI CS528 lecture on wearables and physiological sensing](https://web.cs.wpi.edu/~emmanuel/courses/cs528/F20/slides/lecture09b.pdf) | Mobile and ubiquitous computing lecture slides covering wearable physiological sensing. |  | unknown |  |  |
-
-## Docs and wikis
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [Pebble development wiki](https://github.com/pebble-dev/wiki) (quiet) | Community wiki of Pebble hardware and protocol knowledge gathered after Pebble closed. | Pebble, Pebble Time, Pebble Time Steel, Pebble Time Round, Pebble 2 | unknown | 331 | 2017-05 |
-| [banglejs-docs (community)](https://github.com/radical-data/banglejs-docs) | Community-written documentation for Bangle.js. | Bangle.js 2, Bangle.js 1 | unknown | 2 | 2025-06 |
-| [AsteroidOS documentation wiki](https://wiki.asteroidos.org/index.php/Documentation) | AsteroidOS wiki: building images, porting to a new watch, app development and the BLE sync protocol. | TicWatch Pro 2018/2020, Google Pixel Watch 2, OPPO Watch, TicWatch C2/C2+, Huawei Watch, TicWatch E2/S2 and 22 more | docs-only |  |  |
-| [Bangle.js 2 software reference](https://www.espruino.com/ReferenceBANGLEJS2) | Full JavaScript API reference for Bangle.js 2, including HRM, HRM-raw, accel and health events. | Bangle.js 2 | docs-only |  |  |
-| [Bangle.js data streaming tutorial](https://www.espruino.com/Bangle.js+Data+Streaming) | Tutorial for streaming accelerometer and heart-rate readings from a Bangle.js to a web page over Web Bluetooth. | Bangle.js 2, Bangle.js 1 | docs-only |  |  |
-| [Bangle.js development guide](https://www.espruino.com/Bangle.js+Development) | How to write, test and publish Bangle.js apps, including the emulator and the app loader workflow. | Bangle.js 2, Bangle.js 1 | docs-only |  |  |
-| [Open-SmartWatch documentation](https://open-smartwatch.github.io) | Build, flashing and hardware documentation for Open-SmartWatch. | Open-SmartWatch | docs-only |  |  |
-| [PebbleOS documentation](https://pebbleos.readthedocs.io/latest) | Build, flash and architecture documentation for the open PebbleOS firmware. | Pebble, Pebble Time, Pebble Time Steel, Pebble Time Round, Pebble 2, Pebble 2 Duo and 2 more | Apache-2.0 |  |  |
-| [PineTime documentation (Pine64)](https://pine64.org/documentation/PineTime) | Pine64's PineTime documentation: hardware specs, pinout, sensors, flashing, and pages for each firmware and companion app. | PineTime | docs-only |  |  |
-| [Sensor Watch documentation](https://www.sensorwatch.net) | Sensor Watch site with build, flashing and Movement firmware docs. | Sensor Watch (Casio F-91W board), Sensor Watch Pro | docs-only |  |  |
-| [wasp-os documentation](https://wasp-os.readthedocs.io) | wasp-os manual: supported watches, install steps, app-writing guide and the hardware abstraction for sensors. | PineTime, P8 | GPL-3.0 |  |  |
-| [Watchy documentation](https://watchy.sqfmi.com) | Getting-started, hardware and programming documentation for Watchy. | Watchy | MIT |  |  |
-| [ZSWatch documentation](https://zswatch.dev) | ZSWatch project site with build guides, hardware docs and the companion-app setup. | ZSWatch, ZSWatch WatchDK | docs-only |  |  |
 
 ## Events
 
