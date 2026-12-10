@@ -2,9 +2,9 @@
 
 Pretrained and foundation models for wearable signals.
 
-180 projects in 15 groups. Generated from [`data/projects/models.jsonl`](../data/projects/models.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+189 projects in 15 groups. Generated from [`data/projects/models.jsonl`](../data/projects/models.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[LLM agents](#llm-agents) · [Motion](#motion) · [Sleep](#sleep) · [PPG](#ppg) · [Multimodal](#multimodal) · [ECG](#ecg) · [ECG (12-lead clinical)](#ecg-12-lead-clinical) · [EEG headband](#eeg-headband) · [General time series](#general-time-series) · [Glucose](#glucose) · [EMG](#emg) · [EDA](#eda) · [Model hubs](#model-hubs) · [On-device](#on-device) · [Periodic](#periodic)
+[LLM agents](#llm-agents) · [Motion](#motion) · [Sleep](#sleep) · [PPG](#ppg) · [ECG](#ecg) · [Multimodal](#multimodal) · [ECG (12-lead clinical)](#ecg-12-lead-clinical) · [EEG headband](#eeg-headband) · [General time series](#general-time-series) · [Glucose](#glucose) · [EMG](#emg) · [EDA](#eda) · [Model hubs](#model-hubs) · [On-device](#on-device) · [Periodic](#periodic)
 
 ## LLM agents
 
@@ -54,6 +54,7 @@ Pretrained and foundation models for wearable signals.
 | [Ask Your Wearable](https://github.com/sumeyye-agac/ask-your-wearable) | Claude tool-use agent that answers plain-language questions on daily steps, sleep and heart rate using tested Python functions over a public Fitbit dataset. | Fitbit | MIT | 0 | 2026-12 |
 | [EpiCoach](https://github.com/Bmoradi93/epicoach-agent) | N-of-1 coaching research system: Garmin ingestion, a physiological digital twin, a hypothesis registry and a weekly LLM-agent experiment-design cycle. | Garmin | MIT | 0 | 2026-10 |
 | [TRACE-TS](https://github.com/SparshRastogi/TRACE-TS) | Training and evaluation code for attribution-grounded sensor-language reasoning that explains activity predictions across seven HAR benchmarks. | accelerometer, gyroscope, activity | unknown | 0 | 2026-10 |
+| [fitness-gpt2-124m](https://huggingface.co/MS846/fitness-gpt2-124m) | GPT-2 sized language model with weights, trained mostly on text built from PMData, a Fitbit Versa 2 daily dataset. | Fitbit Versa 2 | CC-BY-NC-4.0 |  |  |
 | [Personal Health Agent (PHA)](https://github.com/Google-Health/consumer-health-research/tree/main/personal_health_agent) | Google's multi-agent framework (data-science, domain-expert and coach agents plus orchestrator) over daily wearable CSVs, with a web portal and PHIA baseline. | heart-rate, sleep, steps, activity | Apache-2.0 |  |  |
 | [PMData readiness LoRA](https://huggingface.co/xw17/gemma-3-270m-it_SFT_lora_pmdata) | LoRA adapter that scores fatigue, stress, readiness and sleep from a week of wearable data, for Apple Watch. | Apple Watch Series 9 | unknown |  |  |
 | [SensorLM reference code](https://github.com/Google-Health/consumer-health-research/tree/main/sensorlm) | Hierarchical caption-generation pipeline and SigLIP-style training code from Google's SensorLM sensor-language models; no weights or data released. | heart-rate, sleep, steps, activity | Apache-2.0 |  |  |
@@ -92,6 +93,7 @@ Pretrained and foundation models for wearable signals.
 | [pat-small-29k](https://huggingface.co/RISEUP-Lab/pat-small-29k) | Pretrained actigraphy transformer weights, converted to safetensors for PyTorch. | accelerometer | CC-BY-4.0 |  |  |
 | [SetCon](https://huggingface.co/lschiweck/SetCon) | IMU foundation model that recognizes activities zero-shot from a wearable on any body site. | accelerometer, activity | CC-BY-NC-4.0 |  |  |
 | [Sojourn.Data](https://cran.r-project.org/package=Sojourn.Data) | Stores the neural networks and objects that the Sojourn accelerometer methods need. | accelerometer | GPL-3.0 |  |  |
+| [watch-activity-wisdm](https://huggingface.co/GlucoseDao/watch-activity-wisdm) | 130 KB ONNX activity classifier trained on the smartwatch part of WISDM. | LG G Watch | CC-BY-4.0 |  |  |
 | [WISP](https://huggingface.co/Zipeng365/WISP) | CPU-only scikit-learn method family and checkpoints for wrist accelerometer activity recognition, paired with WristHARBench. | accelerometer, activity | mixed |  |  |
 
 ## Sleep
@@ -125,7 +127,7 @@ Pretrained and foundation models for wearable signals.
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [PaPaGei](https://github.com/Nokia-Bell-Labs/papagei-foundation-model) (archived) | Pretrained PPG encoders (PaPaGei-P and -S) that turn short optical pulse segments into embeddings for downstream health tasks. | ppg-raw | BSD-3-Clause | 180 | 2025-07 |
-| [Pulse-PPG](https://github.com/maxxu05/pulseppg) | PPG foundation model pretrained on raw wrist PPG collected in the field rather than the clinic, with weights and evaluation code. | ppg-raw | MIT | 85 | 2025-11 |
+| [Pulse-PPG](https://github.com/maxxu05/pulseppg) | PPG foundation model pretrained on raw wrist PPG collected in the field rather than the clinic, with weights and evaluation code. | Fossil Sport | MIT | 85 | 2025-11 |
 | [ppg2ecg-cardiogan](https://github.com/pritamqu/ppg2ecg-cardiogan) (quiet) | CardioGAN: generates ECG from PPG. | ppg-raw, ecg | unknown | 76 | 2022-04 |
 | [Cardiac Sensing Foundation Model (CSFM)](https://github.com/guxiao0822/Cardiac-Sensing-FM) | Multimodal ECG and PPG foundation model meant to work across devices and recording scenarios; weights only by signed academic agreement. | ppg-raw, ecg | application | 55 | 2026-12 |
 | [HeartGPT (PPG-PT and ECG-PT)](https://github.com/harryjdavies/HeartGPT) | Small GPT-style models pretrained separately on tokenised PPG and ECG, with checkpoints, generation and fine-tuning scripts in the repo. | ppg-raw, ecg | MIT | 53 | 2025-08 |
@@ -138,28 +140,10 @@ Pretrained and foundation models for wearable signals.
 | [hrv-stress-prediction-model](https://github.com/kamaravichow/hrv-stress-prediction-model) (quiet) | Keras model estimating psychological stress from heart rate variability. | hrv, stress | MIT | 10 | 2022-03 |
 | [PulseOx-FM](https://github.com/SarahKohn/PulseOx-FM) | Architecture and pretraining code for a pulse-oximetry PPG foundation model from overnight sleep recordings; no weights are distributed. | ppg-raw, spo2 | MIT | 1 | 2026-07 |
 | [PPG-Distill](https://github.com/xiaoyuli0575/PPG-Distill) | Distils large PPG foundation models (starting from PaPaGei weights) into small students for cheaper inference. | ppg-raw | unknown | 0 | 2025-12 |
+| [kron-ppg-age](https://huggingface.co/GlucoseDao/kron-ppg-age) | Small PPG model with weights, pretrained on 30-second windows from VitalDB and the Galaxy Watch GalaxyPPG set, then tuned to estimate age. | Samsung Galaxy Watch 5 | AGPL-3.0 |  |  |
 | [ppg-heart-rate-estimator](https://huggingface.co/raj5517/ppg-heart-rate-estimator) | Lightweight CNN and LSTM that estimates heart rate from raw PPG, in TensorFlow Lite for phones and embedded boards. | heart-rate, ppg-raw | MIT |  |  |
 | [PPG-VascularAge](https://huggingface.co/Ngks03/PPG-VascularAge) | Model that estimates vascular age from finger PPG, trained on UK Biobank pulse waveforms; PyTorch weights and usage code. | ppg-raw | MIT |  |  |
 | [revised_deepbeat](https://huggingface.co/llan00/revised_deepbeat) | PPG model for atrial fibrillation detection and signal quality at 32 Hz. | ppg-raw | unknown |  |  |
-
-## Multimodal
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [PhysioWave and PhysioWave-T](https://github.com/ForeverBlue816/PhysioWave) | Wavelet-based foundation models for ECG, sEMG and EEG with per-signal checkpoints and multimodal fusion. | ecg, eeg, emg | MIT | 258 | 2026-11 |
-| [SOTER](https://github.com/SII-fkchen/SOTER) | Generative mixture-of-experts time-series model for wearable physiology: forecasting, imputation and linear-probe classification. | heart-rate, ppg-raw, ecg, accelerometer, respiration | MIT | 97 | 2026-12 |
-| [NormWear](https://github.com/Mobile-Sensing-and-UbiComp-Laboratory/NormWear) | Foundation model for multichannel wearable signals (PPG, ECG, EDA, accelerometer and more) with zero-shot and embedding APIs. | ppg-raw, ecg, accelerometer, eda, respiration | Apache-2.0 | 72 | 2026-04 |
-| [NeuroRVQ](https://github.com/KonstantinosBarmpas/NeuroRVQ) | Multi-scale tokenizer that turns EEG, ECG, EMG and PPG into discrete codes for generative biosignal models. | ppg-raw, ecg, eeg, emg | unknown | 63 | 2026-11 |
-| [More2Less](https://github.com/comp-well-org/More2Less) (quiet) | Health-recognition models that keep accuracy with fewer wearable sensor modalities, tested on stress. | stress | Apache-2.0 | 5 | 2022-06 |
-| [SPOTR](https://github.com/5GYYYYY/SPOTR) | Self-supervised encoder that compresses multichannel physiological windows into one token; checkpoint on Hugging Face. | ecg, eeg, emg | MIT | 4 | 2026-10 |
-| [sensorlm-rs](https://github.com/nataliyakosmyna/sensorlm-rs) | Rust implementation of SensorLM, a language model for wearable sensor data. |  | unknown | 3 | 2026-03 |
-| [FemMHC (FemWear)](https://github.com/YifanWang-China/FemMHC) | Low-rank adapters on the OpenMHC-LSM2 backbone for menstrual and women's-health tasks; code only, weights excluded. | heart-rate, sleep, cycle | unknown | 2 | 2026-08 |
-| [Cardiac_micro_model_Android_Wear](https://huggingface.co/litert-community/Cardiac_micro_model_Android_Wear) | Compact cardiology language models for Wear OS and watchOS, run with LiteRT and Core ML. | ppg-raw | Apache-2.0 |  |  |
-| [NormWear](https://huggingface.co/mosaic-laboratory/normwear) | Foundation model for multivariate wearable sensing of physiological signs, from accelerometer, PPG and ECG. | ppg-raw, ecg, accelerometer | Apache-2.0 |  |  |
-| [NormWear2](https://huggingface.co/mosaic-laboratory/normwear2) | Successor to NormWear framed as a world model that forecasts multivariate physiological dynamics; weights load with AutoModel. | ppg-raw, ecg, accelerometer, eda | Apache-2.0 |  |  |
-| [OpenMHC LSM2 checkpoints](https://huggingface.co/MyHeartCounts/openmhc-lsm2-daily) | Open re-implementation of Google's LSM-2 masked autoencoder, pretrained on minute-level Apple Watch and iPhone data from My Heart Counts. | Apple Watch, iPhone | BigScience-OpenRAIL-M |  |  |
-| [OpenMHC WBM checkpoint](https://huggingface.co/MyHeartCounts/openmhc-wbm-dp) | Re-implementation of Apple's Wearable Behavior Model: a Mamba2 encoder mapping a week of hourly Apple Watch data to a 256-d vector. | Apple Watch, iPhone | BigScience-OpenRAIL-M |  |  |
-| [xmae](https://huggingface.co/itshardtogetaname/xmae) | Masked autoencoder for multi-site PPG and ECG biosignals that learns temporal order across body locations. | ppg-raw, ecg | unknown |  |  |
 
 ## ECG
 
@@ -177,7 +161,31 @@ Pretrained and foundation models for wearable signals.
 | [HeartLens-AppleWatch](https://github.com/patr1ckzhu/HeartLens-AppleWatch) | Classifies five arrhythmia types from Apple Watch ECG recordings, running offline. | Apple Watch | MIT | 8 | 2026-03 |
 | [Ambulatory ECG self-supervised study (Icentia11k)](https://github.com/muha-0/ecg-ssl-representation-learning) | Self-supervised encoders for long single-lead ambulatory ECG, comparing 16 s and 10 min context; four checkpoints and codebooks released. | ecg | MIT | 3 | 2026-08 |
 | [SEQUEL-ECG](https://github.com/zw0597/SEQUEL-ECG) | Small ECG encoder (6.8M parameters) that accepts any subset of leads, built for comparing serial ECGs including wearable-style leads. | ecg | MIT | 0 | 2026-12 |
+| [HADT web app](https://huggingface.co/spaces/fabriciojm/hadt-app) | Hosted demo that classifies heartbeats from an uploaded ECG CSV, with an experimental Apple Watch ECG option. | Apple Watch | unknown |  |  |
+| [Kardio-Net](https://huggingface.co/outofray/kardionet) | Weights for estimating serum potassium from 12-lead or single-lead ECG, validated on Apple Watch ECG in dialysis patients. | Apple Watch | AFL-3.0 |  |  |
+| [pacl-rri-af](https://huggingface.co/niroshanyi/pacl-rri-af) | Encoder with weights, pretrained by patient-aware contrastive learning on RR-interval windows, for atrial fibrillation onset work. | hrv | MIT |  |  |
 | [twelve-to-one-ecg](https://huggingface.co/rigel08/twelve-to-one-ecg) | ResNet models that score ECG classes, including a Lead I model for what a smartwatch records. | ecg | CC-BY-4.0 |  |  |
+
+## Multimodal
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [PhysioWave and PhysioWave-T](https://github.com/ForeverBlue816/PhysioWave) | Wavelet-based foundation models for ECG, sEMG and EEG with per-signal checkpoints and multimodal fusion. | ecg, eeg, emg | MIT | 258 | 2026-11 |
+| [SOTER](https://github.com/SII-fkchen/SOTER) | Generative mixture-of-experts time-series model for wearable physiology: forecasting, imputation and linear-probe classification. | heart-rate, ppg-raw, ecg, accelerometer, respiration | MIT | 97 | 2026-12 |
+| [NormWear](https://github.com/Mobile-Sensing-and-UbiComp-Laboratory/NormWear) | Foundation model for multichannel wearable signals (PPG, ECG, EDA, accelerometer and more) with zero-shot and embedding APIs. | ppg-raw, ecg, accelerometer, eda, respiration | Apache-2.0 | 72 | 2026-04 |
+| [NeuroRVQ](https://github.com/KonstantinosBarmpas/NeuroRVQ) | Multi-scale tokenizer that turns EEG, ECG, EMG and PPG into discrete codes for generative biosignal models. | ppg-raw, ecg, eeg, emg | unknown | 63 | 2026-11 |
+| [More2Less](https://github.com/comp-well-org/More2Less) (quiet) | Health-recognition models that keep accuracy with fewer wearable sensor modalities, tested on stress. | stress | Apache-2.0 | 5 | 2022-06 |
+| [SPOTR](https://github.com/5GYYYYY/SPOTR) | Self-supervised encoder that compresses multichannel physiological windows into one token; checkpoint on Hugging Face. | ecg, eeg, emg | MIT | 4 | 2026-10 |
+| [sensorlm-rs](https://github.com/nataliyakosmyna/sensorlm-rs) | Rust implementation of SensorLM, a language model for wearable sensor data. |  | unknown | 3 | 2026-03 |
+| [FemMHC (FemWear)](https://github.com/YifanWang-China/FemMHC) | Low-rank adapters on the OpenMHC-LSM2 backbone for menstrual and women's-health tasks; code only, weights excluded. | heart-rate, sleep, cycle | unknown | 2 | 2026-08 |
+| [auricle-sv-calibration-cnn](https://huggingface.co/rsunkara/auricle-sv-calibration-cnn-v2) | Stroke-volume model with weights over in-ear cardiac audio, PPG and seismocardiography, trained on the PhysioNet Auricle set. | ppg-raw, audio | ODC-By-1.0 |  |  |
+| [Cardiac_micro_model_Android_Wear](https://huggingface.co/litert-community/Cardiac_micro_model_Android_Wear) | Compact cardiology language models for Wear OS and watchOS, run with LiteRT and Core ML. | ppg-raw | Apache-2.0 |  |  |
+| [NormWear](https://huggingface.co/mosaic-laboratory/normwear) | Foundation model for multivariate wearable sensing of physiological signs, from accelerometer, PPG and ECG. | ppg-raw, ecg, accelerometer | Apache-2.0 |  |  |
+| [NormWear2](https://huggingface.co/mosaic-laboratory/normwear2) | Successor to NormWear framed as a world model that forecasts multivariate physiological dynamics; weights load with AutoModel. | ppg-raw, ecg, accelerometer, eda | Apache-2.0 |  |  |
+| [OpenMHC LSM2 checkpoints](https://huggingface.co/MyHeartCounts/openmhc-lsm2-daily) | Open re-implementation of Google's LSM-2 masked autoencoder, pretrained on minute-level Apple Watch and iPhone data from My Heart Counts. | Apple Watch, iPhone | BigScience-OpenRAIL-M |  |  |
+| [OpenMHC WBM checkpoint](https://huggingface.co/MyHeartCounts/openmhc-wbm-dp) | Re-implementation of Apple's Wearable Behavior Model: a Mamba2 encoder mapping a week of hourly Apple Watch data to a 256-d vector. | Apple Watch, iPhone | BigScience-OpenRAIL-M |  |  |
+| [whoop-overtraining-detector](https://huggingface.co/iserrano0511/whoop-overtraining-detector) | Overtraining classifier with weights and a CSV helper, trained on synthetic WHOOP-style daily data. | WHOOP | MIT |  |  |
+| [xmae](https://huggingface.co/itshardtogetaname/xmae) | Masked autoencoder for multi-site PPG and ECG biosignals that learns temporal order across body locations. | ppg-raw, ecg | unknown |  |  |
 
 ## ECG (12-lead clinical)
 
@@ -224,6 +232,7 @@ Pretrained and foundation models for wearable signals.
 | --- | --- | --- | --- | ---: | --- |
 | [GluFormer](https://github.com/Guylu/GluFormer) | Generative transformer foundation model for CGM traces trained on 10,812 adults; code released, weights not found. | glucose | Apache-2.0 | 103 | 2026-01 |
 | [Gluformer (forecasting)](https://github.com/mrsergazinov/gluformer) (quiet) | Transformer that forecasts the next hour of CGM with uncertainty; separate from GluFormer above. | glucose | unknown | 57 | 2023-03 |
+| [CGM-LSM](https://github.com/JHU-CDHAI/cgmlsm) | Official code for CGM-LSM, a decoder-only model over glucose-value tokens from continuous glucose monitors. | glucose | unknown | 6 | 2025-07 |
 | [GlucoPRISM](https://github.com/genmilab/GlucoPRISM) | CGM encoder built on the GlucoFM backbone that separates sensor, physiology and behaviour bands in its embedding. | glucose | unknown | 2 | 2026-12 |
 | [OpenCGM](https://github.com/sfourdrinier/opencgm) | Independent public-data reconstruction of GlucoFM for CGM, since Google published no code or weights at the time. | glucose | Apache-2.0 | 2 | 2026-08 |
 | [GlucoFM (Google reference code)](https://github.com/Google-Health/consumer-health-research/tree/main/glucofm) | Reference code for Google's dual-stream CGM foundation model; official weights are not public. | glucose | Apache-2.0 |  |  |

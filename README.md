@@ -33,30 +33,30 @@ model for the rest.
 
 <!-- BEGIN GENERATED -->
 
-_Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edit the files in `data/`, not this block, then run `python3 scripts/build.py build`._
+_Generated on 2026-12-10: 7279 projects in 16 of 16 layers, and 743 devices. Edit the files in `data/`, not this block, then run `python3 scripts/build.py build`._
 
 ## Contents
 
 | Layer | What's in it | Projects |
 | --- | --- | ---: |
-| [Hardware](layers/hardware.md) | Open device designs, sensor boards, reference designs and sensor drivers you can build on. | 490 |
-| [Firmware](layers/firmware.md) | Open firmware and operating systems that run on the wearable itself. | 185 |
-| [Watch apps](layers/watch-apps.md) | Open apps that run on a watch or on its phone companion. | 405 |
-| [Device clients](layers/device-clients.md) | Code that talks to a device directly, over Bluetooth, USB or the files it stores. | 380 |
-| [Cloud and export clients](layers/cloud-clients.md) | Code that reads a vendor's cloud, an export file or the phone's health store. | 712 |
-| [Platforms](layers/platforms.md) | Servers, personal record stores, study platforms and dashboards that gather data from many devices. | 305 |
-| [Standards](layers/standards.md) | Schemas, file formats, device profiles and validation protocols. | 241 |
-| [Algorithms](layers/algorithms.md) | Signal processing and analysis code, grouped by the signal it works on. | 734 |
-| [Models](layers/models.md) | Pretrained and foundation models for wearable signals. | 180 |
-| [Datasets](layers/datasets.md) | Wearable recordings you can download, some after registering or getting credentialed. | 1012 |
-| [Benchmarks](layers/benchmarks.md) | Leaderboards, challenges and shared tasks for comparing methods on wearable data. | 75 |
-| [AI connectors](layers/connectors.md) | MCP servers and other bridges between health data and AI assistants. | 694 |
+| [Hardware](layers/hardware.md) | Open device designs, sensor boards, reference designs and sensor drivers you can build on. | 514 |
+| [Firmware](layers/firmware.md) | Open firmware and operating systems that run on the wearable itself. | 189 |
+| [Watch apps](layers/watch-apps.md) | Open apps that run on a watch or on its phone companion. | 414 |
+| [Device clients](layers/device-clients.md) | Code that talks to a device directly, over Bluetooth, USB or the files it stores. | 393 |
+| [Cloud and export clients](layers/cloud-clients.md) | Code that reads a vendor's cloud, an export file or the phone's health store. | 716 |
+| [Platforms](layers/platforms.md) | Servers, personal record stores, study platforms and dashboards that gather data from many devices. | 309 |
+| [Standards](layers/standards.md) | Schemas, file formats, device profiles and validation protocols. | 242 |
+| [Algorithms](layers/algorithms.md) | Signal processing and analysis code, grouped by the signal it works on. | 749 |
+| [Models](layers/models.md) | Pretrained and foundation models for wearable signals. | 189 |
+| [Datasets](layers/datasets.md) | Wearable recordings you can download, some after registering or getting credentialed. | 1024 |
+| [Benchmarks](layers/benchmarks.md) | Leaderboards, challenges and shared tasks for comparing methods on wearable data. | 79 |
+| [AI connectors](layers/connectors.md) | MCP servers and other bridges between health data and AI assistants. | 704 |
 | [Glucose](layers/glucose.md) | The open continuous-glucose and insulin stack. | 752 |
-| [Adjacent sensing](layers/adjacent.md) | EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing. | 493 |
-| [Learning](layers/learning.md) | Protocol write-ups, courses, books, talks and communities. | 434 |
+| [Adjacent sensing](layers/adjacent.md) | EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing. | 494 |
+| [Learning](layers/learning.md) | Protocol write-ups, courses, books, talks and communities. | 439 |
 | [Other indexes](layers/indexes.md) | Other lists and catalogues of open wearables work. | 72 |
 
-**Devices:** [devices.md](devices.md) maps 743 devices from 158 vendors to their open routes; 69 with a route that gives raw signal.
+**Devices:** [devices.md](devices.md) maps 743 devices from 158 vendors to their open routes; 76 with a route that gives raw signal.
 
 ## Hardware
 
@@ -76,9 +76,9 @@ _Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edi
 | [HealthyPi 5](https://github.com/Protocentral/protocentral_healthypi_5) | Raspberry Pi HAT-sized vital-signs board streaming ECG, respiration, PPG, SpO2 and temperature over USB, BLE or Wi-Fi. | CERN-OHL-P-2.0 | 81 |
 | [SenseRing](https://github.com/Sense-Ring/Sense-Ring-1.0) | Finger-worn nRF52832 research ring with MAX30102 PPG and BMA530 accelerometer, with firmware, app and power measurements. | GPL-3.0 | 21 |
 | [LilyGO T-Watch](https://github.com/Xinyuan-LilyGO/TTGO_TWatch_Library) | Library, examples and schematics for LilyGO's ESP32 T-Watch family with BMA423 step counter and haptics. | MIT | 1.1k |
-| [ST STMems_Standard_C_drivers](https://github.com/STMicroelectronics/STMems_Standard_C_drivers) | ST's official platform-independent C drivers and examples for its MEMS sensors, incl. LSM6DSO/DSOX, LSM6DSV, LIS2DW12, LIS3DH and LPS22HH. | BSD-3-Clause | 891 |
+| [Glia stethoscope](https://github.com/GliaX/Stethoscope) | 3D-printed acoustic stethoscope costing a few dollars to make, with OpenSCAD sources, print files and a build manual. | TAPR-OHL-1.0 | 1k |
 
-[See all 490 in Hardware](layers/hardware.md)
+[See all 514 in Hardware](layers/hardware.md)
 
 ## Firmware
 
@@ -100,7 +100,7 @@ _Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edi
 | [ESP-Brookesia](https://github.com/espressif/esp-brookesia) | Espressif's human-machine-interface framework on LVGL, with a watch-style app launcher used by ESP32-S3 smartwatch builds. | Apache-2.0 | 872 |
 | [Android DFU Library](https://github.com/nordicsemi/Android-DFU-Library) | Nordic's Android library and app for over-the-air firmware updates of nRF5x devices, used by watch companions. | BSD-3-Clause | 862 |
 
-[See all 185 in Firmware](layers/firmware.md)
+[See all 189 in Firmware](layers/firmware.md)
 
 ## Watch apps
 
@@ -122,7 +122,7 @@ _Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edi
 | [Mi Band 5 watchface editor](https://github.com/Johnson070/MiBand-5-watchface-editor) (archived) | Desktop editor for building Mi Band 5 and 6 watch faces. | GPL-2.0 | 288 |
 | [InfiniLink](https://github.com/InfiniTimeOrg/InfiniLink) | Official iOS companion for InfiniTime: firmware updates, time sync, notifications, and reading heart rate and steps from a PineTime. | GPL-3.0 | 254 |
 
-[See all 405 in Watch apps](layers/watch-apps.md)
+[See all 414 in Watch apps](layers/watch-apps.md)
 
 ## Device clients
 
@@ -144,7 +144,7 @@ _Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edi
 | [pizero_bikecomputer](https://github.com/hishizuka/pizero_bikecomputer) | Open Raspberry Pi bike computer that records ANT+ and BLE sensors and GPS. | GPL-3.0 | 1.3k |
 | [qdomyos-zwift](https://github.com/cagnulein/qdomyos-zwift) | Bridge app that reads many treadmills and bikes and rebroadcasts them as standard Bluetooth fitness devices. | GPL-3.0 | 942 |
 
-[See all 380 in Device clients](layers/device-clients.md)
+[See all 393 in Device clients](layers/device-clients.md)
 
 ## Cloud and export clients
 
@@ -166,7 +166,7 @@ _Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edi
 | [fitbit-grafana](https://github.com/arpanghosh8453/fitbit-grafana) | Fetches Fitbit API data, including intraday heart rate, into InfluxDB for Grafana. | BSD-4-Clause | 932 |
 | [garth](https://github.com/matin/garth) | Python Garmin SSO auth and Connect client that many tools relied on; now deprecated. | MIT | 821 |
 
-[See all 712 in Cloud and export clients](layers/cloud-clients.md)
+[See all 716 in Cloud and export clients](layers/cloud-clients.md)
 
 ## Platforms
 
@@ -188,7 +188,7 @@ _Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edi
 | [Workout.cool](https://github.com/Snouzy/workout-cool) | Open workout planning and logging web app. | MIT | 8.7k |
 | [SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) | Self-hosted family tracker for food, exercise, water and health metrics with health-app sync. | unknown | 7k |
 
-[See all 305 in Platforms](layers/platforms.md)
+[See all 309 in Platforms](layers/platforms.md)
 
 ## Standards
 
@@ -210,7 +210,7 @@ _Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edi
 | [FIT SDK for JavaScript](https://github.com/garmin/fit-javascript-sdk) | Garmin's official JavaScript decoder and encoder for FIT files. | proprietary | 81 |
 | [kotlin-fhir](https://github.com/ohs-foundation/kotlin-fhir) | Kotlin Multiplatform implementation of the HL7 FHIR data model. | Apache-2.0 | 72 |
 
-[See all 241 in Standards](layers/standards.md)
+[See all 242 in Standards](layers/standards.md)
 
 ## Algorithms
 
@@ -232,7 +232,7 @@ _Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edi
 | [actipy](https://github.com/OxWearables/actipy) | Python toolkit to read and preprocess raw accelerometer files: calibration, non-wear detection, resampling and filtering. | unknown | 34 |
 | [circadian](https://github.com/Arcascope/circadian) | Python tools to simulate and analyse human circadian rhythms from light and activity, including the Hannay model. | MIT | 18 |
 
-[See all 734 in Algorithms](layers/algorithms.md)
+[See all 749 in Algorithms](layers/algorithms.md)
 
 ## Models
 
@@ -254,7 +254,7 @@ _Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edi
 | [braindecode pretrained models](https://github.com/braindecode/braindecode) | Deep-learning library for EEG, ECG and EMG that hosts ready-to-load pretrained biosignal models (BIOT, SleepFM, CBraMod, TinyMyo and more). | BSD-3-Clause | 1.4k |
 | [Universal Brain Model](https://github.com/facebookresearch/universal-brain) | One foundation model across EEG, MEG, iEEG, fMRI and fNIRS from Meta, in four sizes. | mixed | 983 |
 
-[See all 180 in Models](layers/models.md)
+[See all 189 in Models](layers/models.md)
 
 ## Datasets
 
@@ -276,7 +276,7 @@ _Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edi
 | [WESAD](https://archive.ics.uci.edu/dataset/465/wesad+wearable+stress+and+affect+detection) | Empatica E4 wrist and RespiBAN chest signals from 15 people through baseline, stress (TSST) and amusement, the standard wearable stress benchmark. | CC-BY-4.0 |  |
 | [WildPPG](https://siplab.org/projects/WildPPG) | Long outdoor recordings of 3-colour PPG, motion, temperature and altitude at head, sternum, wrist and ankle, with ECG reference, 16 people. | CC-BY-NC-SA-4.0 |  |
 
-[See all 1012 in Datasets](layers/datasets.md)
+[See all 1024 in Datasets](layers/datasets.md)
 
 ## Benchmarks
 
@@ -298,7 +298,7 @@ _Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edi
 | [egoEMOTION](https://github.com/eth-siplab/egoEMOTION) | Code for egoEMOTION: egocentric vision and physiological signals for emotion recognition. | unknown | 33 |
 | [biodg](https://github.com/aristotelisballas/biodg) | BioDG: framework to evaluate domain generalisation on biosignals. | Apache-2.0 | 27 |
 
-[See all 75 in Benchmarks](layers/benchmarks.md)
+[See all 79 in Benchmarks](layers/benchmarks.md)
 
 ## AI connectors
 
@@ -320,7 +320,7 @@ _Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edi
 | [trainingpeaks-mcp](https://github.com/JamsusMaximus/trainingpeaks-mcp) | TrainingPeaks MCP server that needs no API approval and works with any account. | MIT | 212 |
 | [garmin-connect-mcp](https://github.com/Nicolasvegam/garmin-connect-mcp) | MCP server with 61 Garmin Connect tools for health, fitness and activity data. | unknown | 193 |
 
-[See all 694 in AI connectors](layers/connectors.md)
+[See all 704 in AI connectors](layers/connectors.md)
 
 ## Glucose
 
@@ -364,7 +364,7 @@ _Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edi
 | [Open Source Smart Glasses](https://github.com/Mentra-Community/OpenSourceSmartGlasses) (quiet) | Open hardware design for all-day-wearable smart glasses. | MIT | 1.3k |
 | [fieldtrip](https://github.com/fieldtrip/fieldtrip) | MATLAB toolbox for EEG, MEG and iEEG analysis. | GPL-3.0 | 994 |
 
-[See all 493 in Adjacent sensing](layers/adjacent.md)
+[See all 494 in Adjacent sensing](layers/adjacent.md)
 
 ## Learning
 
@@ -386,7 +386,7 @@ _Generated on 2026-12-10: 7164 projects in 16 of 16 layers, and 743 devices. Edi
 | [react-native-ble-plx](https://github.com/dotintent/react-native-ble-plx) | React Native BLE library behind several open wearable companion apps. | Apache-2.0 | 3.4k |
 | [Nordic Android BLE Library](https://github.com/nordicsemi/Android-BLE-Library) | Android BLE library that handles queues and bonding, used by many open companion apps. | BSD-3-Clause | 2.4k |
 
-[See all 434 in Learning](layers/learning.md)
+[See all 439 in Learning](layers/learning.md)
 
 ## Other indexes
 
@@ -443,9 +443,14 @@ their catalogue summaries, without opening each page, so they are the least chec
 index; their `source` field reads `selftrials-catalogue`. Repositories among them with almost no
 use were left out.
 
-All links were then checked by script. 72 outside GitHub refuse scripted requests or returned an
-error and stay listed unverified. No person has yet reviewed every entry. Descriptions were written
-for this index, not copied.
+A third pass the same day tried to disprove every claim in [GAPS.md](GAPS.md) by searching for
+the thing each one said did not exist. It corrected most of them and added about 115 entries; their
+`source` field reads `verification-scan`.
+
+All links were then checked by script. 78 outside GitHub refuse scripted requests or returned an
+error and stay listed unverified; four of those are vendor connector addresses that answer only to
+a connector client. No person has yet reviewed every entry. Descriptions were written for this
+index, not copied.
 
 It will contain mistakes: a project filed under the wrong layer, a description that misses the
 point, a device capability inferred from documentation and never tested on the device. Device

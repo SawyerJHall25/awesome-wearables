@@ -349,6 +349,13 @@
   "status": "ok",
   "url": "https://arxiv.org/abs/2507.07210"
  },
+ "arxiv.org/abs/2512.03988": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://arxiv.org/abs/2512.03988"
+ },
  "asteroidos.org/watches": {
   "checked": "2026-12-10",
   "code": 200,
@@ -1577,6 +1584,13 @@
   "status": "ok",
   "url": "https://codeberg.org/Freeyourgadget/website"
  },
+ "codeberg.org/LazyT/ubpm": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://codeberg.org/LazyT/ubpm"
+ },
  "codeberg.org/Luno/InfiniTime_ble-midi": {
   "checked": "2026-12-10",
   "code": 200,
@@ -2798,6 +2812,20 @@
   "status": "ok",
   "url": "https://data.mendeley.com/datasets/5m7d2r54k2"
  },
+ "data.mendeley.com/datasets/76gmpt3jfn/1": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://data.mendeley.com/datasets/76gmpt3jfn/1"
+ },
+ "data.mendeley.com/datasets/7ghxcsd9sz/1": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://data.mendeley.com/datasets/7ghxcsd9sz/1"
+ },
  "data.mendeley.com/datasets/85fbt9cbb7": {
   "checked": "2026-12-10",
   "code": 200,
@@ -3057,6 +3085,14 @@
   "final": "https://data.mendeley.com/datasets/y6pgjdj22f/3",
   "status": "ok",
   "url": "https://data.mendeley.com/datasets/y6pgjdj22f"
+ },
+ "data.mendeley.com/datasets/z9f499kv9d": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "final": "https://data.mendeley.com/datasets/z9f499kv9d/1",
+  "status": "ok",
+  "url": "https://data.mendeley.com/datasets/z9f499kv9d"
  },
  "data.mendeley.com/datasets/zp8nkgg5kr": {
   "checked": "2026-12-10",
@@ -3714,6 +3750,13 @@
   "status": "ok",
   "url": "https://developer.apple.com/documentation/healthkit/hkelectrocardiogram"
  },
+ "developer.apple.com/documentation/healthkit/hkheartbeatseriesbuilder": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://developer.apple.com/documentation/healthkit/hkheartbeatseriesbuilder"
+ },
  "developer.apple.com/documentation/healthkit/hkheartbeatseriessample": {
   "checked": "2026-12-10",
   "code": 200,
@@ -3804,6 +3847,13 @@
   "fails": 0,
   "status": "ok",
   "url": "https://developer.garmin.com/gc-developer-program/personal/personal-api"
+ },
+ "developer.garmin.com/gc-developer-program/personal/personal-faq": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://developer.garmin.com/gc-developer-program/personal/personal-faq"
  },
  "developer.garmin.com/health-sdk/overview": {
   "checked": "2026-12-10",
@@ -3958,6 +4008,13 @@
   "fails": 0,
   "status": "ok",
   "url": "https://developers.google.com/health"
+ },
+ "developers.google.com/health/about": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://developers.google.com/health/about"
  },
  "developers.google.com/health/mcp": {
   "checked": "2026-12-10",
@@ -4291,6 +4348,14 @@
   "fails": 1,
   "status": "dead",
   "url": "https://doi.org/10.1109/TBME.2012.2202326"
+ },
+ "doi.org/10.1186/s12938-023-01081-3": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "final": "https://link.springer.com/article/10.1186/s12938-023-01081-3?error=cookies_not_supported&code=59097ed1-d4cf-4bef-b0c6-1173cff7e444",
+  "status": "ok",
+  "url": "https://doi.org/10.1186/s12938-023-01081-3"
  },
  "doi.org/10.15125/bath-01425": {
   "checked": "2026-12-10",
@@ -4841,6 +4906,14 @@
   "final": "https://zenodo.org/records/5776190",
   "status": "ok",
   "url": "https://doi.org/10.5281/zenodo.5776189"
+ },
+ "doi.org/10.5281/zenodo.7963497": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "final": "https://zenodo.org/records/8220127",
+  "status": "ok",
+  "url": "https://doi.org/10.5281/zenodo.7963497"
  },
  "doi.org/10.5281/zenodo.8414510": {
   "checked": "2026-12-10",
@@ -7152,6 +7225,13 @@
   "status": "ok",
   "url": "https://gdpr-info.eu/art-20-gdpr"
  },
+ "gemspec.gematik.de/ig/fhir/hddt/1.0.1/index.html": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://gemspec.gematik.de/ig/fhir/hddt/1.0.1/index.html"
+ },
  "gen3.biodatacatalyst.nhlbi.nih.gov/discovery/phs003483.v1.p1.c1": {
   "checked": "2026-12-10",
   "code": 404,
@@ -7828,6 +7908,27 @@
   "status": "ok",
   "url": "https://huggingface.co/CRUISEResearchGroup/COMODO-AnyMo-Bench"
  },
+ "huggingface.co/GlucoseDao/kron-ppg-age": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://huggingface.co/GlucoseDao/kron-ppg-age"
+ },
+ "huggingface.co/GlucoseDao/watch-activity-wisdm": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://huggingface.co/GlucoseDao/watch-activity-wisdm"
+ },
+ "huggingface.co/MS846/fitness-gpt2-124m": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://huggingface.co/MS846/fitness-gpt2-124m"
+ },
  "huggingface.co/MyHeartCounts/openmhc-lsm2-daily": {
   "checked": "2026-12-10",
   "code": 200,
@@ -7876,6 +7977,13 @@
   "fails": 0,
   "status": "ok",
   "url": "https://huggingface.co/YiquanLi/InrtlWrist"
+ },
+ "huggingface.co/Zachary1150/ear-eeg-fm-benchmark-loso": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://huggingface.co/Zachary1150/ear-eeg-fm-benchmark-loso"
  },
  "huggingface.co/Zipeng365/WISP": {
   "checked": "2026-12-10",
@@ -7989,6 +8097,13 @@
   "status": "ok",
   "url": "https://huggingface.co/eugenehp/glucofm-encoder"
  },
+ "huggingface.co/iserrano0511/whoop-overtraining-detector": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://huggingface.co/iserrano0511/whoop-overtraining-detector"
+ },
  "huggingface.co/itshardtogetaname/xmae": {
   "checked": "2026-12-10",
   "code": 200,
@@ -8045,6 +8160,20 @@
   "status": "ok",
   "url": "https://huggingface.co/mosaic-laboratory/normwear2"
  },
+ "huggingface.co/niroshanyi/pacl-rri-af": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://huggingface.co/niroshanyi/pacl-rri-af"
+ },
+ "huggingface.co/outofray/kardionet": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://huggingface.co/outofray/kardionet"
+ },
  "huggingface.co/prathamkode/smartwatch-lm-0.1": {
   "checked": "2026-12-10",
   "code": 200,
@@ -8072,6 +8201,20 @@
   "fails": 0,
   "status": "ok",
   "url": "https://huggingface.co/rigel08/twelve-to-one-ecg"
+ },
+ "huggingface.co/rsunkara/auricle-sv-calibration-cnn-v2": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://huggingface.co/rsunkara/auricle-sv-calibration-cnn-v2"
+ },
+ "huggingface.co/spaces/fabriciojm/hadt-app": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://huggingface.co/spaces/fabriciojm/hadt-app"
  },
  "huggingface.co/xw17/gemma-3-270m-it_SFT_lora_pmdata": {
   "checked": "2026-12-10",
@@ -8996,6 +9139,62 @@
   "status": "ok",
   "url": "https://matrix.to"
  },
+ "mcp.bevel.health/mcp": {
+  "checked": "2026-12-10",
+  "code": 401,
+  "fails": 0,
+  "status": "blocked",
+  "url": "https://mcp.bevel.health/mcp"
+ },
+ "mcp.fitbod.me/mcp": {
+  "checked": "2026-12-10",
+  "code": 405,
+  "fails": 0,
+  "status": "error",
+  "url": "https://mcp.fitbod.me/mcp"
+ },
+ "mcp.hevy.com/mcp": {
+  "checked": "2026-12-10",
+  "code": 404,
+  "fails": 1,
+  "status": "dead",
+  "url": "https://mcp.hevy.com/mcp"
+ },
+ "mcp.onepeloton.com/mcp": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://mcp.onepeloton.com/mcp"
+ },
+ "mcp.suunto.com/mcpguide": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://mcp.suunto.com/mcpguide"
+ },
+ "mcp.welltory.com/mcp": {
+  "checked": "2026-12-10",
+  "code": 405,
+  "fails": 0,
+  "status": "error",
+  "url": "https://mcp.welltory.com/mcp"
+ },
+ "mcp.withings.com/mcp": {
+  "checked": "2026-12-10",
+  "code": 405,
+  "fails": 0,
+  "status": "error",
+  "url": "https://mcp.withings.com/mcp"
+ },
+ "mcp.zepp.com/mcp": {
+  "checked": "2026-12-10",
+  "code": 401,
+  "fails": 0,
+  "status": "blocked",
+  "url": "https://mcp.zepp.com/mcp"
+ },
  "mdx.figshare.com/articles/dataset/Physical_Activity_Recognition_Dataset/14798667": {
   "checked": "2026-12-10",
   "code": 202,
@@ -9639,6 +9838,13 @@
   "fails": 0,
   "status": "ok",
   "url": "https://ora.ox.ac.uk/objects/uuid:99d7c092-d865-4a19-b096-cc16440cd001"
+ },
+ "osf.io/8mzg5": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://osf.io/8mzg5"
  },
  "osf.io/fqvms": {
   "checked": "2026-12-10",
@@ -10713,6 +10919,13 @@
   "fails": 0,
   "status": "ok",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11560992"
+ },
+ "pmc.ncbi.nlm.nih.gov/articles/PMC11902706": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11902706"
  },
  "pmc.ncbi.nlm.nih.gov/articles/PMC5491979": {
   "checked": "2026-12-10",
@@ -11992,6 +12205,13 @@
   "status": "ok",
   "url": "https://stats.training/garmin-mcp"
  },
+ "status.tryterra.co": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://status.tryterra.co"
+ },
  "strava.com/legal/api": {
   "checked": "2026-12-10",
   "code": 200,
@@ -12005,6 +12225,14 @@
   "fails": 0,
   "status": "ok",
   "url": "https://www.strava.com/legal/api_policy"
+ },
+ "support.google.com/fitbit/answer/14237121": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "final": "https://support.google.com/googlehealth/answer/14237121",
+  "status": "ok",
+  "url": "https://support.google.com/fitbit/answer/14237121"
  },
  "support.google.com/googleplay/android-developer/answer/12991134?hl=en": {
   "checked": "2026-12-10",
@@ -12055,6 +12283,13 @@
   "fails": 0,
   "status": "ok",
   "url": "https://www.synapse.org/Synapse:syn20825169"
+ },
+ "synapse.org/Synapse:syn23565056": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://www.synapse.org/Synapse:syn23565056"
  },
  "synapse.org/Synapse:syn8717496": {
   "checked": "2026-12-10",
@@ -15047,6 +15282,13 @@
   "fails": 0,
   "status": "ok",
   "url": "https://zenodo.org/records/20103612"
+ },
+ "zenodo.org/records/20160611": {
+  "checked": "2026-12-10",
+  "code": 200,
+  "fails": 0,
+  "status": "ok",
+  "url": "https://zenodo.org/records/20160611"
  },
  "zenodo.org/records/20348567": {
   "checked": "2026-12-10",

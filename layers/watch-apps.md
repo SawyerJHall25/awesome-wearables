@@ -2,9 +2,9 @@
 
 Open apps that run on a watch or on its phone companion.
 
-405 projects in 32 groups. Generated from [`data/projects/watch-apps.jsonl`](../data/projects/watch-apps.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+414 projects in 33 groups. Generated from [`data/projects/watch-apps.jsonl`](../data/projects/watch-apps.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[Garmin Connect IQ](#garmin-connect-iq) · [Bangle.js apps](#banglejs-apps) · [Raw sensor loggers](#raw-sensor-loggers) · [Wear OS](#wear-os) · [Fitbit OS](#fitbit-os) · [Garmin Connect IQ tooling](#garmin-connect-iq-tooling) · [InfiniTime companions](#infinitime-companions) · [Vendor app replacements](#vendor-app-replacements) · [Pebble tooling](#pebble-tooling) · [watchOS](#watchos) · [Pebble companions](#pebble-companions) · [Zepp OS](#zepp-os) · [HarmonyOS / Huawei](#harmonyos--huawei) · [AsteroidOS apps](#asteroidos-apps) · [AsteroidOS companions](#asteroidos-companions) · [Pebble apps](#pebble-apps) · [SuuntoPlus](#suuntoplus) · [Watch-face tools](#watch-face-tools) · [Tizen](#tizen) · [Fossil](#fossil) · [Bangle.js companions](#banglejs-companions) · [Gadgetbridge](#gadgetbridge) · [wasp-os](#wasp-os) · [Xiaomi](#xiaomi) · [ZSWatch](#zswatch) · [Clinical](#clinical) · [Earbuds](#earbuds) · [ESP32 and DIY watches](#esp32-and-diy-watches) · [Moyoung / Da Fit](#moyoung--da-fit) · [Oppo](#oppo) · [Study apps](#study-apps) · [Xiaomi Vela and Mi Band](#xiaomi-vela-and-mi-band)
+[Garmin Connect IQ](#garmin-connect-iq) · [Bangle.js apps](#banglejs-apps) · [Raw sensor loggers](#raw-sensor-loggers) · [Wear OS](#wear-os) · [Fitbit OS](#fitbit-os) · [Garmin Connect IQ tooling](#garmin-connect-iq-tooling) · [Vendor app replacements](#vendor-app-replacements) · [InfiniTime companions](#infinitime-companions) · [Pebble tooling](#pebble-tooling) · [watchOS](#watchos) · [Pebble companions](#pebble-companions) · [Zepp OS](#zepp-os) · [HarmonyOS / Huawei](#harmonyos--huawei) · [AsteroidOS apps](#asteroidos-apps) · [AsteroidOS companions](#asteroidos-companions) · [Pebble apps](#pebble-apps) · [SuuntoPlus](#suuntoplus) · [Watch-face tools](#watch-face-tools) · [Tizen](#tizen) · [Fossil](#fossil) · [Bangle.js companions](#banglejs-companions) · [Gadgetbridge](#gadgetbridge) · [wasp-os](#wasp-os) · [Xiaomi](#xiaomi) · [ZSWatch](#zswatch) · [Clinical](#clinical) · [Earbuds](#earbuds) · [ESP32 and DIY watches](#esp32-and-diy-watches) · [Moyoung / Da Fit](#moyoung--da-fit) · [Oppo](#oppo) · [Study apps](#study-apps) · [Suunto](#suunto) · [Xiaomi Vela and Mi Band](#xiaomi-vela-and-mi-band)
 
 ## Garmin Connect IQ
 
@@ -170,6 +170,7 @@ Open apps that run on a watch or on its phone companion.
 | [Sensor Data Logger (Android Wear)](https://github.com/Steppschuh/Sensor-Data-Logger) | Android Wear app that records and plots every sensor on the watch, with phone-side export. | Wear OS watches, Wear OS | Apache-2.0 | 210 | 2025-09 |
 | [AndroidWearMotionSensors](https://github.com/estherjk/AndroidWearMotionSensors) (quiet) | Example of reading the accelerometer and gyroscope on an Android Wear watch. | Wear OS watches | MIT | 112 | 2017-12 |
 | [MotionCollector](https://github.com/degtiarev/MotionCollector) (quiet) | iPhone and Apple Watch app that records accelerometer, gyroscope and magnetometer data for research. | Apple Watch, iPhone | MIT | 110 | 2023-04 |
+| [sleep_accel](https://github.com/ojwalch/sleep_accel) (quiet) | Swift app that records acceleration from an Apple Watch during sleep, used to collect the Sleep-Accel datasets. | Apple Watch | unknown | 71 | 2024-02 |
 | [Colmi R02 raw data logging](https://github.com/edgeimpulse/example-data-collection-colmi-r02) | Edge Impulse script that logs raw accelerometer and PPG data from a stock Colmi R02 ring over Bluetooth. | Colmi R02 | BSD-3-Clause-Clear | 70 | 2026-07 |
 | [Pebble Health Export](https://github.com/faelys/pebble-health-export) (archived) | Pebble app that pulls all the raw minute-level Pebble Health records off the watch and posts them to your own web server. | Pebble, Pebble Time, Pebble Time Steel, Pebble 2 | ISC | 54 | 2024-06 |
 | [WearOSSensors](https://github.com/GeoTecINIT/WearOSSensors) | Research library for reliable, concurrent collection of accelerometer, gyroscope, magnetometer, heart-rate and location data on Wear OS. | Wear OS watches, Pixel Watch, Galaxy Watch4, TicWatch | Apache-2.0 | 41 | 2026-01 |
@@ -181,6 +182,7 @@ Open apps that run on a watch or on its phone companion.
 | [Logger-Watch](https://github.com/Shakshi3104/Logger-Watch) (quiet) | SwiftUI Apple Watch app that records accelerometer data. | Apple Watch | MIT | 14 | 2021-08 |
 | [SwingMonitorApp](https://github.com/robandrews/SwingMonitorApp) (quiet) | Apple Watch app that captures accelerometer and gyroscope data around a detected golf swing. | Apple Watch | unknown | 12 | 2019-01 |
 | [iPhone Apple Watch Sensor Monitor](https://github.com/amin-hamidi/iPhoneAppleWatchSensorMonitor) (quiet) | Apple Watch and iOS app pair that shows heart rate, motion and location from the watch in real time. | Apple Watch | unknown | 11 | 2020-03 |
+| [GalaxyPPG-Logger](https://github.com/Kaist-ICLab/GalaxyPPG-Logger) | Data logger for Galaxy watches used to record the GalaxyPPG dataset through Samsung's sensor SDK. | Samsung Galaxy Watch 5 | unknown | 10 | 2025-06 |
 | [RawLogger (Connect IQ)](https://github.com/cedric-dufour/connectiq-app-rawlogger) (archived) | Connect IQ app that records unprocessed system, position, sensor and activity values into the activity FIT file for analysis. | Garmin Connect IQ watches, Garmin | GPL-3.0 | 10 | 2026-11 |
 | [Sensor-App](https://github.com/Volker88/Sensor-App) | iOS and watchOS app that shows and logs every available sensor. | Apple Watch, iPhone | MIT | 10 | 2026-11 |
 | [AppleRawData](https://github.com/snphan/AppleRawData) (quiet) | Apple Watch app that captures heart rate (about 0.2 Hz) and accelerometer data up to 100 Hz. | Apple Watch | unknown | 9 | 2022-06 |
@@ -212,6 +214,8 @@ Open apps that run on a watch or on its phone companion.
 | [waspOsSD (OpenSeizureDetector)](https://github.com/OpenSeizureDetector/waspOsSD) (quiet) | Proof-of-concept wasp-os app that sends accelerometer and heart-rate data to the OpenSeizureDetector phone app. | PineTime, P8 | GPL-3.0 | 1 | 2024-01 |
 | [wearable-sensor-data](https://github.com/m-lomba/wearable-sensor-data) | Wear OS and phone app pair that streams accelerometer, gyroscope and heart rate from the watch. | Wear OS watches | unknown | 1 | 2026-08 |
 | [Garmin vivoactive HR accelerometer sender](https://github.com/nubissurveying/Garmin_vivoactiveHR) (quiet) | Connect IQ app that sends accelerometer data from a vivoactive HR to a paired phone app. | Garmin vivoactive HR | unknown | 0 | 2018-05 |
+| [Slog](https://github.com/zfzhong/Slog) | Fitbit OS app that records raw accelerometer, gyroscope and magnetometer samples on Fitbit watches for research studies. | Fitbit Sense | unknown | 0 | 2026-09 |
+| [Slogger](https://github.com/zfzhong/slogger) | Wear OS app that records raw accelerometer, gyroscope and heart rate on Pixel and Galaxy watches and uploads files to a study server. | Google Pixel Watch, Samsung Galaxy Watch | unknown | 0 | 2026-09 |
 | [Bangle.js Acceleration Data Provider](https://github.com/espruino/BangleApps/tree/master/apps/accelsender) | Widget that streams accelerometer and heart-rate data from the watch over Bluetooth. | Bangle.js 2, Bangle.js 1 | MIT |  |  |
 | [Bangle.js Acceleration Logger](https://github.com/espruino/BangleApps/tree/master/apps/accellog) | Logs X/Y/Z acceleration to a CSV file on the watch for download. | Bangle.js 2, Bangle.js 1 | MIT |  |  |
 | [Bangle.js Acceleration Recorder](https://github.com/espruino/BangleApps/tree/master/apps/accelrec) | Records two-second bursts of 100 Hz acceleration after movement starts and exports them. | Bangle.js 2 | MIT |  |  |
@@ -247,11 +251,13 @@ Open apps that run on a watch or on its phone companion.
 | [WearVibe](https://github.com/mitmedialab/WearVibe) (quiet) | MIT Media Lab Wear OS app that delivers rhythmic haptic cues to help attention. | Wear OS watches | MIT | 11 | 2024-10 |
 | [HrmApp](https://github.com/StanleyMasinde/HrmApp) | Wear OS app that turns the watch into a standard BLE heart-rate sensor for other devices. | Wear OS watches | MIT | 8 | 2026-04 |
 | [OpenPulse](https://github.com/shinytoaster/OpenPulse) | Wear OS app that broadcasts the watch's heart rate as a standalone BLE strap for bike computers and gym gear. | Wear OS watches | GPL-3.0 | 8 | 2026-06 |
+| [ppg (Flutter plugin)](https://github.com/kuprel/ppg_plugin) (quiet) | Flutter plugin that streams the raw PPG sensor on older Wear OS watches; its author tried it on Fossil Sport and Fossil Gen 5. | Fossil Sport, Fossil Gen 5 | BSD-3-Clause | 7 | 2019-12 |
 | [heartsock-app](https://github.com/Gawdl3y/heartsock-app) (quiet) | Wear OS app that sends heart-rate readings from a watch to a Heartsock server. | heart-rate | unknown | 5 | 2023-05 |
 | [PixelBridge](https://github.com/chluehr/pixelbridge) | Wear OS app that poses as a Bangle.js so unmodified Gadgetbridge can push phone notifications to a Pixel Watch without Google services. | Google Pixel Watch | Apache-2.0 | 4 | 2026-07 |
 | [DieselBridge](https://github.com/A-Australian/dieselbridge) | Backport of PixelBridge to Wear OS 2 watches, letting Gadgetbridge send notifications through the Bangle.js protocol. | Wear OS 2 watches | Apache-2.0 | 3 | 2026-08 |
 | [sport-logger](https://github.com/long2know/sport-logger) | Wear OS workout recorder for heart rate, GPS and steps with TCX export. | Wear OS watches | Apache-2.0 | 3 | 2026-10 |
 | [HrBroadcast](https://github.com/Dimlos-jp/HrBroadcast) | Galaxy Watch app that broadcasts heart rate as a standard BLE heart-rate monitor. | Samsung Galaxy Watch, Galaxy Watch4, Galaxy Watch5, Galaxy Watch6, Galaxy Watch7 | MIT | 2 | 2026-11 |
+| [SleepLogger for Pixel Watch](https://github.com/aswetlow/sleeptracker) | Wear OS app that logs motion, heart rate and, on the Pixel Watch, the undocumented raw optical sensor and ECG electrode overnight, with analysis tools. | Google Pixel Watch | MIT | 0 | 2026-11 |
 
 ## Fitbit OS
 
@@ -278,6 +284,7 @@ Open apps that run on a watch or on its phone companion.
 | [colorfulface](https://github.com/Mayer-Studios/colorfulface) (quiet) | Clockface showing time, date, weather, heart rate and activity stats on Fitbit watches. | Fitbit Ionic, Fitbit Versa | MIT | 6 | 2018-08 |
 | [Fitbit clock face (smirko)](https://github.com/smirko-dev/fitbit-clockface) (quiet) | Open Fitbit clock face showing health stats. | Fitbit Versa, Fitbit Versa 2, Fitbit Versa 3, Fitbit Sense, Fitbit Ionic | MIT | 4 | 2022-11 |
 | [air-signals](https://github.com/yashsharan0805/air-signals) | Android app for per-app notification vibration on Fitbit Air. | Fitbit Air | MIT | 3 | 2026-11 |
+| [Slog_HR (Fitbit raw logger)](https://github.com/ACOI-UofSC/Slog_HR) | Research team's own Fitbit app used to record and export raw accelerometer from Fitbit Sense watches at 50 Hz. | Fitbit Sense | unknown | 0 | 2026-09 |
 
 ## Garmin Connect IQ tooling
 
@@ -301,6 +308,27 @@ Open apps that run on a watch or on its phone companion.
 | [idea-monkeyc](https://github.com/dtretyakov/idea-monkeyc) | IntelliJ plugin for Connect IQ: Monkey C language, builds, simulator and debugger. | Garmin Connect IQ watches | Apache-2.0 | 2 | 2026-12 |
 | [connect-iq-mcp](https://github.com/idoo/connect-iq-mcp) | MCP server that lets coding assistants build and test Connect IQ projects. | Garmin Connect IQ watches, Garmin watches | MIT | 0 | 2026-12 |
 
+## Vendor app replacements
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [AmazMod](https://github.com/AmazMod/AmazMod) (archived) | Phone and watch app replacing notifications and adding features on Android-based Amazfit Pace, Stratos and Verge. | Amazfit Pace, Amazfit Stratos, Amazfit Verge | unknown | 400 | 2022-01 |
+| [CorosLink](https://github.com/JunAkerBuilds/CorosLink) | Desktop companion for COROS watches: music, maps, watch faces and training data. | COROS watches | MIT | 249 | 2026-12 |
+| [DT78 alternative app](https://github.com/fbiego/DT78-App-Android) (archived) | Android app replacing the vendor app for DT78, DT92 and DT66 watches. | DT78, DT92, DT66 | MIT | 55 | 2023-06 |
+| [freeband](https://github.com/cobanov/freeband) | iPhone app that reads a Xiaomi Smart Band 10 without Mi Fitness or a Xiaomi account. | Xiaomi Smart Band 10 | MIT | 33 | 2026-11 |
+| [garmin-bridge](https://github.com/wh1le/garmin-bridge) | Linux tool that syncs weather, calendar and alarms to a Garmin Fenix over its reverse-engineered BLE protocol, no phone needed. | Garmin Fenix | AGPL-3.0 | 22 | 2026-10 |
+| [Huawei watch sideload for iOS](https://github.com/burak4arslan/huawei-watch-sideload-ios) | Installs custom watch faces, apps and music on Huawei watches from an iPhone. | Huawei Watch (HarmonyOS), Huawei Watch GT (Lite Wearable), Huawei | AGPL-3.0 | 19 | 2026-12 |
+| [galaxy-health-bridge](https://github.com/piyush140104/galaxy-health-bridge) | Syncs a Galaxy Watch's health data into Apple Health over Bluetooth with no cloud. | Samsung Galaxy Watch, Galaxy Watch4, Galaxy Watch5, Galaxy Watch6, Galaxy Watch7, Galaxy Watch | MIT | 9 | 2026-06 |
+| [HuaFetch](https://github.com/Keddnyo/HuaFetch) | Utility that fetches the pairing key of Huami (Amazfit, Mi Band) devices so open companions can connect. | Amazfit, Xiaomi Mi Band, Amazfit Bip, Xiaomi Mi Band 6 | MIT | 9 | 2025-09 |
+| [Harmony watch assistant](https://github.com/fanyantao4110/harmony-watch-assistant) | Third-party Android tool for installing apps and watch faces on Huawei/HarmonyOS watches, with local HAP signing. | Huawei Watch (HarmonyOS), Huawei Watch GT (Lite Wearable), Huawei | Apache-2.0 | 8 | 2026-11 |
+| [galaxy-wristore](https://github.com/Arik39/galaxy-wristore) | Installs, backs up and restores watch faces and apps on Tizen Galaxy Watches and Gear without the Galaxy Store. | Samsung Gear S2, Samsung Gear S3, Samsung Galaxy Watch (Tizen) | Apache-2.0 | 7 | 2026-11 |
+| [Amazfit GTR 2e companion](https://github.com/VikasTiwari199915/Amazfit-GTR-2e) | Open Android companion app for the Amazfit GTR 2e that syncs data without the Zepp app. | Amazfit GTR 2e | AGPL-3.0 | 5 | 2026-08 |
+| [WearBridge](https://github.com/799953468/WearBrigde) | Galaxy Watch tools for non-Samsung Android phones, including Samsung Health data export. | Samsung Galaxy Watch | GPL-3.0 | 5 | 2026-12 |
+| [qcywatch-android](https://github.com/DhrubaDC1/qcywatch-android) | Open replacement for the QCY app that moves steps, heart rate and workouts from a QCY Watch GT2 into Health Connect. | QCY Watch GT2 | MIT | 3 | 2026-10 |
+| [Herold](https://github.com/chackrahunter/herold) | Runs a Galaxy Watch with an iPhone and no Google or Samsung account, including health sensors. | Samsung Galaxy Watch | MIT | 2 | 2026-09 |
+| [Galaxy Health Bridge](https://github.com/XmenS/galaxy-watch-iphone-bridge) | Wear OS app and iOS app that send steps, heart rate, calories, distance and floors from a Galaxy Watch to Apple Health over Bluetooth. | Samsung Galaxy Watch | MIT | 1 | 2026-08 |
+| [harbour-suuntosync](https://github.com/jarnose/harbour-suuntosync) | Sailfish OS app and daemon that sync a Suunto sports watch and push notifications to it. | Suunto sports watches | MIT | 1 | 2026-12 |
+
 ## InfiniTime companions
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -320,26 +348,6 @@ Open apps that run on a watch or on its phone companion.
 | [InfiniTime BLE-MIDI](https://codeberg.org/Luno/InfiniTime_ble-midi) | BLE-MIDI app for InfiniTime. | PineTime | unknown |  |  |
 | [InfiniTime sailing app](https://git.sr.ht/~bosco/infinitime-sail) | Sailing app and BLE service changes for InfiniTime on the PineTime. | PineTime | unknown |  |  |
 | [wasp-faces](https://gitlab.com/purlupar/wasp-faces) | Watch faces for wasp-os. | PineTime | unknown |  |  |
-
-## Vendor app replacements
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [AmazMod](https://github.com/AmazMod/AmazMod) (archived) | Phone and watch app replacing notifications and adding features on Android-based Amazfit Pace, Stratos and Verge. | Amazfit Pace, Amazfit Stratos, Amazfit Verge | unknown | 400 | 2022-01 |
-| [CorosLink](https://github.com/JunAkerBuilds/CorosLink) | Desktop companion for COROS watches: music, maps, watch faces and training data. | COROS watches | MIT | 249 | 2026-12 |
-| [DT78 alternative app](https://github.com/fbiego/DT78-App-Android) (archived) | Android app replacing the vendor app for DT78, DT92 and DT66 watches. | DT78, DT92, DT66 | MIT | 55 | 2023-06 |
-| [freeband](https://github.com/cobanov/freeband) | iPhone app that reads a Xiaomi Smart Band 10 without Mi Fitness or a Xiaomi account. | Xiaomi Smart Band 10 | MIT | 33 | 2026-11 |
-| [garmin-bridge](https://github.com/wh1le/garmin-bridge) | Linux tool that syncs weather, calendar and alarms to a Garmin Fenix over its reverse-engineered BLE protocol, no phone needed. | Garmin Fenix | AGPL-3.0 | 22 | 2026-10 |
-| [Huawei watch sideload for iOS](https://github.com/burak4arslan/huawei-watch-sideload-ios) | Installs custom watch faces, apps and music on Huawei watches from an iPhone. | Huawei Watch (HarmonyOS), Huawei Watch GT (Lite Wearable), Huawei | AGPL-3.0 | 19 | 2026-12 |
-| [galaxy-health-bridge](https://github.com/piyush140104/galaxy-health-bridge) | Syncs a Galaxy Watch's health data into Apple Health over Bluetooth with no cloud. | Samsung Galaxy Watch, Galaxy Watch4, Galaxy Watch5, Galaxy Watch6, Galaxy Watch7, Galaxy Watch | MIT | 9 | 2026-06 |
-| [HuaFetch](https://github.com/Keddnyo/HuaFetch) | Utility that fetches the pairing key of Huami (Amazfit, Mi Band) devices so open companions can connect. | Amazfit, Xiaomi Mi Band, Amazfit Bip, Xiaomi Mi Band 6 | MIT | 9 | 2025-09 |
-| [Harmony watch assistant](https://github.com/fanyantao4110/harmony-watch-assistant) | Third-party Android tool for installing apps and watch faces on Huawei/HarmonyOS watches, with local HAP signing. | Huawei Watch (HarmonyOS), Huawei Watch GT (Lite Wearable), Huawei | Apache-2.0 | 8 | 2026-11 |
-| [galaxy-wristore](https://github.com/Arik39/galaxy-wristore) | Installs, backs up and restores watch faces and apps on Tizen Galaxy Watches and Gear without the Galaxy Store. | Samsung Gear S2, Samsung Gear S3, Samsung Galaxy Watch (Tizen) | Apache-2.0 | 7 | 2026-11 |
-| [Amazfit GTR 2e companion](https://github.com/VikasTiwari199915/Amazfit-GTR-2e) | Open Android companion app for the Amazfit GTR 2e that syncs data without the Zepp app. | Amazfit GTR 2e | AGPL-3.0 | 5 | 2026-08 |
-| [WearBridge](https://github.com/799953468/WearBrigde) | Galaxy Watch tools for non-Samsung Android phones, including Samsung Health data export. | Samsung Galaxy Watch | GPL-3.0 | 5 | 2026-12 |
-| [qcywatch-android](https://github.com/DhrubaDC1/qcywatch-android) | Open replacement for the QCY app that moves steps, heart rate and workouts from a QCY Watch GT2 into Health Connect. | QCY Watch GT2 | MIT | 3 | 2026-10 |
-| [Herold](https://github.com/chackrahunter/herold) | Runs a Galaxy Watch with an iPhone and no Google or Samsung account, including health sensors. | Samsung Galaxy Watch | MIT | 2 | 2026-09 |
-| [harbour-suuntosync](https://github.com/jarnose/harbour-suuntosync) | Sailfish OS app and daemon that sync a Suunto sports watch and push notifications to it. | Suunto sports watches | MIT | 1 | 2026-12 |
 
 ## Pebble tooling
 
@@ -564,6 +572,12 @@ Open apps that run on a watch or on its phone companion.
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [ENGAGE-HF-iOS](https://github.com/SchmiedmayerLab/ENGAGE-HF-iOS) | iOS study app recording Bluetooth vitals for a heart-failure trial, from Stanford Spezi. | Apple Watch | MIT | 8 | 2026-12 |
+
+## Suunto
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [suuntopo](https://github.com/aabbeell/suuntopo) | Climbing topo app for Suunto watches (SuuntoPlus) with a browser topo editor and tools to load it on the watch. | Suunto | unknown | 1 | 2026-10 |
 
 ## Xiaomi Vela and Mi Band
 

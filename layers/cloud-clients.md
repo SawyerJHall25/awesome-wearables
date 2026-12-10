@@ -2,9 +2,9 @@
 
 Code that reads a vendor's cloud, an export file or the phone's health store.
 
-712 projects in 42 groups. Generated from [`data/projects/cloud-clients.jsonl`](../data/projects/cloud-clients.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+716 projects in 44 groups. Generated from [`data/projects/cloud-clients.jsonl`](../data/projects/cloud-clients.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[Apple](#apple) · [Garmin](#garmin) · [Google](#google) · [FIT](#fit) · [Oura](#oura) · [Multi-vendor](#multi-vendor) · [WHOOP](#whoop) · [Health stores](#health-stores) · [Strava](#strava) · [Withings](#withings) · [Samsung](#samsung) · [Polar](#polar) · [Scales](#scales) · [Health Connect](#health-connect) · [Huawei](#huawei) · [Zepp](#zepp) · [Suunto](#suunto) · [Xiaomi](#xiaomi) · [Eight Sleep](#eight-sleep) · [Gadgetbridge database](#gadgetbridge-database) · [COROS](#coros) · [Ultrahuman](#ultrahuman) · [Hevy](#hevy) · [Peloton](#peloton) · [Auth keys](#auth-keys) · [Emfit](#emfit) · [Sleep as Android](#sleep-as-android) · [Wahoo](#wahoo) · [Zwift](#zwift) · [Kardia](#kardia) · [Sleep Number](#sleep-number) · [Activity files](#activity-files) · [Beddit](#beddit) · [Datasets](#datasets) · [Empatica](#empatica) · [intervals.icu](#intervalsicu) · [Live heart rate](#live-heart-rate) · [Omron](#omron) · [Rings](#rings) · [Sleeptracker](#sleeptracker) · [Strong](#strong) · [TrainingPeaks](#trainingpeaks)
+[Apple](#apple) · [Garmin](#garmin) · [Google](#google) · [FIT](#fit) · [Oura](#oura) · [Multi-vendor](#multi-vendor) · [WHOOP](#whoop) · [Health stores](#health-stores) · [Strava](#strava) · [Withings](#withings) · [Samsung](#samsung) · [Polar](#polar) · [Scales](#scales) · [Health Connect](#health-connect) · [Huawei](#huawei) · [Zepp](#zepp) · [Suunto](#suunto) · [Xiaomi](#xiaomi) · [Eight Sleep](#eight-sleep) · [Gadgetbridge database](#gadgetbridge-database) · [COROS](#coros) · [Ultrahuman](#ultrahuman) · [Auth keys](#auth-keys) · [Hevy](#hevy) · [Peloton](#peloton) · [Emfit](#emfit) · [Sleep as Android](#sleep-as-android) · [Wahoo](#wahoo) · [Zwift](#zwift) · [Kardia](#kardia) · [Sleep Number](#sleep-number) · [Activity files](#activity-files) · [Apple Health export](#apple-health-export) · [Beddit](#beddit) · [Biostrap](#biostrap) · [Datasets](#datasets) · [Empatica](#empatica) · [intervals.icu](#intervalsicu) · [Live heart rate](#live-heart-rate) · [Omron](#omron) · [Rings](#rings) · [Sleeptracker](#sleeptracker) · [Strong](#strong) · [TrainingPeaks](#trainingpeaks)
 
 ## Apple
 
@@ -188,6 +188,7 @@ Code that reads a vendor's cloud, an export file or the phone's health store.
 | [runtastic-gpx-converter](https://github.com/GiacomoGarbin/runtastic-gpx-converter) (quiet) | Converts Runtastic (Adidas Running) account exports to GPX files for Garmin Connect. | Runtastic | unknown | 8 | 2024-07 |
 | [garmin-connect-sdk](https://github.com/marcel-tuinstra/garmin-connect-sdk) | Unofficial TypeScript SDK for reading your own Garmin Connect data. | Garmin watches | unknown | 7 | 2026-12 |
 | [GarminCSVr](https://github.com/quantixed/GarminCSVr) | R code that processes Garmin Connect CSV exports. | Garmin | GPL-3.0 | 7 | 2026-09 |
+| [garth-ng](https://github.com/cyberfossa/garth-ng) | Maintained fork of the deprecated garth library that restores Garmin Connect sign-in and keeps the same import name. | Garmin | MIT, credentialed | 7 | 2026-09 |
 | [Garmin PT workout generator](https://github.com/tylergpeterson-endurance/garmin-pt-workout-generator) | Chrome extension that generates Garmin FIT workout files for physical-therapy exercises. | Garmin | MIT | 6 | 2026-09 |
 | [garmin-analysis](https://github.com/unboagable/garmin-analysis) | Pipeline that turns GarminDB exports into SQLite health metrics, with anomaly detection and plots. | Garmin | MIT | 6 | 2026-07 |
 | [garmin-runner](https://github.com/Lallassu/garmin-runner) | Overlays stats from Garmin watch data onto running videos. | Garmin | AGPL-3.0 | 6 | 2026-12 |
@@ -527,12 +528,12 @@ Code that reads a vendor's cloud, an export file or the phone's health store.
 | [Plugin.Maui.Health](https://github.com/0xc3u/Plugin.Maui.Health) | .NET MAUI plugin reading and writing HealthKit and Health Connect data. | Apple Watch, Android | MIT | 15 | 2026-11 |
 | [@mbdayo/react-native-health-kits](https://github.com/dayaki/react-native-health-kits) | Unified React Native interface for reading steps and health data from Health Connect and HealthKit. | steps | MIT | 11 | 2026-08 |
 | [health-and-exercise-app](https://github.com/erayfazilordanuc/health-and-exercise-app) | Patient-focused mobile app with live Health Connect and HealthKit tracking. | Android, Apple Watch | MIT | 9 | 2026-09 |
+| [rn-apple-healthkit-healthrecords](https://github.com/calebmackdavenport/rn-apple-healthkit-healthrecords) (quiet) | React Native package for reading Apple HealthKit data, including health records. |  | MIT | 7 | 2019-06 |
 | [health_fit](https://github.com/AfriwanAhda/health_fit) | Flutter plugin that reads and writes health data in Apple HealthKit and Google Fit. | Apple Health, Google Fit | MIT | 5 | 2026-03 |
 | [mhealthdata](https://github.com/timpyrkov/mhealthdata) | Parsers for data exported from mobile and wearable health apps. |  | MIT | 5 | 2026-12 |
 | [rn-healthkit](https://github.com/ErlichChen/react-native-healthkit) (quiet) | React Native HealthKit module that reads and saves health data on iOS. |  | ISC | 5 | 2018-11 |
+| [@kayzmann/expo-healthkit](https://github.com/Kayz-mann/expo-healthkit) | Expo module that reads over 50 health metrics from Apple HealthKit, built with Swift and TypeScript. |  | MIT | 3 | 2026-10 |
 | [pulsecommit](https://github.com/gaiverrr/pulsecommit) | iOS app that exports Apple Health data to a user's own GitHub repo or Telegram chat, with no backend. |  | MIT | 1 | 2026-12 |
-| [@kayzmann/expo-healthkit](https://github.com/Kayz-mann/expo-healthkit) | Expo module that reads over 50 health metrics from Apple HealthKit, built with Swift and TypeScript. |  | MIT |  |  |
-| [rn-apple-healthkit-healthrecords](https://github.com/calebmackdavenport/rn-apple-healthkit-healthrecords) | React Native package for reading Apple HealthKit data, including health records. |  | MIT |  |  |
 | [apple-health-rust](https://crates.io/crates/apple-health-rust) | Streaming converter from an Apple Health export.xml file into SQLite, with Node and Python bindings. | Apple Health | MIT |  |  |
 | [Cairn](https://f-droid.org/packages/com.luminaapps.cairn) | Reads Apple Health or Health Connect and saves the data as Open mHealth JSON files in the user's own Nextcloud. |  | MIT |  |  |
 | [leptoskit_plugin_health](https://crates.io/crates/leptoskit_plugin_health) | Reads heart rate, sleep and steps from Health Connect and HealthKit in LeptosKit apps. | heart-rate, sleep, steps | Unlicense |  |  |
@@ -790,6 +791,15 @@ Code that reads a vendor's cloud, an export file or the phone's health store.
 | [ultrahuman_api_client](https://github.com/bueckerlars/ultrahuman_api_client) | Python client for the Ultrahuman Partner API. | Ultrahuman Ring Air | MIT | 1 | 2026-01 |
 | [ioBroker.ultrahuman](https://github.com/SmarterPapa/ioBroker.ultrahuman) | ioBroker adapter for Ultrahuman ring sleep, heart rate, HRV, SpO2, temperature and activity. | Ultrahuman Ring Air | MIT | 0 | 2026-12 |
 
+## Auth keys
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Xiaomi Cloud Tokens Extractor](https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor) | Pulls device tokens and BLE encryption keys for all devices on a Xiaomi cloud account, which newer Xiaomi wearables need for Gadgetbridge. | Xiaomi | MIT | 5k | 2025-11 |
+| [WatchAuthenticator](https://github.com/dakhnod/WatchAuthenticator) | Android app that fetches the shared key of Fossil Hybrid HR and similar watches from the vendor account. | Fossil Hybrid HR | unknown | 29 | 2026-03 |
+| [Zelp](https://github.com/otaj/zelp) | Android app that signs in to an Amazfit/Zepp account to fetch Gadgetbridge pairing keys, GPS assistance files and firmware. | Amazfit | GPL-3.0, credentialed | 7 | 2026-11 |
+| [huami-token](https://codeberg.org/argrento/huami-token) | Python script that logs into Zepp or Xiaomi servers with your own account and prints the Bluetooth key and AGPS files for your Huami devices. | Amazfit, Zepp OS, Mi Band | MIT |  |  |
+
 ## Hevy
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -807,14 +817,6 @@ Code that reads a vendor's cloud, an export file or the phone's health store.
 | [peloton-client-library](https://github.com/geudrik/peloton-client-library) (quiet) | Python client for parts of the unofficial Peloton API. | Peloton Bike, Peloton Tread | MIT | 231 | 2020-11 |
 | [homeassistant-peloton-sensor](https://github.com/edwork/homeassistant-peloton-sensor) | Home Assistant integration (HACS default) with live Peloton workout sensors. | Peloton Bike | Apache-2.0 | 103 | 2026-12 |
 | [pylotoncycle](https://github.com/justmedude/pylotoncycle) | Python library for fetching Peloton workout data. | Peloton Bike, Peloton Tread | BSD-2-Clause | 59 | 2026-07 |
-
-## Auth keys
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [Xiaomi Cloud Tokens Extractor](https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor) | Pulls device tokens and BLE encryption keys for all devices on a Xiaomi cloud account, which newer Xiaomi wearables need for Gadgetbridge. | Xiaomi | MIT | 5k | 2025-11 |
-| [WatchAuthenticator](https://github.com/dakhnod/WatchAuthenticator) | Android app that fetches the shared key of Fossil Hybrid HR and similar watches from the vendor account. | Fossil Hybrid HR | unknown | 29 | 2026-03 |
-| [huami-token](https://codeberg.org/argrento/huami-token) | Python script that logs into Zepp or Xiaomi servers with your own account and prints the Bluetooth key and AGPS files for your Huami devices. | Amazfit, Zepp OS, Mi Band | MIT |  |  |
 
 ## Emfit
 
@@ -868,11 +870,23 @@ Code that reads a vendor's cloud, an export file or the phone's health store.
 | --- | --- | --- | --- | ---: | --- |
 | [ts-health](https://github.com/stacksjs/ts-health) | TypeScript library for health, fitness and smartwatch data from Apple Health and Fitbit. | Apple Watch, Fitbit | MIT | 5 | 2026-12 |
 
+## Apple Health export
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Apple Health Data Pipeline](https://github.com/messeb/py-apple-health-data-pipeline) | Turns an Apple Health export into tables, an app and forecasts, including a zero-shot run of the Chronos-Bolt pretrained model on resting heart rate and HRV. | Apple Watch, iPhone | MIT | 0 | 2026-10 |
+
 ## Beddit
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [beddit-python](https://github.com/giginet/beddit-python) (quiet) | Python client for the Beddit sleep tracker API. | Beddit 3 | MIT | 10 | 2017-02 |
+
+## Biostrap
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [pyostrap](https://github.com/uwmadison-chm/pyostrap) | Python wrapper for the Biostrap API from a university research lab, published on PyPI. | Biostrap | MIT, credentialed | 0 | 2026-09 |
 
 ## Datasets
 

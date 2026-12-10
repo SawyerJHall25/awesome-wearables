@@ -2,9 +2,9 @@
 
 Code that talks to a device directly, over Bluetooth, USB or the files it stores.
 
-380 projects in 62 groups. Generated from [`data/projects/device-clients.jsonl`](../data/projects/device-clients.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+393 projects in 67 groups. Generated from [`data/projects/device-clients.jsonl`](../data/projects/device-clients.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[BLE](#ble) · [WHOOP](#whoop) · [Polar](#polar) · [Xiaomi](#xiaomi) · [Garmin](#garmin) · [ANT](#ant) · [Rings](#rings) · [Scales](#scales) · [Gadgetbridge forks](#gadgetbridge-forks) · [Fitness equipment](#fitness-equipment) · [Movesense](#movesense) · [Omron](#omron) · [Oura](#oura) · [Suunto](#suunto) · [Eight Sleep](#eight-sleep) · [Google](#google) · [Other devices](#other-devices) · [Samsung](#samsung) · [Zepp](#zepp) · [Concept2](#concept2) · [Wellue](#wellue) · [EEG](#eeg) · [Contec](#contec) · [Empatica](#empatica) · [RingConn](#ringconn) · [Withings](#withings) · [EMG](#emg) · [Huawei](#huawei) · [Reverse engineering](#reverse-engineering) · [SDK](#sdk) · [Wahoo](#wahoo) · [Android](#android) · [Bangle.js](#banglejs) · [Beurer](#beurer) · [Bike computers](#bike-computers) · [Biopotential](#biopotential) · [Biosignal boards](#biosignal-boards) · [Biosignals](#biosignals) · [Casio](#casio) · [Clone watches](#clone-watches) · [COROS](#coros) · [DIY sensors](#diy-sensors) · [FitPro](#fitpro) · [Fossil](#fossil) · [IMU](#imu) · [Kardia](#kardia) · [Masimo](#masimo) · [Medisana](#medisana) · [Meta glasses](#meta-glasses) · [Microlife](#microlife) · [Moyoung / Da Fit](#moyoung--da-fit) · [Multi-vendor](#multi-vendor) · [Peloton](#peloton) · [PineTime](#pinetime) · [Pulse oximeter](#pulse-oximeter) · [Qardio](#qardio) · [Research sensors](#research-sensors) · [ROS](#ros) · [Samsung Galaxy Buds](#samsung-galaxy-buds) · [Shimmer](#shimmer) · [Sleep as Android](#sleep-as-android) · [Sport trackers](#sport-trackers)
+[BLE](#ble) · [Polar](#polar) · [WHOOP](#whoop) · [Xiaomi](#xiaomi) · [Garmin](#garmin) · [ANT](#ant) · [Rings](#rings) · [Scales](#scales) · [Gadgetbridge forks](#gadgetbridge-forks) · [Fitness equipment](#fitness-equipment) · [Movesense](#movesense) · [Omron](#omron) · [Oura](#oura) · [Suunto](#suunto) · [Eight Sleep](#eight-sleep) · [Google](#google) · [Other devices](#other-devices) · [Samsung](#samsung) · [Zepp](#zepp) · [Concept2](#concept2) · [Wellue](#wellue) · [EEG](#eeg) · [Contec](#contec) · [Empatica](#empatica) · [RingConn](#ringconn) · [Withings](#withings) · [Apple Watch](#apple-watch) · [EMG](#emg) · [Huawei](#huawei) · [Reverse engineering](#reverse-engineering) · [SDK](#sdk) · [Wahoo](#wahoo) · [Wellue / Viatom](#wellue--viatom) · [Android](#android) · [Bangle.js](#banglejs) · [Beurer](#beurer) · [Bike computers](#bike-computers) · [Biopotential](#biopotential) · [Biosignal boards](#biosignal-boards) · [Biosignals](#biosignals) · [Biostrap](#biostrap) · [Casio](#casio) · [Clone watches](#clone-watches) · [COROS](#coros) · [DIY sensors](#diy-sensors) · [FitPro](#fitpro) · [Fossil](#fossil) · [Gadgetbridge consumers](#gadgetbridge-consumers) · [IMU](#imu) · [Kardia](#kardia) · [Masimo](#masimo) · [Medisana](#medisana) · [Meta glasses](#meta-glasses) · [Microlife](#microlife) · [Moyoung / Da Fit](#moyoung--da-fit) · [Multi-vendor](#multi-vendor) · [Peloton](#peloton) · [PineTime](#pinetime) · [Pulse oximeter](#pulse-oximeter) · [Qardio](#qardio) · [Research sensors](#research-sensors) · [ROS](#ros) · [Samsung Galaxy Buds](#samsung-galaxy-buds) · [Shimmer](#shimmer) · [Sleep as Android](#sleep-as-android) · [Sport trackers](#sport-trackers) · [Ultrahuman](#ultrahuman)
 
 ## BLE
 
@@ -72,6 +72,45 @@ Code that talks to a device directly, over Bluetooth, USB or the files it stores
 | [VitalWatch liquid-metal paper software](https://zenodo.org/doi/10.5281/zenodo.24420696) | Android and Qt software receiving ECG and other readings from a liquid-metal paper wearable sensor. | ecg | GPL-3.0 |  |  |
 | [ZephyrLogger](https://f-droid.org/packages/org.mcxa.zephyrlogger) | Logs heart rate from a Zephyr HxM chest strap straight to a text file for later analysis. | Zephyr HxM | Apache-2.0 |  |  |
 
+## Polar
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [polar-ble-sdk](https://github.com/polarofficial/polar-ble-sdk) | Polar's official Android and iOS SDK for streaming heart rate, RR intervals, raw ECG, PPG, accelerometer and gyroscope from Polar sensors and watches. | Polar H10, Polar H9, Polar Verity Sense, Polar OH1, Polar 360, Polar Loop and 3 more | unknown | 780 | 2026-12 |
+| [cmaion/polar](https://github.com/cmaion/polar) | Ruby command-line tools that pull files from Polar watches over USB and decode training, daily activity, RR, sleep and Nightly Recharge data. | Polar M200, Polar M430, Polar V800, Polar Loop 2, Polar Ignite, Polar Vantage M and 3 more | unknown | 107 | 2026-11 |
+| [bleakheart](https://github.com/fsmeraldi/bleakheart) | Async Python Bluetooth heart-monitor library that also pulls raw ECG and accelerometer from Polar sensors. | Polar H10, Polar Verity Sense, Polar OH1 | MPL-2.0 | 79 | 2025-10 |
+| [v800_downloader](https://github.com/profanum429/v800_downloader) (quiet) | Downloads data files from a Polar V800 GPS watch over USB without Polar FlowSync. | Polar V800 | GPL-3.0 | 55 | 2022-09 |
+| [ecg-recorder-ios](https://github.com/poml88/ecg-recorder-ios) | Project page for an iOS ECG recorder app for the Polar H10. | Polar H10 | unknown | 44 | 2026-11 |
+| [polar-python](https://github.com/zHElEARN/polar-python) | Python library that connects to Polar devices over Bluetooth Low Energy using Bleak. | Polar | MIT | 42 | 2026-04 |
+| [PolarBand2lsl](https://github.com/markspan/PolarBand2lsl) (quiet) | Sends Polar H10 data to Lab Streaming Layer. | Polar H10 | GPL-3.0 | 39 | 2023-11 |
+| [polar-h10-ecg-viewer](https://github.com/RGreinacher/polar-h10-ecg-viewer) | Real-time ECG viewer and recorder for the Polar H10. | Polar H10 | MIT | 27 | 2026-07 |
+| [polarpy](https://github.com/wideopensource/polarpy) (quiet) | Python tools that read and fuse live PPG from a Polar OH1 and ECG from an H10. | Polar OH1, Polar H10 | unknown | 22 | 2023-03 |
+| [open-polar-h10-ecg-logger](https://github.com/lrq3000/open-polar-h10-ecg-logger) (quiet) | Open Android logger for the Polar H10's ECG and accelerometer. | Polar H10 | GPL-3.0 | 20 | 2020-12 |
+| [Fall-Detection-App](https://github.com/hwixley/Fall-Detection-App) (quiet) | iOS app that streams accelerometer and ECG from a Polar H10 into a fall-detection model. | Polar H10 | unknown | 18 | 2024-06 |
+| [KE.Net-ECG](https://github.com/KennethEvans/KE.Net-ECG) (quiet) | Android app that records ECG from a Polar H10. | Polar H10 | MIT | 18 | 2023-05 |
+| [polar-rcx5-datalink](https://github.com/purpledot/polar-rcx5-datalink) (quiet) | Command-line exporter for Polar RCX5 training sessions over the DataLink USB stick. | Polar RCX5 | Unlicense | 18 | 2019-08 |
+| [heart-alert-android](https://github.com/nikashitsa/heart-alert-android) | Android app that sounds an alert when heart rate goes above or below set limits. | Polar | MIT | 16 | 2026-11 |
+| [arctic](https://github.com/Roughsketch/arctic) (quiet) | Rust library for Polar Bluetooth heart-rate monitors including ECG and accelerometer streams. | Polar H10 | MIT | 15 | 2023-04 |
+| [PolarStrapBLE](https://github.com/Lawreros/PolarStrapBLE) (quiet) | C# program that connects to a Polar H10 over Bluetooth. | Polar H10 | unknown | 14 | 2019-06 |
+| [OpenHolter](https://github.com/JoonasFI/OpenHolter) | Open ECG recorder for the Polar H10 with beat analysis, posture and PDF reports. | Polar H10 | AGPL-3.0 | 13 | 2026-12 |
+| [polarmon](https://github.com/alkatrazstudio/polarmon) | Flutter app showing heart rate and ECG from a Polar H10. | Polar H10 | MPL-2.0 | 13 | 2026-02 |
+| [Polar-Flowlink-linux](https://github.com/samop/Polar-Flowlink-linux) (quiet) | Linux interface for the Polar FT60 and FT80 heart-rate monitors' FlowLink. | Polar FT60, Polar FT80 | GPL-3.0 | 12 | 2012-06 |
+| [Polar-Recorder-and-LSL-Restream](https://github.com/TomH1004/Polar-Recorder-and-LSL-Restream) | Records Polar sensors and restreams them to Lab Streaming Layer. | Polar H10, Polar Verity Sense | unknown | 8 | 2025-05 |
+| [pure-blue-heart](https://github.com/benwrk/pure-blue-heart) | Plain HTML5 Web Bluetooth ECG and HRV monitor for the Polar H10. | Polar H10 | Apache-2.0 | 7 | 2026-03 |
+| [PolarH10](https://github.com/MesmerPrism/PolarH10) | Windows tool for the Polar H10 without the Polar SDK, showing live HR, ECG and accelerometer. | Polar H10 | MIT | 6 | 2026-03 |
+| [polar-arctic](https://github.com/BeaconBrigade/polar-arctic) (quiet) | Cross-platform app that logs heart rate, RR intervals, ECG and accelerometer from Polar sensors. | Polar H10 | Apache-2.0 | 4 | 2023-07 |
+| [polar_hrm](https://github.com/purpl3F0x/polar_hrm) (quiet) | Python implementation of the Polar heart-rate sensor SDK protocol. | Polar H10, Polar OH1 | MIT | 3 | 2022-06 |
+| [ros_polar_h10](https://github.com/wonsu0513/ros_polar_h10) (quiet) | ROS package reading Polar H10 ECG. | Polar H10 | unknown | 3 | 2020-01 |
+| [polar-ble-tools](https://github.com/zyf0717/polar-ble-tools) | Python Bluetooth tools for Polar Loop Gen 2 and Verity Sense, including offline PMD recording. | Polar Loop, Polar Verity Sense | Apache-2.0 | 2 | 2026-09 |
+| [Polar-Python-SDK](https://github.com/PhelaPoscam/Polar-Python-SDK) | Python SDK for real-time Polar signal monitoring and plotting. | Polar H10, Polar Verity Sense | MIT | 2 | 2026-11 |
+| [polar_h10](https://github.com/ROSETEA-lab/polar_h10) | ROS 2 device driver for the Polar H10. | Polar H10 | unknown | 2 | 2026-03 |
+| [polar-h10-web](https://github.com/fstanis/polar-h10-web) | Browser Web Bluetooth reader for Polar H10 ECG. | Polar H10 | unknown | 1 | 2026-07 |
+| [CoreVitals](https://github.com/swiftraccoon/CoreVitals) | iOS app for the Polar H10 and greenTEG CORE sensor that keeps raw beat-to-beat series in Apple Health. | Polar H10, greenTEG CORE | MIT | 0 | 2026-07 |
+| [OpenECG](https://github.com/TennousuAthena/OpenECG) | iOS ECG lab for the Polar H10: records ECG and RR intervals, exports EDF and PDF, and saves beat-to-beat series to Apple Health. | Polar H10 | MIT | 0 | 2026-11 |
+| [arctic](https://crates.io/crates/arctic) | Rust library for connecting to Bluetooth Polar heart-rate monitors. | Polar | MIT |  |  |
+| [lib-polar-h10](https://crates.io/crates/lib-polar-h10) | Library that reads heart rate from a Polar H10 chest strap. | Polar H10 | MIT |  |  |
+| [polar-arctic](https://crates.io/crates/polar-arctic) | App that displays and stores heart-rate data from a Polar H10 strap. | Polar H10 | Apache-2.0 |  |  |
+
 ## WHOOP
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -80,6 +119,7 @@ Code that talks to a device directly, over Bluetooth, USB or the files it stores
 | [noop](https://github.com/ryanbr/noop) | Offline WHOOP companion app that pairs the strap over Bluetooth and keeps all data on the phone; the most active continuation of NOOP. | WHOOP 4.0, WHOOP 5.0, WHOOP MG | unknown | 2.5k | 2026-10 |
 | [edge](https://github.com/OpenStrap/edge) | Flutter app that drains a WHOOP strap over Bluetooth into local storage and computes workouts, sleep, recovery and strain without a subscription. | WHOOP 4.0, WHOOP 5.0, WHOOP MG | AGPL-3.0 | 1k | 2026-12 |
 | [noop](https://github.com/muftiarfan/noop) | Original NOOP source: offline WHOOP strap companion over Bluetooth with no account or cloud. | WHOOP 4.0, WHOOP 5.0, WHOOP MG, WHOOP | unknown | 329 | 2026-06 |
+| [wearable (WHOOP protocol findings)](https://github.com/johnmiddleton12/wearable) | Reverse-engineering notes and code for a WHOOP strap: accelerometer and gyroscope decoded, optical data located but not mapped to LEDs. | WHOOP | unknown | 329 | 2026-05 |
 | [atria](https://github.com/adidshaft/atria) | Local-first iOS companion for WHOOP straps with live heart rate and on-device sleep and recovery estimates. | WHOOP 4.0, WHOOP 5.0, WHOOP | MIT | 160 | 2026-10 |
 | [goose](https://github.com/tigercraft4/goose) (archived) | Self-hosted WHOOP platform with a Rust core and iOS/Android apps that capture strap data over Bluetooth with no external services. | WHOOP 5.0, WHOOP MG | unknown | 112 | 2026-07 |
 | [noop](https://github.com/ParthJadhav/noop) | Mirror of the recovered NOOP source and releases, a local WHOOP client. | WHOOP | unknown | 110 | 2026-07 |
@@ -109,41 +149,6 @@ Code that talks to a device directly, over Bluetooth, USB or the files it stores
 | [whoop5-protocol](https://github.com/Rudra5417/whoop5-protocol) | Swift implementation of the WHOOP 5.0 / MG Bluetooth frame envelope and checksums. | WHOOP 5.0, WHOOP MG | MIT | 0 | 2026-10 |
 | [whoopi-dashboard](https://github.com/theminhnguyen/whoopi-dashboard) | Browser dashboard that reads a WHOOP 4.0 over Web Bluetooth: heart rate, R-R intervals and battery. | WHOOP 4.0 | unknown | 0 | 2026-06 |
 | [poop](https://crates.io/crates/poop) | Rust client that talks to WHOOP 4.0 and 5.0/MG straps over Bluetooth Low Energy in the browser. | WHOOP 4.0, WHOOP 5.0, WHOOP MG | Apache-2.0 |  |  |
-
-## Polar
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [polar-ble-sdk](https://github.com/polarofficial/polar-ble-sdk) | Polar's official Android and iOS SDK for streaming heart rate, RR intervals, raw ECG, PPG, accelerometer and gyroscope from Polar sensors and watches. | Polar H10, Polar H9, Polar Verity Sense, Polar OH1, Polar 360, Polar Loop and 3 more | unknown | 780 | 2026-12 |
-| [bleakheart](https://github.com/fsmeraldi/bleakheart) | Async Python Bluetooth heart-monitor library that also pulls raw ECG and accelerometer from Polar sensors. | Polar H10, Polar Verity Sense, Polar OH1 | MPL-2.0 | 79 | 2025-10 |
-| [v800_downloader](https://github.com/profanum429/v800_downloader) (quiet) | Downloads data files from a Polar V800 GPS watch over USB without Polar FlowSync. | Polar V800 | GPL-3.0 | 55 | 2022-09 |
-| [ecg-recorder-ios](https://github.com/poml88/ecg-recorder-ios) | Project page for an iOS ECG recorder app for the Polar H10. | Polar H10 | unknown | 44 | 2026-11 |
-| [PolarBand2lsl](https://github.com/markspan/PolarBand2lsl) (quiet) | Sends Polar H10 data to Lab Streaming Layer. | Polar H10 | GPL-3.0 | 39 | 2023-11 |
-| [polar-h10-ecg-viewer](https://github.com/RGreinacher/polar-h10-ecg-viewer) | Real-time ECG viewer and recorder for the Polar H10. | Polar H10 | MIT | 27 | 2026-07 |
-| [polarpy](https://github.com/wideopensource/polarpy) (quiet) | Python tools that read and fuse live PPG from a Polar OH1 and ECG from an H10. | Polar OH1, Polar H10 | unknown | 22 | 2023-03 |
-| [open-polar-h10-ecg-logger](https://github.com/lrq3000/open-polar-h10-ecg-logger) (quiet) | Open Android logger for the Polar H10's ECG and accelerometer. | Polar H10 | GPL-3.0 | 20 | 2020-12 |
-| [Fall-Detection-App](https://github.com/hwixley/Fall-Detection-App) (quiet) | iOS app that streams accelerometer and ECG from a Polar H10 into a fall-detection model. | Polar H10 | unknown | 18 | 2024-06 |
-| [KE.Net-ECG](https://github.com/KennethEvans/KE.Net-ECG) (quiet) | Android app that records ECG from a Polar H10. | Polar H10 | MIT | 18 | 2023-05 |
-| [polar-rcx5-datalink](https://github.com/purpledot/polar-rcx5-datalink) (quiet) | Command-line exporter for Polar RCX5 training sessions over the DataLink USB stick. | Polar RCX5 | Unlicense | 18 | 2019-08 |
-| [heart-alert-android](https://github.com/nikashitsa/heart-alert-android) | Android app that sounds an alert when heart rate goes above or below set limits. | Polar | MIT | 16 | 2026-11 |
-| [arctic](https://github.com/Roughsketch/arctic) (quiet) | Rust library for Polar Bluetooth heart-rate monitors including ECG and accelerometer streams. | Polar H10 | MIT | 15 | 2023-04 |
-| [PolarStrapBLE](https://github.com/Lawreros/PolarStrapBLE) (quiet) | C# program that connects to a Polar H10 over Bluetooth. | Polar H10 | unknown | 14 | 2019-06 |
-| [OpenHolter](https://github.com/JoonasFI/OpenHolter) | Open ECG recorder for the Polar H10 with beat analysis, posture and PDF reports. | Polar H10 | AGPL-3.0 | 13 | 2026-12 |
-| [polarmon](https://github.com/alkatrazstudio/polarmon) | Flutter app showing heart rate and ECG from a Polar H10. | Polar H10 | MPL-2.0 | 13 | 2026-02 |
-| [Polar-Flowlink-linux](https://github.com/samop/Polar-Flowlink-linux) (quiet) | Linux interface for the Polar FT60 and FT80 heart-rate monitors' FlowLink. | Polar FT60, Polar FT80 | GPL-3.0 | 12 | 2012-06 |
-| [Polar-Recorder-and-LSL-Restream](https://github.com/TomH1004/Polar-Recorder-and-LSL-Restream) | Records Polar sensors and restreams them to Lab Streaming Layer. | Polar H10, Polar Verity Sense | unknown | 8 | 2025-05 |
-| [pure-blue-heart](https://github.com/benwrk/pure-blue-heart) | Plain HTML5 Web Bluetooth ECG and HRV monitor for the Polar H10. | Polar H10 | Apache-2.0 | 7 | 2026-03 |
-| [PolarH10](https://github.com/MesmerPrism/PolarH10) | Windows tool for the Polar H10 without the Polar SDK, showing live HR, ECG and accelerometer. | Polar H10 | MIT | 6 | 2026-03 |
-| [polar-arctic](https://github.com/BeaconBrigade/polar-arctic) (quiet) | Cross-platform app that logs heart rate, RR intervals, ECG and accelerometer from Polar sensors. | Polar H10 | Apache-2.0 | 4 | 2023-07 |
-| [polar_hrm](https://github.com/purpl3F0x/polar_hrm) (quiet) | Python implementation of the Polar heart-rate sensor SDK protocol. | Polar H10, Polar OH1 | MIT | 3 | 2022-06 |
-| [ros_polar_h10](https://github.com/wonsu0513/ros_polar_h10) (quiet) | ROS package reading Polar H10 ECG. | Polar H10 | unknown | 3 | 2020-01 |
-| [polar-ble-tools](https://github.com/zyf0717/polar-ble-tools) | Python Bluetooth tools for Polar Loop Gen 2 and Verity Sense, including offline PMD recording. | Polar Loop, Polar Verity Sense | Apache-2.0 | 2 | 2026-09 |
-| [Polar-Python-SDK](https://github.com/PhelaPoscam/Polar-Python-SDK) | Python SDK for real-time Polar signal monitoring and plotting. | Polar H10, Polar Verity Sense | MIT | 2 | 2026-11 |
-| [polar_h10](https://github.com/ROSETEA-lab/polar_h10) | ROS 2 device driver for the Polar H10. | Polar H10 | unknown | 2 | 2026-03 |
-| [polar-h10-web](https://github.com/fstanis/polar-h10-web) | Browser Web Bluetooth reader for Polar H10 ECG. | Polar H10 | unknown | 1 | 2026-07 |
-| [arctic](https://crates.io/crates/arctic) | Rust library for connecting to Bluetooth Polar heart-rate monitors. | Polar | MIT |  |  |
-| [lib-polar-h10](https://crates.io/crates/lib-polar-h10) | Library that reads heart rate from a Polar H10 chest strap. | Polar H10 | MIT |  |  |
-| [polar-arctic](https://crates.io/crates/polar-arctic) | App that displays and stores heart-rate data from a Polar H10 strap. | Polar H10 | Apache-2.0 |  |  |
 
 ## Xiaomi
 
@@ -334,6 +339,7 @@ Code that talks to a device directly, over Bluetooth, USB or the files it stores
 | [Omron MIT Elite Plus reader](https://github.com/0x2b3bfa0/python-omron-mit-elite-plus) (quiet) | Python script that extracts measurements from an Omron MIT Elite Plus USB blood pressure meter. | Omron MIT Elite Plus | unknown | 6 | 2023-08 |
 | [mCerebrum-Omron](https://github.com/MD2Korg/mCerebrum-Omron) (quiet) | Android app that collects Omron blood pressure and weight readings for the mCerebrum framework. | Omron | BSD-2-Clause | 5 | 2018-07 |
 | [OpenPressure](https://github.com/scolastico/open-pressure) | Free Android blood pressure tracker that imports readings from compatible Bluetooth monitors and makes shareable reports. | Omron | MIT | 3 | 2026-10 |
+| [ubpm](https://codeberg.org/LazyT/ubpm) | Desktop blood-pressure manager that reads Omron, Beurer and Veroval monitors and standard Bluetooth cuffs, with charts and CSV, JSON, XML and SQL export. | Omron, Beurer, Hartmann Veroval | unknown |  |  |
 
 ## Oura
 
@@ -475,6 +481,13 @@ Code that talks to a device directly, over Bluetooth, USB or the files it stores
 | [withouthings](https://github.com/DavidVentura/withouthings) | App that speaks the Withings ScanWatch 2 Bluetooth protocol locally for heart rate, temperature, breathing rate and steps. | Withings ScanWatch 2 | MIT | 13 | 2026-11 |
 | [openwithings](https://github.com/totruok/openwithings) | Reads Withings Body+ scales over Bluetooth from Linux with no app, Wi-Fi or cloud. | Withings Body+ | MIT | 6 | 2026-10 |
 
+## Apple Watch
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Apple Watch Companion](https://github.com/LordixDemon/apple_watch_connector) | Pairs and runs an Apple Watch from Android, Linux or Windows with no iPhone; README lists decoded workout, sleep, vitals and ECG caches. | Apple Watch | unknown | 761 | 2026-12 |
+| [watchwitch-tools](https://github.com/seemoo-lab/watchwitch-tools) | Research tooling for the proprietary Apple Watch protocol stack, from the lab behind WatchWitch. | Apple Watch | GPL-3.0 | 17 | 2026-03 |
+
 ## EMG
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -509,6 +522,13 @@ Code that talks to a device directly, over Bluetooth, USB or the files it stores
 | --- | --- | --- | --- | ---: | --- |
 | [kickr_bluetooth](https://github.com/StephenDone/kickr_bluetooth) (quiet) | Python Bluetooth projects for the Wahoo KICKR Bike. | Wahoo KICKR | unknown | 14 | 2024-02 |
 | [wahoo-wftnp](https://github.com/kilianyp/wahoo-wftnp) | Home Assistant integration for Wahoo's WFTNP local network protocol on KICKR trainers. | Wahoo KICKR | MIT | 11 | 2026-12 |
+
+## Wellue / Viatom
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [wellue-o2ring-web-ui](https://github.com/khromov/wellue-o2ring-web-ui) | Browser app for Wellue and Viatom sleep oximeters over Bluetooth or USB: downloads recordings and shows live SpO2, pulse and pleth waveform. | Wellue O2Ring S, Wellue O2Ring, Checkme O2, SleepU, KidsO2, BabyO2 and 1 more | unknown | 4 | 2026-10 |
+| [viatom-o2ring-ble](https://github.com/home-health-hub/viatom-o2ring-ble) | Python Bluetooth client for Viatom and Wellue ring oximeters: live SpO2, pulse and PPG waveform samples, plus stored recordings. | Wellue O2Ring, Viatom O2 Max, KidsO2, CMRing | GPL-3.0 | 0 | 2026-08 |
 
 ## Android
 
@@ -552,6 +572,12 @@ Code that talks to a device directly, over Bluetooth, USB or the files it stores
 | --- | --- | --- | --- | ---: | --- |
 | [python-samples](https://github.com/pluxbiosignals/python-samples) | Python examples for PLUX biosignalsplux sensors. | PLUX biosignalsplux | Apache-2.0 | 29 | 2026-12 |
 
+## Biostrap
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [ios_biostrap_btsdk](https://github.com/bojennett/ios_biostrap_btsdk) | Swift source of a Biostrap Bluetooth device SDK with streaming and PPG packet types. | Biostrap | unknown | 0 | 2025-03 |
+
 ## Casio
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -587,6 +613,12 @@ Code that talks to a device directly, over Bluetooth, USB or the files it stores
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [fossil_smartwatches_alelec_android](https://gitlab.com/alelec/fossil_smartwatches_alelec_android) | Modified Fossil Smartwatches Android app, used among other things to pull the watch's secret key. | Fossil Hybrid HR | MIT |  |  |
+
+## Gadgetbridge consumers
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [xiaomiheart](https://github.com/maocomet/xiaomiheart) | Small Android proof of concept that listens to Gadgetbridge's Bluetooth Intent API and logs Mi Band 6 heart rate. | Xiaomi Mi Band 6 | unknown | 0 | 2026-09 |
 
 ## IMU
 
@@ -695,3 +727,9 @@ Code that talks to a device directly, over Bluetooth, USB or the files it stores
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [AAT Activity Tracker](https://github.com/bailuk/AAT) | GPS activity tracker for Android and Linux that reads Bluetooth heart rate sensors. | BLE heart rate straps | GPL-3.0 | 177 | 2026-03 |
+
+## Ultrahuman
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [loophole](https://github.com/SahilUX/loophole) | Account-free Ultrahuman Ring AIR app, Python tools and protocol notes covering stored history, live heart rate and raw PPG frames. | Ultrahuman Ring Air | GPL-3.0 | 0 | 2026-12 |

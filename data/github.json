@@ -551,6 +551,18 @@
   "stars": 1,
   "url": "https://github.com/aabbeell/suuntoplus-agentic-dev-env"
  },
+ "github.com/aabbeell/suuntopo": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-10-10",
+  "renamed": false,
+  "repo": "aabbeell/suuntopo",
+  "stars": 1,
+  "url": "https://github.com/aabbeell/suuntopo"
+ },
  "github.com/aaron-gx/mihealth-api": {
   "archived": false,
   "checked": "2026-12-10",
@@ -915,6 +927,18 @@
   "repo": "acidvegas/OhMyOmi",
   "stars": 2,
   "url": "https://github.com/acidvegas/OhMyOmi"
+ },
+ "github.com/acoi-uofsc/slog_hr": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-09-17",
+  "renamed": false,
+  "repo": "ACOI-UofSC/Slog_HR",
+  "stars": 0,
+  "url": "https://github.com/ACOI-UofSC/Slog_HR"
  },
  "github.com/acrophase/sleep_staging_kd": {
   "archived": false,
@@ -1755,6 +1779,18 @@
   "repo": "aim-lab/Benchmarking-PPG-Peak-Detection-Algorithms-with-Reference-ECG",
   "stars": 15,
   "url": "https://github.com/aim-lab/Benchmarking-PPG-Peak-Detection-Algorithms-with-Reference-ECG"
+ },
+ "github.com/aim-lab/oximetry_toolbox": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "GPL-3.0",
+  "missing": false,
+  "pushed": "2024-01-30",
+  "renamed": false,
+  "repo": "aim-lab/Oximetry_Toolbox",
+  "stars": 5,
+  "url": "https://github.com/aim-lab/Oximetry_Toolbox"
  },
  "github.com/aimee1129/apple-health-shortcuts-mcp": {
   "archived": false,
@@ -4305,6 +4341,30 @@
   "stars": 5,
   "url": "https://github.com/Arcascope/hcrsimpy"
  },
+ "github.com/arcascope/pisces": {
+  "archived": true,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "Apache-2.0",
+  "missing": false,
+  "pushed": "2026-02-04",
+  "renamed": false,
+  "repo": "Arcascope/pisces",
+  "stars": 0,
+  "url": "https://github.com/Arcascope/pisces"
+ },
+ "github.com/arcascope/pisces2": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-06-23",
+  "renamed": false,
+  "repo": "Arcascope/pisces2",
+  "stars": 0,
+  "url": "https://github.com/Arcascope/pisces2"
+ },
  "github.com/arcascope/predictdlmohannay": {
   "archived": true,
   "checked": "2026-12-10",
@@ -5456,6 +5516,18 @@
   "repo": "asweinrich/strava-bot",
   "stars": 9,
   "url": "https://github.com/asweinrich/strava-bot"
+ },
+ "github.com/aswetlow/sleeptracker": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-11-09",
+  "renamed": false,
+  "repo": "aswetlow/sleeptracker",
+  "stars": 0,
+  "url": "https://github.com/aswetlow/sleeptracker"
  },
  "github.com/atakedemo/lifelog-mcp-servers": {
   "archived": false,
@@ -6835,6 +6907,18 @@
   "stars": 4,
   "url": "https://github.com/beatlab-mcmaster/BEATmonitor"
  },
+ "github.com/beatrixfigueiredo/wearable-team-sports-monitoring": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-08-13",
+  "renamed": false,
+  "repo": "beatrixfigueiredo/wearable-team-sports-monitoring",
+  "stars": 0,
+  "url": "https://github.com/beatrixfigueiredo/wearable-team-sports-monitoring"
+ },
  "github.com/beccasolomont/claude4garmin": {
   "archived": false,
   "checked": "2026-12-10",
@@ -8070,6 +8154,18 @@
   "repo": "bojanrajkovic/airway",
   "stars": 0,
   "url": "https://github.com/bojanrajkovic/airway"
+ },
+ "github.com/bojennett/ios_biostrap_btsdk": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2025-03-03",
+  "renamed": false,
+  "repo": "bojennett/ios_biostrap_btsdk",
+  "stars": 0,
+  "url": "https://github.com/bojennett/ios_biostrap_btsdk"
  },
  "github.com/bombsimon/awesome-garmin": {
   "archived": false,
@@ -9355,6 +9451,18 @@
   "stars": 43,
   "url": "https://github.com/bzhai/multimodal_sleep_stage_benchmark"
  },
+ "github.com/bzhai/ubi-sleepnet": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-12-02",
+  "renamed": false,
+  "repo": "bzhai/Ubi-SleepNet",
+  "stars": 31,
+  "url": "https://github.com/bzhai/Ubi-SleepNet"
+ },
  "github.com/c-labpl/qrs_detector": {
   "archived": true,
   "checked": "2026-12-10",
@@ -9486,6 +9594,18 @@
   "repo": "Calebh101/dexcom",
   "stars": 9,
   "url": "https://github.com/Calebh101/dexcom"
+ },
+ "github.com/calebmackdavenport/rn-apple-healthkit-healthrecords": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2019-06-11",
+  "renamed": false,
+  "repo": "calebmackdavenport/rn-apple-healthkit-healthrecords",
+  "stars": 7,
+  "url": "https://github.com/calebmackdavenport/rn-apple-healthkit-healthrecords"
  },
  "github.com/caledezma/wtdelineator": {
   "archived": false,
@@ -9883,6 +10003,18 @@
   "stars": 84,
   "url": "https://github.com/carp-dk/carp.sensing-flutter"
  },
+ "github.com/carp-dk/carp.sensing-flutter/tree/main/packages/carp_polar_package": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-11-23",
+  "renamed": false,
+  "repo": "carp-dk/carp.sensing-flutter",
+  "stars": 84,
+  "url": "https://github.com/carp-dk/carp.sensing-flutter/tree/main/packages/carp_polar_package"
+ },
  "github.com/carp-dk/carp_study_app": {
   "archived": false,
   "checked": "2026-12-10",
@@ -9966,6 +10098,18 @@
   "repo": "casept/linux-samsung-smartwatch",
   "stars": 3,
   "url": "https://github.com/casept/linux-samsung-smartwatch"
+ },
+ "github.com/cassey2016/pulsewatchrelease": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2025-02-11",
+  "renamed": false,
+  "repo": "Cassey2016/PulsewatchRelease",
+  "stars": 4,
+  "url": "https://github.com/Cassey2016/PulsewatchRelease"
  },
  "github.com/catalizcs/tizen-heart-rate": {
   "archived": false,
@@ -10122,6 +10266,18 @@
   "repo": "cc2994358194-create/garmin-watch-map",
   "stars": 3,
   "url": "https://github.com/cc2994358194-create/garmin-watch-map"
+ },
+ "github.com/ccamposlozano/hormonesignal-bench": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-07-19",
+  "renamed": false,
+  "repo": "ccamposlozano/hormonesignal-bench",
+  "stars": 0,
+  "url": "https://github.com/ccamposlozano/hormonesignal-bench"
  },
  "github.com/cccche/huawei-health-panel": {
   "archived": false,
@@ -10422,6 +10578,18 @@
   "repo": "chaeplin/Xiaomi_scale_scan",
   "stars": 38,
   "url": "https://github.com/chaeplin/Xiaomi_scale_scan"
+ },
+ "github.com/chai-toronto/mcphases": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2025-12-18",
+  "renamed": false,
+  "repo": "chai-toronto/mcphases",
+  "stars": 10,
+  "url": "https://github.com/chai-toronto/mcphases"
  },
  "github.com/chalimov/ble_heart_rate_ha": {
   "archived": false,
@@ -11388,6 +11556,18 @@
   "stars": 3,
   "url": "https://github.com/cluffa/StravaConnect.jl"
  },
+ "github.com/cmaion/polar": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-11-11",
+  "renamed": false,
+  "repo": "cmaion/polar",
+  "stars": 107,
+  "url": "https://github.com/cmaion/polar"
+ },
  "github.com/cmengler/fitbit-app-versa4": {
   "archived": false,
   "checked": "2026-12-10",
@@ -11879,6 +12059,18 @@
   "repo": "coredevices/PebbleOS",
   "stars": 1558,
   "url": "https://github.com/coredevices/PebbleOS"
+ },
+ "github.com/coredevices/pebbleos/blob/main/drivers/sensor/ppg/gh3x2x.c": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "Apache-2.0",
+  "missing": false,
+  "pushed": "2026-12-10",
+  "renamed": false,
+  "repo": "coredevices/PebbleOS",
+  "stars": 1558,
+  "url": "https://github.com/coredevices/PebbleOS/blob/main/drivers/sensor/ppg/gh3x2x.c"
  },
  "github.com/coredevices/pebbleos/blob/main/lib/kraepelin/kraepelin.c": {
   "archived": false,
@@ -12503,6 +12695,18 @@
   "repo": "cy384/copernicus",
   "stars": 3,
   "url": "https://github.com/cy384/copernicus"
+ },
+ "github.com/cyberfossa/garth-ng": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": true,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-09-24",
+  "renamed": false,
+  "repo": "cyberfossa/garth-ng",
+  "stars": 7,
+  "url": "https://github.com/cyberfossa/garth-ng"
  },
  "github.com/cyberjunky/home-assistant-garmin_connect": {
   "archived": false,
@@ -16028,6 +16232,18 @@
   "stars": 0,
   "url": "https://github.com/dwin/oscar-export"
  },
+ "github.com/dyarleniber/ad5933-arduino-bioimpedance": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "GPL-3.0",
+  "missing": false,
+  "pushed": "2020-05-14",
+  "renamed": false,
+  "repo": "dyarleniber/AD5933-arduino-bioimpedance",
+  "stars": 44,
+  "url": "https://github.com/dyarleniber/AD5933-arduino-bioimpedance"
+ },
  "github.com/dylan-buck/hermes-ios": {
   "archived": false,
   "checked": "2026-12-10",
@@ -17455,6 +17671,18 @@
   "repo": "entorb/strava-streamlit",
   "stars": 13,
   "url": "https://github.com/entorb/strava-streamlit"
+ },
+ "github.com/entropia/teebeutel-firmware/blob/master/teebeutel/ppsi262.py": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "GPL-3.0",
+  "missing": false,
+  "pushed": "2022-02-09",
+  "renamed": false,
+  "repo": "entropia/Teebeutel-Firmware",
+  "stars": 0,
+  "url": "https://github.com/entropia/Teebeutel-Firmware/blob/master/Teebeutel/PPSI262.py"
  },
  "github.com/entworacy/airpods-ble-protocol": {
   "archived": false,
@@ -19664,6 +19892,30 @@
   "stars": 144,
   "url": "https://github.com/fg1/BLEHeartRateLogger"
  },
+ "github.com/fhirfli/fhir-converter": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2017-08-21",
+  "renamed": false,
+  "repo": "fhirfli/fhir-converter",
+  "stars": 12,
+  "url": "https://github.com/fhirfli/fhir-converter"
+ },
+ "github.com/fiddur/aurboda": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "AGPL-3.0",
+  "missing": false,
+  "pushed": "2026-12-10",
+  "renamed": false,
+  "repo": "fiddur/aurboda",
+  "stars": 44,
+  "url": "https://github.com/fiddur/aurboda"
+ },
  "github.com/fiddur/garmin-connect": {
   "archived": false,
   "checked": "2026-12-10",
@@ -20621,6 +20873,18 @@
   "repo": "fsuarezj/bitalino_lsl",
   "stars": 7,
   "url": "https://github.com/fsuarezj/bitalino_lsl"
+ },
+ "github.com/ftilde/skatebuddy": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MPL-2.0",
+  "missing": false,
+  "pushed": "2025-06-16",
+  "renamed": false,
+  "repo": "ftilde/skatebuddy",
+  "stars": 4,
+  "url": "https://github.com/ftilde/skatebuddy"
  },
  "github.com/fuji3to4/muse-jsx": {
   "archived": false,
@@ -22055,6 +22319,18 @@
   "stars": 18,
   "url": "https://github.com/glever/j-antplus"
  },
+ "github.com/gliax/stethoscope": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "NOASSERTION",
+  "missing": false,
+  "pushed": "2026-04-28",
+  "renamed": false,
+  "repo": "GliaX/Stethoscope",
+  "stars": 1028,
+  "url": "https://github.com/GliaX/Stethoscope"
+ },
  "github.com/glisom/healthql": {
   "archived": false,
   "checked": "2026-12-10",
@@ -22402,6 +22678,18 @@
   "repo": "Google-Health/consumer-health-research",
   "stars": 271,
   "url": "https://github.com/Google-Health/consumer-health-research/tree/main/glucofm"
+ },
+ "github.com/google-health/consumer-health-research/tree/main/ipg_ppg_blood_pressure": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-12-01",
+  "renamed": false,
+  "repo": "Google-Health/consumer-health-research",
+  "stars": 271,
+  "url": "https://github.com/Google-Health/consumer-health-research/tree/main/ipg_ppg_blood_pressure"
  },
  "github.com/google-health/consumer-health-research/tree/main/personal_health_agent": {
   "archived": false,
@@ -23051,6 +23339,18 @@
   "stars": 5,
   "url": "https://github.com/h9zdev/HadesFit"
  },
+ "github.com/habitslab/wristbased-ee-estimation": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2025-09-16",
+  "renamed": false,
+  "repo": "HAbitsLab/WristBased-EE-Estimation",
+  "stars": 1,
+  "url": "https://github.com/HAbitsLab/WristBased-EE-Estimation"
+ },
  "github.com/habom2310/heart-rate-measurement-using-camera": {
   "archived": false,
   "checked": "2026-12-10",
@@ -23146,6 +23446,18 @@
   "repo": "Haider-Mukhtar/ReactNative-Health-Connect",
   "stars": 6,
   "url": "https://github.com/Haider-Mukhtar/ReactNative-Health-Connect"
+ },
+ "github.com/hakan-ay/garmin-training-analytics": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-10-22",
+  "renamed": false,
+  "repo": "hakan-ay/garmin-training-analytics",
+  "stars": 0,
+  "url": "https://github.com/hakan-ay/garmin-training-analytics"
  },
  "github.com/hale-mtu/openvitals": {
   "archived": false,
@@ -23891,6 +24203,18 @@
   "stars": 3,
   "url": "https://github.com/Het-Bhavsar/Atrium"
  },
+ "github.com/heypcb/senswear-kicad": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-12-10",
+  "renamed": false,
+  "repo": "HeyPCB/senswear-kicad",
+  "stars": 0,
+  "url": "https://github.com/HeyPCB/senswear-kicad"
+ },
  "github.com/heyteacher/biketracking": {
   "archived": false,
   "checked": "2026-12-10",
@@ -24179,6 +24503,18 @@
   "stars": 351,
   "url": "https://github.com/HoerTech-gGmbH/openMHA"
  },
+ "github.com/hoilett/pulsefit-ring": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2016-08-10",
+  "renamed": false,
+  "repo": "hoilett/PulseFit-Ring",
+  "stars": 0,
+  "url": "https://github.com/hoilett/PulseFit-Ring"
+ },
  "github.com/holgern/pyedflib": {
   "archived": false,
   "checked": "2026-12-10",
@@ -24214,6 +24550,18 @@
   "repo": "holtwick/sweet-health",
   "stars": 4,
   "url": "https://github.com/holtwick/sweet-health"
+ },
+ "github.com/home-health-hub/viatom-o2ring-ble": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "GPL-3.0",
+  "missing": false,
+  "pushed": "2026-08-23",
+  "renamed": false,
+  "repo": "home-health-hub/viatom-o2ring-ble",
+  "stars": 0,
+  "url": "https://github.com/home-health-hub/viatom-o2ring-ble"
  },
  "github.com/hooman650/biosigkit": {
   "archived": false,
@@ -25799,6 +26147,18 @@
   "stars": 174,
   "url": "https://github.com/inonoob/pirowflo"
  },
+ "github.com/inphage/ringularity": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2021-03-26",
+  "renamed": false,
+  "repo": "inphage/ringularity",
+  "stars": 1,
+  "url": "https://github.com/inphage/ringularity"
+ },
  "github.com/insalata-fresca/withings-mcp": {
   "archived": false,
   "checked": "2026-12-10",
@@ -26961,6 +27321,18 @@
   "stars": 0,
   "url": "https://github.com/jamesdelevoryas/withings-mcp"
  },
+ "github.com/jamesqfreeman/bloody_pressure_monitor": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2025-09-11",
+  "renamed": false,
+  "repo": "JamesQFreeman/Bloody_pressure_monitor",
+  "stars": 73,
+  "url": "https://github.com/JamesQFreeman/Bloody_pressure_monitor"
+ },
  "github.com/jamiedumbill/apple-health-reader": {
   "archived": false,
   "checked": "2026-12-10",
@@ -27986,6 +28358,18 @@
   "stars": 4,
   "url": "https://github.com/jhmigueles/stepmetrics"
  },
+ "github.com/jhu-cdhai/cgmlsm": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2025-07-27",
+  "renamed": false,
+  "repo": "JHU-CDHAI/cgmlsm",
+  "stars": 6,
+  "url": "https://github.com/JHU-CDHAI/cgmlsm"
+ },
  "github.com/jhu-cdhai/fairglucosebench": {
   "archived": false,
   "checked": "2026-12-10",
@@ -28807,6 +29191,18 @@
   "stars": 3,
   "url": "https://github.com/joelparkerhenderson/kardiamobile-1l-ecg-convert-pdf-to-edf-python"
  },
+ "github.com/joeneglia/fitness_band": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-11-16",
+  "renamed": false,
+  "repo": "JoeNeglia/Fitness_Band",
+  "stars": 1,
+  "url": "https://github.com/JoeNeglia/Fitness_Band"
+ },
  "github.com/joergmlpts/blood-pressure-monitor": {
   "archived": false,
   "checked": "2026-12-10",
@@ -28979,6 +29375,18 @@
   "repo": "johnmartinez/cgm-get-agent",
   "stars": 2,
   "url": "https://github.com/johnmartinez/cgm-get-agent"
+ },
+ "github.com/johnmiddleton12/wearable": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-05-30",
+  "renamed": false,
+  "repo": "johnmiddleton12/wearable",
+  "stars": 329,
+  "url": "https://github.com/johnmiddleton12/wearable"
  },
  "github.com/johnnyw3/connectiq-watchapps": {
   "archived": false,
@@ -29471,6 +29879,18 @@
   "repo": "joshbrew/MAX86141_Arduino",
   "stars": 11,
   "url": "https://github.com/joshbrew/MAX86141_Arduino"
+ },
+ "github.com/joshbrew/nrf5x-biosensing-boards": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "AGPL-3.0",
+  "missing": false,
+  "pushed": "2026-10-15",
+  "renamed": false,
+  "repo": "joshbrew/nRF5x-Biosensing-Boards",
+  "stars": 27,
+  "url": "https://github.com/joshbrew/nRF5x-Biosensing-Boards"
  },
  "github.com/joshuamcateer/kardiadecode": {
   "archived": false,
@@ -30540,6 +30960,30 @@
   "stars": 2,
   "url": "https://github.com/KaiserRuben/gadgetbridge-pulse"
  },
+ "github.com/kaist-iclab/galaxyppg-logger": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2025-06-25",
+  "renamed": false,
+  "repo": "Kaist-ICLab/GalaxyPPG-Logger",
+  "stars": 10,
+  "url": "https://github.com/Kaist-ICLab/GalaxyPPG-Logger"
+ },
+ "github.com/kaist-iclab/galaxyppg-supplementary-code": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2025-04-28",
+  "renamed": false,
+  "repo": "Kaist-ICLab/GalaxyPPG-Supplementary-Code",
+  "stars": 13,
+  "url": "https://github.com/Kaist-ICLab/GalaxyPPG-Supplementary-Code"
+ },
  "github.com/kaist-iclab/k-emocon_supplementarycodes": {
   "archived": false,
   "checked": "2026-12-10",
@@ -30551,6 +30995,18 @@
   "repo": "Kaist-ICLab/K-EmoCon_SupplementaryCodes",
   "stars": 27,
   "url": "https://github.com/Kaist-ICLab/K-EmoCon_SupplementaryCodes"
+ },
+ "github.com/kaist-iclab/watchppg": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2023-07-17",
+  "renamed": false,
+  "repo": "Kaist-ICLab/WatchPPG",
+  "stars": 2,
+  "url": "https://github.com/Kaist-ICLab/WatchPPG"
  },
  "github.com/kaivyy/garminsynapse": {
   "archived": false,
@@ -30839,6 +31295,18 @@
   "repo": "kaythe/pinetime-os",
   "stars": 12,
   "url": "https://github.com/kaythe/pinetime-os"
+ },
+ "github.com/kayz-mann/expo-healthkit": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-10-28",
+  "renamed": false,
+  "repo": "Kayz-mann/expo-healthkit",
+  "stars": 3,
+  "url": "https://github.com/Kayz-mann/expo-healthkit"
  },
  "github.com/kayz-mann/health-kit-expo-modules": {
   "archived": false,
@@ -31223,6 +31691,18 @@
   "repo": "khimaros/nanodrip",
   "stars": 3,
   "url": "https://github.com/khimaros/nanodrip"
+ },
+ "github.com/khromov/wellue-o2ring-web-ui": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-10-29",
+  "renamed": false,
+  "repo": "khromov/wellue-o2ring-web-ui",
+  "stars": 4,
+  "url": "https://github.com/khromov/wellue-o2ring-web-ui"
  },
  "github.com/kicker22004/dexcom-g6-mag-recharge": {
   "archived": false,
@@ -31985,6 +32465,18 @@
   "stars": 31,
   "url": "https://github.com/kuperov/fit"
  },
+ "github.com/kuprel/ppg_plugin": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "BSD-3-Clause",
+  "missing": false,
+  "pushed": "2019-12-11",
+  "renamed": false,
+  "repo": "kuprel/ppg_plugin",
+  "stars": 7,
+  "url": "https://github.com/kuprel/ppg_plugin"
+ },
  "github.com/kuranov/intervals-icu-tools": {
   "archived": false,
   "checked": "2026-12-10",
@@ -32164,6 +32656,18 @@
   "repo": "kyosuke25/zepp-mcp",
   "stars": 0,
   "url": "https://github.com/kyosuke25/zepp-mcp"
+ },
+ "github.com/kyradelray/mcanalysis": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-03-20",
+  "renamed": false,
+  "repo": "kyradelray/mcanalysis",
+  "stars": 3,
+  "url": "https://github.com/kyradelray/mcanalysis"
  },
  "github.com/l1vesgood/yandex-alice-libre": {
   "archived": false,
@@ -33809,6 +34313,18 @@
   "stars": 6,
   "url": "https://github.com/Loo1015/VitaBridge"
  },
+ "github.com/loo1015/vitabridge-server": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-12-10",
+  "renamed": false,
+  "repo": "Loo1015/vitabridge-server",
+  "stars": 0,
+  "url": "https://github.com/Loo1015/vitabridge-server"
+ },
  "github.com/loopandlearn/customization": {
   "archived": false,
   "checked": "2026-12-10",
@@ -34084,6 +34600,18 @@
   "repo": "LoopKit/pod",
   "stars": 1,
   "url": "https://github.com/LoopKit/pod"
+ },
+ "github.com/lordixdemon/apple_watch_connector": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-12-10",
+  "renamed": false,
+  "repo": "LordixDemon/apple_watch_connector",
+  "stars": 761,
+  "url": "https://github.com/LordixDemon/apple_watch_connector"
  },
  "github.com/lorenzobenvenuti/strava-cli": {
   "archived": false,
@@ -35714,6 +36242,18 @@
   "checked": "2026-12-10",
   "missing": true,
   "repo": "manuelvogl11/fit-merge-tool"
+ },
+ "github.com/maocomet/xiaomiheart": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-09-17",
+  "renamed": false,
+  "repo": "maocomet/xiaomiheart",
+  "stars": 0,
+  "url": "https://github.com/maocomet/xiaomiheart"
  },
  "github.com/map8-platform-developer/gofit_sdk_android": {
   "archived": false,
@@ -37902,6 +38442,18 @@
   "stars": 6,
   "url": "https://github.com/MesmerPrism/PolarH10"
  },
+ "github.com/messeb/py-apple-health-data-pipeline": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-10-19",
+  "renamed": false,
+  "repo": "messeb/py-apple-health-data-pipeline",
+  "stars": 0,
+  "url": "https://github.com/messeb/py-apple-health-data-pipeline"
+ },
  "github.com/meta/meta-wearables-dat-android": {
   "archived": false,
   "checked": "2026-12-10",
@@ -38333,6 +38885,18 @@
   "repo": "micolous/helvetic",
   "stars": 71,
   "url": "https://github.com/micolous/helvetic"
+ },
+ "github.com/micooke/arduino-nrf5-smartwatches": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2019-11-22",
+  "renamed": false,
+  "repo": "micooke/arduino-nRF5-smartwatches",
+  "stars": 63,
+  "url": "https://github.com/micooke/arduino-nRF5-smartwatches"
  },
  "github.com/microsoft/healthkit-on-fhir": {
   "archived": true,
@@ -39443,6 +40007,18 @@
   "stars": 43,
   "url": "https://github.com/moruoxian/SyncOnelapToXoss"
  },
+ "github.com/moshamy/body-composition": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-05-23",
+  "renamed": false,
+  "repo": "MoShamy/Body-Composition",
+  "stars": 0,
+  "url": "https://github.com/MoShamy/Body-Composition"
+ },
  "github.com/motus-nfa/actimotus": {
   "archived": false,
   "checked": "2026-12-10",
@@ -39490,6 +40066,18 @@
   "repo": "mountcrow/stravachat",
   "stars": 5,
   "url": "https://github.com/mountcrow/stravachat"
+ },
+ "github.com/movuino/openhealthband": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2022-05-10",
+  "renamed": false,
+  "repo": "movuino/OpenHealthBand",
+  "stars": 1,
+  "url": "https://github.com/movuino/OpenHealthBand"
  },
  "github.com/movuino/openhealthbandfirmware": {
   "archived": false,
@@ -40114,6 +40702,18 @@
   "repo": "mskljns/Heart-and-Breathing-Analysis",
   "stars": 10,
   "url": "https://github.com/mskljns/Heart-and-Breathing-Analysis"
+ },
+ "github.com/mstraczkiewicz/find_walking": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2023-07-27",
+  "renamed": false,
+  "repo": "MStraczkiewicz/find_walking",
+  "stars": 8,
+  "url": "https://github.com/MStraczkiewicz/find_walking"
  },
  "github.com/mstuart/vitals": {
   "archived": false,
@@ -41422,6 +42022,18 @@
   "repo": "nglessner/o2ring-s-protocol",
   "stars": 16,
   "url": "https://github.com/nglessner/o2ring-s-protocol"
+ },
+ "github.com/nibrasaz7/galaxyppg_hrv": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-12-04",
+  "renamed": false,
+  "repo": "NibrasAz7/GalaxyPPG_HRV",
+  "stars": 0,
+  "url": "https://github.com/NibrasAz7/GalaxyPPG_HRV"
  },
  "github.com/nibtehaz/ppg2abp": {
   "archived": false,
@@ -43180,6 +43792,18 @@
   "stars": 14,
   "url": "https://github.com/ojwalch/predicting_dlmo"
  },
+ "github.com/ojwalch/sleep_accel": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2024-02-03",
+  "renamed": false,
+  "repo": "ojwalch/sleep_accel",
+  "stars": 71,
+  "url": "https://github.com/ojwalch/sleep_accel"
+ },
  "github.com/ojwalch/sleep_classifiers": {
   "archived": false,
   "checked": "2026-12-10",
@@ -44020,6 +44644,18 @@
   "stars": 196,
   "url": "https://github.com/OpenEarable/open-earable-2"
  },
+ "github.com/openearable/open-earable-exg": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-11-18",
+  "renamed": false,
+  "repo": "OpenEarable/open-earable-ExG",
+  "stars": 8,
+  "url": "https://github.com/OpenEarable/open-earable-ExG"
+ },
  "github.com/openelectronicslab/ads1298-breakout": {
   "archived": false,
   "checked": "2026-12-10",
@@ -44380,6 +45016,18 @@
   "stars": 1,
   "url": "https://github.com/OpenSeizureDetector/waspOsSD"
  },
+ "github.com/opensifli/sifli-sdk": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "Apache-2.0",
+  "missing": false,
+  "pushed": "2026-12-09",
+  "renamed": false,
+  "repo": "OpenSiFli/SiFli-SDK",
+  "stars": 192,
+  "url": "https://github.com/OpenSiFli/SiFli-SDK"
+ },
  "github.com/opensmartring/rf02": {
   "archived": false,
   "checked": "2026-12-10",
@@ -44559,6 +45207,18 @@
   "repo": "opierre/NRCToStrava",
   "stars": 15,
   "url": "https://github.com/opierre/NRCToStrava"
+ },
+ "github.com/opsec-bot/smart-ring-hw": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-11-09",
+  "renamed": false,
+  "repo": "opsec-bot/smart-ring-hw",
+  "stars": 0,
+  "url": "https://github.com/opsec-bot/smart-ring-hw"
  },
  "github.com/orcasgit/python-fitbit": {
   "archived": false,
@@ -44775,6 +45435,18 @@
   "repo": "oswalde-p/fitbit-guhrli-core",
   "stars": 0,
   "url": "https://github.com/oswalde-p/fitbit-guhrli-core"
+ },
+ "github.com/otaj/zelp": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "GPL-3.0",
+  "missing": false,
+  "pushed": "2026-11-05",
+  "renamed": false,
+  "repo": "otaj/zelp",
+  "stars": 7,
+  "url": "https://github.com/otaj/zelp"
  },
  "github.com/oucru-innovations/respiratory-rate-ppg-ecg": {
   "archived": false,
@@ -47767,6 +48439,18 @@
   "stars": 50,
   "url": "https://github.com/pR0Ps/strava-backup"
  },
+ "github.com/praepes/phicomm-s7-ha": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-09-19",
+  "renamed": false,
+  "repo": "Praepes/phicomm-s7-ha",
+  "stars": 42,
+  "url": "https://github.com/Praepes/phicomm-s7-ha"
+ },
  "github.com/pranciskus/garmin-workouts-mcp": {
   "archived": false,
   "checked": "2026-12-10",
@@ -49471,6 +50155,18 @@
   "stars": 1,
   "url": "https://github.com/RADAR-base/radar-base-docs"
  },
+ "github.com/radar-base/radar-commons-android": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "Apache-2.0",
+  "missing": false,
+  "pushed": "2026-11-18",
+  "renamed": false,
+  "repo": "RADAR-base/radar-commons-android",
+  "stars": 6,
+  "url": "https://github.com/RADAR-base/radar-commons-android"
+ },
  "github.com/radar-base/radar-kubernetes": {
   "archived": false,
   "checked": "2026-12-10",
@@ -50347,6 +51043,18 @@
   "stars": 36,
   "url": "https://github.com/replicahealth/GluPredKit"
  },
+ "github.com/repsejs/ecg_belt": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-04-08",
+  "renamed": false,
+  "repo": "Repsejs/ECG_Belt",
+  "stars": 0,
+  "url": "https://github.com/Repsejs/ECG_Belt"
+ },
  "github.com/researchkit/mpower": {
   "archived": true,
   "checked": "2026-12-10",
@@ -50862,6 +51570,18 @@
   "repo": "RJGns/Tizen-wearable-nightscout-BG",
   "stars": 2,
   "url": "https://github.com/RJGns/Tizen-wearable-nightscout-BG"
+ },
+ "github.com/rjrobsonjunior/bioimpedancescale_of2": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2025-02-19",
+  "renamed": false,
+  "repo": "rjrobsonjunior/BioimpedanceScale_OF2",
+  "stars": 2,
+  "url": "https://github.com/rjrobsonjunior/BioimpedanceScale_OF2"
  },
  "github.com/rkboss6/bluewatch": {
   "archived": false,
@@ -52332,6 +53052,18 @@
   "stars": 3,
   "url": "https://github.com/sahikabetul/Motion-Compensated-Pulse-Rate-Estimation-by-Wearable-Device-Data"
  },
+ "github.com/sahilux/loophole": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "GPL-3.0",
+  "missing": false,
+  "pushed": "2026-12-08",
+  "renamed": false,
+  "repo": "SahilUX/loophole",
+  "stars": 0,
+  "url": "https://github.com/SahilUX/loophole"
+ },
  "github.com/saiketa/gaitfm": {
   "archived": false,
   "checked": "2026-12-10",
@@ -53232,6 +53964,18 @@
   "stars": 56,
   "url": "https://github.com/sayed0am/unstrap"
  },
+ "github.com/sbilkus1/vitachrona-firmware": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "Apache-2.0",
+  "missing": false,
+  "pushed": "2026-08-07",
+  "renamed": false,
+  "repo": "sbilkus1/vitachrona-firmware",
+  "stars": 0,
+  "url": "https://github.com/sbilkus1/vitachrona-firmware"
+ },
  "github.com/sbis04/flutter_os_wear": {
   "archived": false,
   "checked": "2026-12-10",
@@ -53855,6 +54599,18 @@
   "repo": "seemoo-lab/watchwitch",
   "stars": 141,
   "url": "https://github.com/seemoo-lab/watchwitch"
+ },
+ "github.com/seemoo-lab/watchwitch-tools": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "GPL-3.0",
+  "missing": false,
+  "pushed": "2026-03-03",
+  "renamed": false,
+  "repo": "seemoo-lab/watchwitch-tools",
+  "stars": 17,
+  "url": "https://github.com/seemoo-lab/watchwitch-tools"
  },
  "github.com/sehunfromdaegu/ecg_jepa": {
   "archived": false,
@@ -55301,6 +56057,18 @@
   "stars": 2,
   "url": "https://github.com/sKribble45/GlucoView"
  },
+ "github.com/skykauf/hormone-from-physiology": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-09-08",
+  "renamed": false,
+  "repo": "skykauf/hormone-from-physiology",
+  "stars": 0,
+  "url": "https://github.com/skykauf/hormone-from-physiology"
+ },
  "github.com/skylot/jadx": {
   "archived": false,
   "checked": "2026-12-10",
@@ -56541,6 +57309,18 @@
   "repo": "StanfordBDHG/XCTHealthKit",
   "stars": 21,
   "url": "https://github.com/StanfordBDHG/XCTHealthKit"
+ },
+ "github.com/stanfordbioinformatics/wearable-infection": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "Apache-2.0",
+  "missing": false,
+  "pushed": "2021-09-20",
+  "renamed": false,
+  "repo": "StanfordBioinformatics/wearable-infection",
+  "stars": 18,
+  "url": "https://github.com/StanfordBioinformatics/wearable-infection"
  },
  "github.com/stanfordnmbl/imu-fog-detection": {
   "archived": false,
@@ -57879,6 +58659,18 @@
   "stars": 3,
   "url": "https://github.com/SweetzpotAS/TCXZpot-Java"
  },
+ "github.com/swiftraccoon/corevitals": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-07-19",
+  "renamed": false,
+  "repo": "swiftraccoon/CoreVitals",
+  "stars": 0,
+  "url": "https://github.com/swiftraccoon/CoreVitals"
+ },
  "github.com/swissalpine/garmin-xdrip-spike-nightscout-watchface": {
   "archived": false,
   "checked": "2026-12-10",
@@ -58682,6 +59474,18 @@
   "repo": "telo-inc/claude-plugin",
   "stars": 0,
   "url": "https://github.com/telo-inc/claude-plugin"
+ },
+ "github.com/tennousuathena/openecg": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-11-21",
+  "renamed": false,
+  "repo": "TennousuAthena/OpenECG",
+  "stars": 0,
+  "url": "https://github.com/TennousuAthena/OpenECG"
  },
  "github.com/teramonagi/fitbitr": {
   "archived": false,
@@ -61278,6 +62082,18 @@
   "stars": 10,
   "url": "https://github.com/trixing/limitter_ios"
  },
+ "github.com/troggoman/body-comp-scale": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-08-03",
+  "renamed": false,
+  "repo": "TroggoMan/body-comp-scale",
+  "stars": 0,
+  "url": "https://github.com/TroggoMan/body-comp-scale"
+ },
  "github.com/trumpetsherald/healthkitgrafana": {
   "archived": false,
   "checked": "2026-12-10",
@@ -61775,6 +62591,18 @@
   "stars": 68,
   "url": "https://github.com/twstokes/healthdata_influx"
  },
+ "github.com/txst-cs-smartfall/smartfallmm-dataset": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-08-20",
+  "renamed": false,
+  "repo": "txst-cs-smartfall/SmartFallMM-Dataset",
+  "stars": 7,
+  "url": "https://github.com/txst-cs-smartfall/SmartFallMM-Dataset"
+ },
  "github.com/tyan66666/wansync": {
   "archived": false,
   "checked": "2026-12-10",
@@ -62050,6 +62878,18 @@
   "repo": "UArizonaCB2/fitbitfields",
   "stars": 0,
   "url": "https://github.com/UArizonaCB2/fitbitfields"
+ },
+ "github.com/ubicomplab/oximetry-phone-cam-data": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2025-02-14",
+  "renamed": false,
+  "repo": "ubicomplab/oximetry-phone-cam-data",
+  "stars": 50,
+  "url": "https://github.com/ubicomplab/oximetry-phone-cam-data"
  },
  "github.com/ubicomplab/rppg-toolbox": {
   "archived": false,
@@ -62495,6 +63335,18 @@
   "stars": 3,
   "url": "https://github.com/upsidedownlabs/Reusable-Electrodes"
  },
+ "github.com/uqjwy/whoop-alternative": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "NOASSERTION",
+  "missing": false,
+  "pushed": "2025-09-07",
+  "renamed": false,
+  "repo": "uqjwy/whoop-alternative",
+  "stars": 4,
+  "url": "https://github.com/uqjwy/whoop-alternative"
+ },
  "github.com/urban82/beurerscalemanager": {
   "archived": false,
   "checked": "2026-12-10",
@@ -62679,6 +63531,18 @@
   "repo": "UW-EXP/GLOBEM",
   "stars": 352,
   "url": "https://github.com/UW-EXP/GLOBEM"
+ },
+ "github.com/uwmadison-chm/pyostrap": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-09-18",
+  "renamed": false,
+  "repo": "uwmadison-chm/pyostrap",
+  "stars": 0,
+  "url": "https://github.com/uwmadison-chm/pyostrap"
  },
  "github.com/uxgnod/coros-sports-data": {
   "archived": false,
@@ -63172,6 +64036,18 @@
   "stars": 5,
   "url": "https://github.com/victornottat/garmin-trimp"
  },
+ "github.com/victorrubia/tfm": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "CC0-1.0",
+  "missing": false,
+  "pushed": "2025-01-17",
+  "renamed": false,
+  "repo": "VictorRubia/TFM",
+  "stars": 0,
+  "url": "https://github.com/VictorRubia/TFM"
+ },
  "github.com/vikastiwari199915/amazfit-gtr-2e": {
   "archived": false,
   "checked": "2026-12-10",
@@ -63291,6 +64167,18 @@
   "repo": "vinicius-saraiva/garmin-sailing-mcp",
   "stars": 3,
   "url": "https://github.com/vinicius-saraiva/garmin-sailing-mcp"
+ },
+ "github.com/vipin1113/smart-ring-project": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-05-14",
+  "renamed": false,
+  "repo": "Vipin1113/smart-ring-project",
+  "stars": 0,
+  "url": "https://github.com/Vipin1113/smart-ring-project"
  },
  "github.com/virtualabs/btlejack": {
   "archived": false,
@@ -63770,6 +64658,18 @@
   "stars": 33,
   "url": "https://github.com/walidbadar/ZSband"
  },
+ "github.com/walidbadar/zsband/blob/main/drivers/sensor/afe4900/afe4900.c": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "Apache-2.0",
+  "missing": false,
+  "pushed": "2026-11-09",
+  "renamed": false,
+  "repo": "walidbadar/ZSband",
+  "stars": 33,
+  "url": "https://github.com/walidbadar/ZSband/blob/main/drivers/sensor/afe4900/afe4900.c"
+ },
  "github.com/walkabillylab/activitycounts": {
   "archived": false,
   "checked": "2026-12-10",
@@ -63997,6 +64897,18 @@
   "repo": "watsonbox/obsidian-strava-sync",
   "stars": 28,
   "url": "https://github.com/watsonbox/obsidian-strava-sync"
+ },
+ "github.com/waves-collaborative/waves": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "NOASSERTION",
+  "missing": false,
+  "pushed": "2026-12-04",
+  "renamed": false,
+  "repo": "WAVES-Collaborative/WAVES",
+  "stars": 2,
+  "url": "https://github.com/WAVES-Collaborative/WAVES"
  },
  "github.com/wayemelse/allure": {
   "archived": false,
@@ -64970,6 +65882,18 @@
   "stars": 1,
   "url": "https://github.com/wynn-dev/hearloom"
  },
+ "github.com/wyolum/mmm": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-06-07",
+  "renamed": false,
+  "repo": "wyolum/mmM",
+  "stars": 2,
+  "url": "https://github.com/wyolum/mmM"
+ },
  "github.com/wysie/google-health-local-sync": {
   "archived": false,
   "checked": "2026-12-10",
@@ -65342,6 +66266,18 @@
   "stars": 10,
   "url": "https://github.com/xmartlabs/vytalLink"
  },
+ "github.com/xmens/galaxy-watch-iphone-bridge": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-08-31",
+  "renamed": false,
+  "repo": "XmenS/galaxy-watch-iphone-bridge",
+  "stars": 1,
+  "url": "https://github.com/XmenS/galaxy-watch-iphone-bridge"
+ },
  "github.com/xnuxer88/react-native-health-ext": {
   "archived": false,
   "checked": "2026-12-10",
@@ -65485,6 +66421,18 @@
   "repo": "xuan25/HeartRateStreamer-WatchOS",
   "stars": 5,
   "url": "https://github.com/xuan25/HeartRateStreamer-WatchOS"
+ },
+ "github.com/yaaoppong/womens-health-ml": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-08-14",
+  "renamed": false,
+  "repo": "YaaOppong/womens-health-ml",
+  "stars": 0,
+  "url": "https://github.com/YaaOppong/womens-health-ml"
  },
  "github.com/yadheedhya06/mcp-server-whoop": {
   "archived": false,
@@ -65821,6 +66769,18 @@
   "repo": "yerzhansa/enduragent",
   "stars": 54,
   "url": "https://github.com/yerzhansa/enduragent"
+ },
+ "github.com/yeswantsakthi-hub/nadisense": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-11-12",
+  "renamed": false,
+  "repo": "yeswantsakthi-hub/NadiSense",
+  "stars": 0,
+  "url": "https://github.com/yeswantsakthi-hub/NadiSense"
  },
  "github.com/yghokim/omnitrack_android": {
   "archived": false,
@@ -66926,6 +67886,30 @@
   "stars": 0,
   "url": "https://github.com/zeyang01/metatwin-physiology-mcp"
  },
+ "github.com/zfzhong/slog": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-09-17",
+  "renamed": false,
+  "repo": "zfzhong/Slog",
+  "stars": 0,
+  "url": "https://github.com/zfzhong/Slog"
+ },
+ "github.com/zfzhong/slogger": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-09-24",
+  "renamed": false,
+  "repo": "zfzhong/slogger",
+  "stars": 0,
+  "url": "https://github.com/zfzhong/slogger"
+ },
  "github.com/zh2x/bci_protocol": {
   "archived": false,
   "checked": "2026-12-10",
@@ -67045,6 +68029,18 @@
   "repo": "zhaxidele/Foundation-Models-Defining-A-New-Era-In-Human-Activity-Recognition",
   "stars": 37,
   "url": "https://github.com/zhaxidele/Foundation-Models-Defining-A-New-Era-In-Human-Activity-Recognition"
+ },
+ "github.com/zhelearn/polar-python": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-04-21",
+  "renamed": false,
+  "repo": "zHElEARN/polar-python",
+  "stars": 42,
+  "url": "https://github.com/zHElEARN/polar-python"
  },
  "github.com/zhengqili/ppg-acc-dataset": {
   "checked": "2026-12-10",

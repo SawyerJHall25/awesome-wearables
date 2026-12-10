@@ -2,9 +2,9 @@
 
 Servers, personal record stores, study platforms and dashboards that gather data from many devices.
 
-305 projects in 28 groups. Generated from [`data/projects/platforms.jsonl`](../data/projects/platforms.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+309 projects in 29 groups. Generated from [`data/projects/platforms.jsonl`](../data/projects/platforms.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[Aggregation platforms](#aggregation-platforms) · [Training logs](#training-logs) · [Mobile sensing frameworks](#mobile-sensing-frameworks) · [RADAR-base](#radar-base) · [Stanford Spezi](#stanford-spezi) · [Personal record stores](#personal-record-stores) · [Quantified-self platforms](#quantified-self-platforms) · [Self-hosted dashboards](#self-hosted-dashboards) · [Commercial unified APIs (open SDKs)](#commercial-unified-apis-open-sdks) · [Gadgetbridge data](#gadgetbridge-data) · [Study platforms](#study-platforms) · [CARP](#carp) · [ResearchKit family](#researchkit-family) · [Study data pipelines](#study-data-pipelines) · [Home Assistant](#home-assistant) · [Activity analysis](#activity-analysis) · [AWARE](#aware) · [Beiwe](#beiwe) · [JITAI](#jitai) · [mCerebrum](#mcerebrum) · [mindLAMP](#mindlamp) · [Personal data](#personal-data) · [Sleep diaries](#sleep-diaries) · [EMA tools](#ema-tools) · [Commercial study platforms (open pieces)](#commercial-study-platforms-open-pieces) · [Bangle.js / Espruino](#banglejs--espruino) · [FIT files](#fit-files) · [Recovery scores](#recovery-scores)
+[Aggregation platforms](#aggregation-platforms) · [Training logs](#training-logs) · [RADAR-base](#radar-base) · [Mobile sensing frameworks](#mobile-sensing-frameworks) · [Personal record stores](#personal-record-stores) · [Stanford Spezi](#stanford-spezi) · [Quantified-self platforms](#quantified-self-platforms) · [Self-hosted dashboards](#self-hosted-dashboards) · [Commercial unified APIs (open SDKs)](#commercial-unified-apis-open-sdks) · [Gadgetbridge data](#gadgetbridge-data) · [Study platforms](#study-platforms) · [CARP](#carp) · [ResearchKit family](#researchkit-family) · [Study data pipelines](#study-data-pipelines) · [Home Assistant](#home-assistant) · [Activity analysis](#activity-analysis) · [AWARE](#aware) · [Beiwe](#beiwe) · [JITAI](#jitai) · [mCerebrum](#mcerebrum) · [mindLAMP](#mindlamp) · [Personal data](#personal-data) · [Sleep diaries](#sleep-diaries) · [EMA tools](#ema-tools) · [Commercial study platforms (open pieces)](#commercial-study-platforms-open-pieces) · [Bangle.js / Espruino](#banglejs--espruino) · [FIT files](#fit-files) · [Recovery scores](#recovery-scores) · [Route status](#route-status)
 
 ## Aggregation platforms
 
@@ -112,6 +112,29 @@ Servers, personal record stores, study platforms and dashboards that gather data
 | [goffline](https://gitlab.com/a_ba/goffline) | Self-hosted Strava and Garmin Connect alternative built with Django and React. | Garmin | unknown |  |  |
 | [OpenTracks](https://codeberg.org/OpenTracksApp/OpenTracks) | Privacy-first Android sport tracker that records GPS and Bluetooth heart rate, cadence and power sensors locally. | BLE heart rate straps | Apache-2.0 |  |  |
 
+## RADAR-base
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [RADAR-base pRMT Android](https://github.com/RADAR-base/radar-prmt-android) | Passive remote-monitoring Android app that streams phone sensors and Bluetooth wearables into a RADAR-base study server. | Empatica E4, Faros, Polar, Fitbit | Apache-2.0 | 27 | 2026-11 |
+| [RADAR-Kubernetes](https://github.com/RADAR-base/RADAR-Kubernetes) | Kubernetes deployment of the whole RADAR-base platform. |  | Apache-2.0 | 25 | 2026-12 |
+| [RADAR-base Management Portal](https://github.com/RADAR-base/ManagementPortal) | Study, participant and device management service for RADAR-base deployments. |  | Apache-2.0 | 23 | 2026-10 |
+| [RADAR-base Active app (aRMT)](https://github.com/RADAR-base/RADAR-Questionnaire) | Questionnaire app that delivers scheduled surveys within a RADAR-base study. |  | Apache-2.0 | 18 | 2026-11 |
+| [radarpipeline](https://github.com/RADAR-base/radarpipeline) | Python package for feature generation and charts from RADAR-base study data. |  | Apache-2.0 | 8 | 2026-12 |
+| [radar-commons-android](https://github.com/RADAR-base/radar-commons-android) | RADAR-base Android plugins that stream raw ECG, optical, RR and motion samples from Polar, Empatica, Faros and other devices into the platform. | Polar H10, Polar Verity Sense, Polar Vantage V3, Empatica E4, Bittium Faros | Apache-2.0 | 6 | 2026-11 |
+| [RADAR-base REST connector](https://github.com/RADAR-base/RADAR-REST-Connector) | Kafka source that pulls wearable vendor APIs such as Fitbit into a RADAR-base study. | Fitbit, Oura | Apache-2.0 | 5 | 2026-12 |
+| [RADAR-base Biovotion plugin](https://github.com/RADAR-base/radar-android-biovotion) (archived) | Archived pRMT plugin for the Biovotion Everion armband. | Biovotion Everion | Apache-2.0 | 2 | 2021-08 |
+| [RADAR-base Empatica plugin](https://github.com/RADAR-base/radar-android-empatica) (archived) | Archived pRMT plugin that streamed raw Empatica E4 signals (BVP, EDA, temperature, motion) into RADAR-base. | Empatica E4 | Apache-2.0 | 2 | 2021-08 |
+| [RADAR-base push endpoint](https://github.com/RADAR-base/RADAR-PushEndpoint) | Gateway that accepts push-based vendor data, such as the Garmin Health API, into RADAR-base. | Garmin | Apache-2.0 | 2 | 2026-12 |
+| [RADAR-base docs](https://github.com/RADAR-base/radar-base-docs) | Source of the RADAR-base developer documentation. |  | Apache-2.0 | 1 | 2026-12 |
+| [RADAR-base Faros plugin](https://github.com/RADAR-base/radar-android-faros) (archived) | Archived pRMT plugin for the Bittium Faros ECG patch. | Bittium Faros | Apache-2.0 | 1 | 2021-08 |
+| [RADAR-base REST source auth](https://github.com/RADAR-base/RADAR-Rest-Source-Auth) | Service that runs the OAuth flow so participants can link wearable accounts to a study. | Fitbit, Garmin, Oura | Apache-2.0 | 1 | 2026-12 |
+| [RADAR-base upload connector](https://github.com/RADAR-base/radar-upload-source-connector) | Lets researchers upload device files (for example Axivity or Empatica exports) into RADAR-base. | Axivity, Empatica | Apache-2.0 | 1 | 2026-10 |
+| [radar-output-restructure](https://github.com/RADAR-base/radar-output-restructure) | Turns RADAR-base Avro archives into per-participant, per-topic CSV or JSON files. |  | Apache-2.0 | 1 | 2026-10 |
+| [RADAR-base pRMT iOS](https://github.com/RADAR-base/radar-prmt-ios) (quiet) | iOS version of the RADAR-base passive monitoring app. | iPhone | Apache-2.0 | 0 | 2023-06 |
+| [RADAR-base SensorKit plugin](https://github.com/RADAR-base/radar-sensorkit-cordova) (quiet) | Cordova plugin that brings Apple SensorKit data into the RADAR-base active app. | Apple Watch, iPhone | unknown | 0 | 2024-11 |
+| [RADAR-base](https://bio.tools/RADAR-base) | Open mobile health platform that collects and analyses streaming data from sensors, wearables and phones. |  | unknown |  |  |
+
 ## Mobile sensing frameworks
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -134,27 +157,24 @@ Servers, personal record stores, study platforms and dashboards that gather data
 | [Passive Data Kit external sensors](https://github.com/bric-digital/PassiveDataKit-External-Sensors) (quiet) | Passive Data Kit module for collecting data from external sensors. |  | Apache-2.0 | 0 | 2024-03 |
 | [Passive Data Kit HealthKit](https://github.com/bric-digital/PassiveDataKit-iOS-HealthKit) (quiet) | Passive Data Kit module that collects HealthKit data on iOS. | Apple Health | Apache-2.0 | 0 | 2021-10 |
 
-## RADAR-base
+## Personal record stores
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
-| [RADAR-base pRMT Android](https://github.com/RADAR-base/radar-prmt-android) | Passive remote-monitoring Android app that streams phone sensors and Bluetooth wearables into a RADAR-base study server. | Empatica E4, Faros, Polar, Fitbit | Apache-2.0 | 27 | 2026-11 |
-| [RADAR-Kubernetes](https://github.com/RADAR-base/RADAR-Kubernetes) | Kubernetes deployment of the whole RADAR-base platform. |  | Apache-2.0 | 25 | 2026-12 |
-| [RADAR-base Management Portal](https://github.com/RADAR-base/ManagementPortal) | Study, participant and device management service for RADAR-base deployments. |  | Apache-2.0 | 23 | 2026-10 |
-| [RADAR-base Active app (aRMT)](https://github.com/RADAR-base/RADAR-Questionnaire) | Questionnaire app that delivers scheduled surveys within a RADAR-base study. |  | Apache-2.0 | 18 | 2026-11 |
-| [radarpipeline](https://github.com/RADAR-base/radarpipeline) | Python package for feature generation and charts from RADAR-base study data. |  | Apache-2.0 | 8 | 2026-12 |
-| [RADAR-base REST connector](https://github.com/RADAR-base/RADAR-REST-Connector) | Kafka source that pulls wearable vendor APIs such as Fitbit into a RADAR-base study. | Fitbit, Oura | Apache-2.0 | 5 | 2026-12 |
-| [RADAR-base Biovotion plugin](https://github.com/RADAR-base/radar-android-biovotion) (archived) | Archived pRMT plugin for the Biovotion Everion armband. | Biovotion Everion | Apache-2.0 | 2 | 2021-08 |
-| [RADAR-base Empatica plugin](https://github.com/RADAR-base/radar-android-empatica) (archived) | Archived pRMT plugin that streamed raw Empatica E4 signals (BVP, EDA, temperature, motion) into RADAR-base. | Empatica E4 | Apache-2.0 | 2 | 2021-08 |
-| [RADAR-base push endpoint](https://github.com/RADAR-base/RADAR-PushEndpoint) | Gateway that accepts push-based vendor data, such as the Garmin Health API, into RADAR-base. | Garmin | Apache-2.0 | 2 | 2026-12 |
-| [RADAR-base docs](https://github.com/RADAR-base/radar-base-docs) | Source of the RADAR-base developer documentation. |  | Apache-2.0 | 1 | 2026-12 |
-| [RADAR-base Faros plugin](https://github.com/RADAR-base/radar-android-faros) (archived) | Archived pRMT plugin for the Bittium Faros ECG patch. | Bittium Faros | Apache-2.0 | 1 | 2021-08 |
-| [RADAR-base REST source auth](https://github.com/RADAR-base/RADAR-Rest-Source-Auth) | Service that runs the OAuth flow so participants can link wearable accounts to a study. | Fitbit, Garmin, Oura | Apache-2.0 | 1 | 2026-12 |
-| [RADAR-base upload connector](https://github.com/RADAR-base/radar-upload-source-connector) | Lets researchers upload device files (for example Axivity or Empatica exports) into RADAR-base. | Axivity, Empatica | Apache-2.0 | 1 | 2026-10 |
-| [radar-output-restructure](https://github.com/RADAR-base/radar-output-restructure) | Turns RADAR-base Avro archives into per-participant, per-topic CSV or JSON files. |  | Apache-2.0 | 1 | 2026-10 |
-| [RADAR-base pRMT iOS](https://github.com/RADAR-base/radar-prmt-ios) (quiet) | iOS version of the RADAR-base passive monitoring app. | iPhone | Apache-2.0 | 0 | 2023-06 |
-| [RADAR-base SensorKit plugin](https://github.com/RADAR-base/radar-sensorkit-cordova) (quiet) | Cordova plugin that brings Apple SensorKit data into the RADAR-base active app. | Apple Watch, iPhone | unknown | 0 | 2024-11 |
-| [RADAR-base](https://bio.tools/RADAR-base) | Open mobile health platform that collects and analyses streaming data from sensors, wearables and phones. |  | unknown |  |  |
+| [HealthLog](https://github.com/MBombeck/HealthLog) | Self-hosted PWA for weight, blood pressure, glucose, sleep and more, with companion apps syncing Apple Health and Health Connect. | Apple Health, Health Connect, Withings, Apple Watch | unknown | 374 | 2026-12 |
+| [health-workbench](https://github.com/notoriouslab/health-workbench) | Local desktop app that merges Taiwan's health passbook and Apple Health exports into a searchable personal record. | Apple Watch | MIT | 100 | 2026-11 |
+| [HealthWallet.me](https://github.com/LifeValue/HealthWallet.me) | Patient-controlled health record app with on-device AI. | heart-rate | GPL-3.0 | 76 | 2026-11 |
+| [aurboda](https://github.com/fiddur/aurboda) | Self-hosted personal data warehouse that pulls Health Connect, Oura, Garmin and Strava data and answers assistants through MCP. | Oura Ring, Garmin | AGPL-3.0 | 44 | 2026-12 |
+| [haelan](https://github.com/bardesss/haelan) | Self-hosted dashboard and SQLite mirror of a household's Google Health (Fitbit) data. | Fitbit, Pixel Watch | AGPL-3.0 | 43 | 2026-12 |
+| [Health Assistant](https://github.com/health-assistant-io/health-assistant) | Self-hosted health record joining labs, visits, medications and wearable data. | heart-rate, hrv, sleep, steps, activity | Apache-2.0 | 41 | 2026-12 |
+| [PulsHealth](https://github.com/PulsHealth/pulshealth) | Moves Apple Health data into your own database with dashboards and a read-only MCP endpoint. | Apple Watch | Apache-2.0 | 34 | 2026-12 |
+| [FreeReps](https://github.com/meltforce/FreeReps) | Self-hosted health data server with charts and an MCP interface. | heart-rate, hrv, sleep, steps, activity | MIT | 31 | 2026-12 |
+| [healthquery](https://github.com/nikira-studio/healthquery) | Self-hosted dashboard that receives Android Health Connect data by webhook and stores it losslessly. | Health Connect | MIT | 12 | 2026-11 |
+| [OwnHealth](https://github.com/GeiserX/OwnHealth) | Self-hosted health data layer for labs, records, wearables and genome. | Apple Watch | AGPL-3.0 | 7 | 2026-12 |
+| [sanguity](https://github.com/sanguity/sanguity) | Self-hosted household health record that puts labs, visits and wearable data on one timeline. |  | AGPL-3.0 | 4 | 2026-12 |
+| [vitametr](https://github.com/ACiDekCZ/vitametr) | Offline-first PWA tracking lab results and home measurements. | blood-pressure, weight | MPL-2.0 | 3 | 2026-11 |
+| [@mstuart/vitals](https://github.com/mstuart/vitals) | Local-first archive of Google Health API data from Fitbit and Pixel Watch, with baseline-deviation alerts and an MCP server. | Fitbit, Pixel Watch | MIT | 1 | 2026-12 |
+| [oura-platform](https://github.com/Egoushka/oura-platform) | Self-hosted warehouse that copies Oura data into your own Postgres or TimescaleDB. | Oura | Apache-2.0 | 1 | 2026-12 |
 
 ## Stanford Spezi
 
@@ -174,24 +194,6 @@ Servers, personal record stores, study platforms and dashboards that gather data
 | [SpeziStudy](https://github.com/StanfordSpezi/SpeziStudy) | Definitions for reusable study components in Spezi apps. |  | MIT | 3 | 2026-12 |
 | [Spezi Study Platform (web)](https://github.com/StanfordSpezi/SpeziStudyPlatform-Web) | Web console for setting up and managing Spezi studies. |  | MIT | 2 | 2026-05 |
 | [SpeziSensorKit](https://github.com/StanfordSpezi/SpeziSensorKit) | Spezi module for reading Apple SensorKit research data. | Apple Watch, iPhone | MIT | 2 | 2026-04 |
-
-## Personal record stores
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [HealthLog](https://github.com/MBombeck/HealthLog) | Self-hosted PWA for weight, blood pressure, glucose, sleep and more, with companion apps syncing Apple Health and Health Connect. | Apple Health, Health Connect, Withings, Apple Watch | unknown | 374 | 2026-12 |
-| [health-workbench](https://github.com/notoriouslab/health-workbench) | Local desktop app that merges Taiwan's health passbook and Apple Health exports into a searchable personal record. | Apple Watch | MIT | 100 | 2026-11 |
-| [HealthWallet.me](https://github.com/LifeValue/HealthWallet.me) | Patient-controlled health record app with on-device AI. | heart-rate | GPL-3.0 | 76 | 2026-11 |
-| [haelan](https://github.com/bardesss/haelan) | Self-hosted dashboard and SQLite mirror of a household's Google Health (Fitbit) data. | Fitbit, Pixel Watch | AGPL-3.0 | 43 | 2026-12 |
-| [Health Assistant](https://github.com/health-assistant-io/health-assistant) | Self-hosted health record joining labs, visits, medications and wearable data. | heart-rate, hrv, sleep, steps, activity | Apache-2.0 | 41 | 2026-12 |
-| [PulsHealth](https://github.com/PulsHealth/pulshealth) | Moves Apple Health data into your own database with dashboards and a read-only MCP endpoint. | Apple Watch | Apache-2.0 | 34 | 2026-12 |
-| [FreeReps](https://github.com/meltforce/FreeReps) | Self-hosted health data server with charts and an MCP interface. | heart-rate, hrv, sleep, steps, activity | MIT | 31 | 2026-12 |
-| [healthquery](https://github.com/nikira-studio/healthquery) | Self-hosted dashboard that receives Android Health Connect data by webhook and stores it losslessly. | Health Connect | MIT | 12 | 2026-11 |
-| [OwnHealth](https://github.com/GeiserX/OwnHealth) | Self-hosted health data layer for labs, records, wearables and genome. | Apple Watch | AGPL-3.0 | 7 | 2026-12 |
-| [sanguity](https://github.com/sanguity/sanguity) | Self-hosted household health record that puts labs, visits and wearable data on one timeline. |  | AGPL-3.0 | 4 | 2026-12 |
-| [vitametr](https://github.com/ACiDekCZ/vitametr) | Offline-first PWA tracking lab results and home measurements. | blood-pressure, weight | MPL-2.0 | 3 | 2026-11 |
-| [@mstuart/vitals](https://github.com/mstuart/vitals) | Local-first archive of Google Health API data from Fitbit and Pixel Watch, with baseline-deviation alerts and an MCP server. | Fitbit, Pixel Watch | MIT | 1 | 2026-12 |
-| [oura-platform](https://github.com/Egoushka/oura-platform) | Self-hosted warehouse that copies Oura data into your own Postgres or TimescaleDB. | Oura | Apache-2.0 | 1 | 2026-12 |
 
 ## Quantified-self platforms
 
@@ -289,6 +291,7 @@ Servers, personal record stores, study platforms and dashboards that gather data
 | [CARP Gardener](https://github.com/carp-dk/carp-gardener) | Framework for server-side integration of wearable and activity-tracker clouds into CARP. | heart-rate, hrv, sleep, steps, activity | MIT | 1 | 2026-11 |
 | [Movesense Plus](https://github.com/carp-dk/movesense_plus) | Flutter plugin bundling the Movesense MDS SDK for Movesense sensors. | Movesense | MIT | 1 | 2026-11 |
 | [mpathsenser](https://github.com/koenniem/mpathsenser) | R package for processing passive sensing data from m-Path Sense, which builds on CARP. | accelerometer, activity, gps | GPL-3.0 | 1 | 2026-10 |
+| [carp_polar_package](https://github.com/carp-dk/carp.sensing-flutter/tree/main/packages/carp_polar_package) | CARP Mobile Sensing package that samples ECG, optical, PP-interval and motion data from Polar H10, H9 and Verity Sense into a CARP study. | Polar H10, Polar H9, Polar Verity Sense | MIT |  |  |
 
 ## ResearchKit family
 
@@ -450,3 +453,9 @@ Servers, personal record stores, study platforms and dashboards that gather data
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [leap](https://github.com/h0tman5/leap) | Android app giving WHOOP-style recovery, sleep and strain scores for the Amazfit Helio Strap and Health Connect devices. | Amazfit Helio Strap | unknown | 3 | 2026-11 |
+
+## Route status
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Terra API status](https://status.tryterra.co) | Commercial aggregator's public status page: uptime for its 89 provider integrations and dated notices when a vendor route changes. |  | proprietary |  |  |

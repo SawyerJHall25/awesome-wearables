@@ -2,9 +2,9 @@
 
 Signal processing and analysis code, grouped by the signal it works on.
 
-734 projects in 36 groups. Generated from [`data/projects/algorithms.jsonl`](../data/projects/algorithms.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+749 projects in 36 groups. Generated from [`data/projects/algorithms.jsonl`](../data/projects/algorithms.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[Accelerometry and physical activity](#accelerometry-and-physical-activity) · [Heart rate variability](#heart-rate-variability) · [Sleep](#sleep) · [ECG and beat detection](#ecg-and-beat-detection) · [Gait and mobility](#gait-and-mobility) · [Biosignal toolkits](#biosignal-toolkits) · [PPG and pulse rate](#ppg-and-pulse-rate) · [rPPG](#rppg) · [Activity recognition](#activity-recognition) · [Energy, fitness and training load](#energy-fitness-and-training-load) · [Blood pressure from PPG](#blood-pressure-from-ppg) · [Circadian rhythm and regularity](#circadian-rhythm-and-regularity) · [CGM glucose analytics](#cgm-glucose-analytics) · [EDA and stress](#eda-and-stress) · [Signal quality](#signal-quality) · [On-device and embedded](#on-device-and-embedded) · [Data preparation and sync](#data-preparation-and-sync) · [AF and arrhythmia](#af-and-arrhythmia) · [Step counting](#step-counting) · [Respiration](#respiration) · [SpO2 and sleep apnoea](#spo2-and-sleep-apnoea) · [Readiness, recovery and strain scores](#readiness-recovery-and-strain-scores) · [Falls and seizures](#falls-and-seizures) · [EMG](#emg) · [Gesture and behaviour detection](#gesture-and-behaviour-detection) · [Temperature, cycle and illness](#temperature-cycle-and-illness) · [Gadgetbridge database](#gadgetbridge-database) · [Aggregation](#aggregation) · [Biofeedback](#biofeedback) · [EEG](#eeg) · [Empatica](#empatica) · [Mood](#mood) · [Polar](#polar) · [Samsung](#samsung) · [Study data](#study-data) · [Xiaomi](#xiaomi)
+[Accelerometry and physical activity](#accelerometry-and-physical-activity) · [Heart rate variability](#heart-rate-variability) · [Sleep](#sleep) · [ECG and beat detection](#ecg-and-beat-detection) · [Gait and mobility](#gait-and-mobility) · [Biosignal toolkits](#biosignal-toolkits) · [PPG and pulse rate](#ppg-and-pulse-rate) · [rPPG](#rppg) · [Activity recognition](#activity-recognition) · [Energy, fitness and training load](#energy-fitness-and-training-load) · [Blood pressure from PPG](#blood-pressure-from-ppg) · [Circadian rhythm and regularity](#circadian-rhythm-and-regularity) · [EDA and stress](#eda-and-stress) · [CGM glucose analytics](#cgm-glucose-analytics) · [Signal quality](#signal-quality) · [On-device and embedded](#on-device-and-embedded) · [Data preparation and sync](#data-preparation-and-sync) · [AF and arrhythmia](#af-and-arrhythmia) · [SpO2 and sleep apnoea](#spo2-and-sleep-apnoea) · [Step counting](#step-counting) · [Respiration](#respiration) · [Temperature, cycle and illness](#temperature-cycle-and-illness) · [Readiness, recovery and strain scores](#readiness-recovery-and-strain-scores) · [Falls and seizures](#falls-and-seizures) · [EMG](#emg) · [Gesture and behaviour detection](#gesture-and-behaviour-detection) · [Gadgetbridge database](#gadgetbridge-database) · [Aggregation](#aggregation) · [Biofeedback](#biofeedback) · [EEG](#eeg) · [Empatica](#empatica) · [Mood](#mood) · [Polar](#polar) · [Samsung](#samsung) · [Study data](#study-data) · [Xiaomi](#xiaomi)
 
 ## Accelerometry and physical activity
 
@@ -199,6 +199,7 @@ Signal processing and analysis code, grouped by the signal it works on.
 | [physioex](https://github.com/guidogagl/physioex) | PyTorch library for explainable sleep staging from physiological signals, with standard datasets and models. | ecg, sleep, eeg | MIT | 34 | 2026-12 |
 | [sleepkit](https://github.com/AmbiqAI/sleepkit) | Python framework for training and deploying sleep staging and apnea models on tiny edge processors. | Ambiq Apollo | BSD-3-Clause | 33 | 2026-10 |
 | [sleep-analysis](https://github.com/tuchandra/sleep-analysis) (quiet) | Python analysis of one person's Fitbit sleep data. | Fitbit | MIT | 32 | 2018-01 |
+| [Ubi-SleepNet](https://github.com/bzhai/Ubi-SleepNet) | Deep-learning three-stage sleep classifier from wrist movement and heart rate, evaluated on the Apple Watch Sleep-Accel data and MESA. | Apple Watch | MIT | 31 | 2026-12 |
 | [ecg_respiration_sleep_staging](https://github.com/bdsp-core/ecg_respiration_sleep_staging) (quiet) | Sleep staging from ECG and respiration signals with deep learning, from the Brain Data Science Platform group. | ecg, respiration, sleep | MIT | 28 | 2022-12 |
 | [sleep_analysis](https://github.com/mad-lab-fau/sleep_analysis) | Python package for sleep analysis from IMU and radar recordings: sleep/wake detection and sleep endpoints. | accelerometer, sleep | MIT | 28 | 2025-04 |
 | [sleep_awake_benchmark](https://github.com/qcri/sleep_awake_benchmark) (quiet) | Benchmark of classic and machine-learning sleep/wake algorithms on large actigraphy data (MESA), with code. | ActiGraph | unknown | 28 | 2020-04 |
@@ -224,6 +225,8 @@ Signal processing and analysis code, grouped by the signal it works on.
 | [SingleChanSleepSimple](https://github.com/cliffordlab/SingleChanSleepSimple) (quiet) | Low-complexity single-channel sleep stager from the Clifford lab. | ecg, sleep | BSD-3-Clause | 1 | 2020-04 |
 | [actisomni](https://github.com/jhuwit/actisomni) | R package creating sleep measures from actigraphy, part of a JHU set of activity processing packages. | accelerometer, sleep | GPL-3.0 | 0 | 2026-11 |
 | [asleep](https://github.com/jhuwit/asleep) | R wrapper that runs the Oxford asleep sleep classifier on accelerometry from R. | accelerometer, sleep | MIT | 0 | 2026-12 |
+| [pisces](https://github.com/Arcascope/pisces) (archived) | Earlier Arcascope toolkit for training and comparing sleep-wake classifiers on wrist accelerometer data. | Apple Watch | Apache-2.0 | 0 | 2026-02 |
+| [pisces2](https://github.com/Arcascope/pisces2) | Python library for sleep-wake and four-class sleep staging from wrist acceleration, evaluated on Apple Watch and Empatica recordings with polysomnography. | Apple Watch, Empatica E4 | MIT | 0 | 2026-06 |
 | [sleep-models](https://github.com/Arcascope/sleep-models) | Open-weights sleep/wake and stage models for wearable accelerometry and heart rate. | Apple Watch | MIT | 0 | 2026-12 |
 | [sleep-wake-benchmarking](https://github.com/mad-lab-fau/sleep-wake-benchmarking) (quiet) | Benchmark comparing sleep/wake detection algorithms on wearable accelerometer and heart data with PSG labels. | heart-rate, accelerometer, sleep | unknown | 0 | 2022-06 |
 | [sleeper](https://github.com/jhuwit/sleeper) | R package estimating sleep status from wrist accelerometry with a trained model. | accelerometer, sleep | GPL-3.0 | 0 | 2026-10 |
@@ -314,6 +317,7 @@ Signal processing and analysis code, grouped by the signal it works on.
 | [eargait](https://github.com/mad-lab-fau/eargait) | Gait analysis package for ear-worn IMU sensors such as hearing aids. | accelerometer | MIT | 9 | 2025-12 |
 | [LocalDynamicStability](https://github.com/SjoerdBruijn/LocalDynamicStability) | MATLAB code for local dynamic stability of gait (Rosenstein method). | accelerometer | GPL-3.0 | 9 | 2026-11 |
 | [sit2standpy](https://github.com/pfizer-opensource/sit2standpy) (quiet) | Python module detecting and quantifying sit-to-stand transitions from a lumbar or wrist accelerometer. | accelerometer | MIT | 9 | 2021-05 |
+| [find_walking](https://github.com/MStraczkiewicz/find_walking) (quiet) | MATLAB method that finds walking bouts in accelerometer data from a phone or watch at any body location. | accelerometer, activity | unknown | 8 | 2023-07 |
 | [GaitEventDetection](https://github.com/kezhende/GaitEventDetection) (quiet) | MATLAB library detecting gait events from 3-axis accelerometer signals. | accelerometer | BSD-3-Clause | 8 | 2017-03 |
 | [gait-quality](https://github.com/yonbrand/gait-quality) | Self-supervised wrist-accelerometer models estimating daily-living gait quality (speed, cadence). | accelerometer | unknown | 7 | 2026-08 |
 | [GAIT_tool](https://github.com/matteonocilli/GAIT_tool) (quiet) | MATLAB tool for automatic detection of main gait events from inertial sensors. | accelerometer, gyroscope | unknown | 7 | 2023-03 |
@@ -412,6 +416,7 @@ Signal processing and analysis code, grouped by the signal it works on.
 | [Benchmarking-PPG-Peak-Detection-Algorithms-with-Reference-ECG](https://github.com/aim-lab/Benchmarking-PPG-Peak-Detection-Algorithms-with-Reference-ECG) (quiet) | Code that benchmarks PPG peak detectors against simultaneous ECG on public datasets. | ppg-raw, ecg | MIT | 15 | 2021-09 |
 | [SPCUP2015_PPG_LEARNING](https://github.com/WeiTang114/SPCUP2015_PPG_LEARNING) (quiet) | MATLAB learning-based heart rate tracker for wrist PPG with motion artefacts, built for the IEEE Signal Processing Cup 2015. | heart-rate, ppg-raw, accelerometer | unknown | 15 | 2015-02 |
 | [PPG-devices-comparison](https://github.com/marcoalt/PPG-devices-comparison) (quiet) | R analysis comparing RR intervals from several PPG devices with a Polar H7 chest strap. | Mio Alpha, Scosche Rhythm+, Kyto HRM-2931, Polar H7 | unknown | 14 | 2016-09 |
+| [GalaxyPPG-Supplementary-Code](https://github.com/Kaist-ICLab/GalaxyPPG-Supplementary-Code) | Denoising and peak-detection scripts used to compare Galaxy Watch 5 PPG heart rate and HRV with a chest ECG strap. | Samsung Galaxy Watch 5 | unknown | 13 | 2025-04 |
 | [Motion-compensated pulse rate (activity-aware)](https://github.com/aaryapatel007/Motion-Compensated-Pulse-Rate-Estimation) (quiet) | Activity-aware pulse-rate estimation from PPG and accelerometer sensors, using Fourier transforms. | heart-rate, ppg-raw, accelerometer | MIT | 11 | 2021-10 |
 | [Matlab-Open-Source-ADI173-PPG-Heart-Rate-Algorithm](https://github.com/memsindustrygroup/Matlab-Open-Source-ADI173-PPG-Heart-Rate-Algorithm) (quiet) | Example heart rate algorithm (no motion compensation) with test vectors recorded on an Analog Devices PPG front end. | ADPD173 | unknown | 10 | 2015-06 |
 | [PPGFeat](https://github.com/saadsur/PPGFeat) (quiet) | Extracts waveform features from single PPG pulses in MATLAB. | ppg-raw | MIT | 10 | 2024-05 |
@@ -533,6 +538,7 @@ Signal processing and analysis code, grouped by the signal it works on.
 | [football-heatmap](https://github.com/zhuliyang0/football-heatmap) | Local pipeline turning watch GPX, TCX or CSV exports into football heatmaps, sprint paths and heart-rate versus speed plots. | Garmin | MIT | 3 | 2026-09 |
 | [Kalman-Fitness-Fatigue](https://github.com/DorotheaKolossa/Kalman-Fitness-Fatigue) (quiet) | MATLAB Kalman-filter estimation of fitness and fatigue on top of the Banister impulse-response model. | energy | unknown | 3 | 2020-09 |
 | [tripy](https://github.com/etoumey/tripy) (quiet) | Python TRIMP calculator for running heart-rate data. | heart-rate | unknown | 3 | 2019-06 |
+| [WristBased-EE-Estimation](https://github.com/HAbitsLab/WristBased-EE-Estimation) | Python model that estimates METs from a Wear OS watch's accelerometer and gyroscope in people with obesity, tested against a metabolic cart. | Fossil Sport Gen 4 | MIT | 1 | 2025-09 |
 | [accelEE](https://github.com/paulhibbing/accelEE) | R package predicting energy expenditure from accelerometry with published equations. | ActiGraph | MIT | 0 | 2026-08 |
 | [accelEE](https://cran.r-project.org/package=accelEE) | R package predicting energy expenditure from accelerometry using several published models. | accelerometer, energy | MIT |  |  |
 | [Karvonen heart rate zone calculator](http://hdl.handle.net/10835/13879) | Spreadsheet that computes heart rate training zones from second-by-second device heart rate exports, such as Polar or Garmin. | Polar, Garmin, Fitbit | unknown |  |  |
@@ -600,6 +606,35 @@ Signal processing and analysis code, grouped by the signal it works on.
 | [nparACT](https://cran.r-project.org/package=nparACT) | R package computing non-parametric actigraphy measures of rhythm stability and amplitude. | accelerometer | GPL-3.0 |  |  |
 | [nparACT](https://cran.r-project.org/web/packages/nparACT/index.html) | R package computing nonparametric actigraphy rhythm measures: interdaily stability, intradaily variability, relative amplitude. | accelerometer, activity | GPL-3.0 |  |  |
 
+## EDA and stress
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [eda-explorer](https://github.com/MITMediaLabAffectiveComputing/eda-explorer) (quiet) | Scripts that detect artefacts and peaks in wrist EDA data with a trained classifier. | Empatica E4 | unknown | 84 | 2023-07 |
+| [cvxEDA](https://github.com/lciti/cvxEDA) | Convex-optimisation method that splits skin conductance into tonic and phasic driver components. | eda | GPL-3.0 | 75 | 2026-02 |
+| [pyEDA](https://github.com/HealthSciTech/pyEDA) (quiet) | Python library for EDA preprocessing and feature extraction, including autoencoder features. | Empatica E4 | unknown | 75 | 2021-06 |
+| [Stress_Detection_ECG](https://github.com/Edouard99/Stress_Detection_ECG) (quiet) | Stress detection from ECG. | ecg, stress | unknown | 74 | 2022-11 |
+| [TEAP](https://github.com/Gijom/TEAP) (quiet) | MATLAB toolbox for emotion analysis from physiological signals: EDA, heart, respiration, skin temperature features. | heart-rate, ecg, skin-temperature, eda, respiration | GPL-3.0 | 59 | 2022-10 |
+| [wearable_stress_classification](https://github.com/chriotte/wearable_stress_classification) (quiet) | Stress classifier on wearable data with AutoML. | Empatica E4 | unknown | 54 | 2019-05 |
+| [stress_affect_detection](https://github.com/jagan-shanmugam/stress_affect_detection) | Stress and affect detection pipeline on the WESAD dataset using chest and wrist signals. | Empatica E4, RespiBAN | MIT | 52 | 2025-03 |
+| [stress_classification_with_PPG](https://github.com/seongsilheo/stress_classification_with_PPG) (quiet) | Stress classification from PPG-derived features. | ppg-raw, stress | unknown | 37 | 2022-12 |
+| [msc-stress](https://github.com/HermannLiang/msc-stress) (quiet) | MSc project quantifying stress from HRV and ECG. | ecg, stress | unknown | 20 | 2019-06 |
+| [EDA](https://github.com/mateusjoffily/EDA) (quiet) | MATLAB toolbox for EDA preprocessing and analysis. | eda | GPL-3.0 | 18 | 2022-04 |
+| [EDA-Artifact-Detection](https://github.com/IdeasLabUT/EDA-Artifact-Detection) (quiet) | Python machine-learning models detecting motion artefacts in wearable EDA. | Empatica E4 | BSD-3-Clause | 17 | 2017-07 |
+| [PyTEAP](https://github.com/cheulyop/PyTEAP) (quiet) | Python port of TEAP for emotion and stress features from physiological signals. | ppg-raw, skin-temperature, eda | GPL-3.0 | 15 | 2020-12 |
+| [BreatheEasyEDA](https://github.com/johnksander/BreatheEasyEDA) (quiet) | MATLAB toolbox for EDA data management, cleaning and analysis. | eda | GPL-3.0 | 14 | 2022-01 |
+| [StressAffectDetection](https://github.com/nandahkrishna/StressAffectDetection) (quiet) | Stress and affect detection models sized for resource-constrained wearables. | ppg-raw, eda, stress | MIT | 13 | 2021-01 |
+| [EDAQA](https://github.com/iankleckner/EDAQA) | MATLAB electrodermal activity quality assessment with automated rules for invalid data. | eda | GPL-3.0 | 12 | 2025-02 |
+| [Pypsy](https://github.com/brennon/Pypsy) (quiet) | Python library for psychophysiological signals, mainly EDA decomposition and features. | eda | unknown | 9 | 2018-10 |
+| [WESAD-Python-Implementation](https://github.com/Munroe-Meyer-Institute-VR-Laboratory/WESAD-Python-Implementation) (quiet) | Python implementation of the WESAD processing and training pipeline. | Empatica E4 | MIT | 9 | 2021-07 |
+| [ECG and GSR emotion recognition code](https://github.com/bezareva/emotion_recognition_ECG_GSR) (quiet) | Code for processing ECG and galvanic skin response (GSR) signals and computing HRV features. | hrv, ecg, eda | unknown | 7 | 2023-05 |
+| [RealTimePhysiologicalData](https://github.com/labsensacional/RealTimePhysiologicalData) | Real-time physiological signal pipeline using a Microsoft Band 2 and a Polar H9 for heart rate, HRV and EDA. | Microsoft Band 2, Polar H9 | unknown | 6 | 2026-06 |
+| [stream-processor](https://github.com/MD2Korg/stream-processor) (quiet) | Real-time Java processor running AutoSense algorithms (cStress stress and puffMarker smoking) with shipped model files. | AutoSense, MotionSense | BSD-2-Clause | 4 | 2018-07 |
+| [Stress-classification-by-Attention-based-CNN-LSTM](https://github.com/eejji/Stress-classification-by-Attention-based-CNN-LSTM) | Attention-based CNN-LSTM model that classifies stress from ECG and EEG in the DREAMER dataset. | ecg, eeg, stress | unknown | 3 | 2026-05 |
+| [WatchPPG](https://github.com/Kaist-ICLab/WatchPPG) (quiet) | Wear OS raw PPG collection app, a stress-modelling notebook and a small Galaxy Watch PPG dataset. | Samsung Galaxy Watch | unknown | 2 | 2023-07 |
+| [cStress-model](https://github.com/MD2Korg/cStress-model) (quiet) | Training and evaluation code for cStress, a continuous stress model from chest ECG and respiration features. | AutoSense | BSD-2-Clause | 1 | 2018-07 |
+| [siawd Stress in Action wearables app](https://zenodo.org/doi/10.5281/zenodo.23317426) | R Shiny app with filters for analysing ambulatory wearable stress data from the Stress in Action database. | stress | GPL-3.0 |  |  |
+
 ## CGM glucose analytics
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -627,34 +662,6 @@ Signal processing and analysis code, grouped by the signal it works on.
 | [CGManalyzer](https://cran.r-project.org/web/packages/CGManalyzer/index.html) | R package for CGM data analysis including multiscale entropy measures. | glucose | MIT |  |  |
 | [gluvarpro](https://cran.r-project.org/web/packages/gluvarpro/index.html) | R package of glucose variability measures from CGM. | glucose | GPL-2.0-only |  |  |
 | [rGV](https://cran.r-project.org/web/packages/rGV/index.html) | R package for CGM analysis and glucose variability metrics. | glucose | MIT |  |  |
-
-## EDA and stress
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [eda-explorer](https://github.com/MITMediaLabAffectiveComputing/eda-explorer) (quiet) | Scripts that detect artefacts and peaks in wrist EDA data with a trained classifier. | Empatica E4 | unknown | 84 | 2023-07 |
-| [cvxEDA](https://github.com/lciti/cvxEDA) | Convex-optimisation method that splits skin conductance into tonic and phasic driver components. | eda | GPL-3.0 | 75 | 2026-02 |
-| [pyEDA](https://github.com/HealthSciTech/pyEDA) (quiet) | Python library for EDA preprocessing and feature extraction, including autoencoder features. | Empatica E4 | unknown | 75 | 2021-06 |
-| [Stress_Detection_ECG](https://github.com/Edouard99/Stress_Detection_ECG) (quiet) | Stress detection from ECG. | ecg, stress | unknown | 74 | 2022-11 |
-| [TEAP](https://github.com/Gijom/TEAP) (quiet) | MATLAB toolbox for emotion analysis from physiological signals: EDA, heart, respiration, skin temperature features. | heart-rate, ecg, skin-temperature, eda, respiration | GPL-3.0 | 59 | 2022-10 |
-| [wearable_stress_classification](https://github.com/chriotte/wearable_stress_classification) (quiet) | Stress classifier on wearable data with AutoML. | Empatica E4 | unknown | 54 | 2019-05 |
-| [stress_affect_detection](https://github.com/jagan-shanmugam/stress_affect_detection) | Stress and affect detection pipeline on the WESAD dataset using chest and wrist signals. | Empatica E4, RespiBAN | MIT | 52 | 2025-03 |
-| [stress_classification_with_PPG](https://github.com/seongsilheo/stress_classification_with_PPG) (quiet) | Stress classification from PPG-derived features. | ppg-raw, stress | unknown | 37 | 2022-12 |
-| [msc-stress](https://github.com/HermannLiang/msc-stress) (quiet) | MSc project quantifying stress from HRV and ECG. | ecg, stress | unknown | 20 | 2019-06 |
-| [EDA](https://github.com/mateusjoffily/EDA) (quiet) | MATLAB toolbox for EDA preprocessing and analysis. | eda | GPL-3.0 | 18 | 2022-04 |
-| [EDA-Artifact-Detection](https://github.com/IdeasLabUT/EDA-Artifact-Detection) (quiet) | Python machine-learning models detecting motion artefacts in wearable EDA. | Empatica E4 | BSD-3-Clause | 17 | 2017-07 |
-| [PyTEAP](https://github.com/cheulyop/PyTEAP) (quiet) | Python port of TEAP for emotion and stress features from physiological signals. | ppg-raw, skin-temperature, eda | GPL-3.0 | 15 | 2020-12 |
-| [BreatheEasyEDA](https://github.com/johnksander/BreatheEasyEDA) (quiet) | MATLAB toolbox for EDA data management, cleaning and analysis. | eda | GPL-3.0 | 14 | 2022-01 |
-| [StressAffectDetection](https://github.com/nandahkrishna/StressAffectDetection) (quiet) | Stress and affect detection models sized for resource-constrained wearables. | ppg-raw, eda, stress | MIT | 13 | 2021-01 |
-| [EDAQA](https://github.com/iankleckner/EDAQA) | MATLAB electrodermal activity quality assessment with automated rules for invalid data. | eda | GPL-3.0 | 12 | 2025-02 |
-| [Pypsy](https://github.com/brennon/Pypsy) (quiet) | Python library for psychophysiological signals, mainly EDA decomposition and features. | eda | unknown | 9 | 2018-10 |
-| [WESAD-Python-Implementation](https://github.com/Munroe-Meyer-Institute-VR-Laboratory/WESAD-Python-Implementation) (quiet) | Python implementation of the WESAD processing and training pipeline. | Empatica E4 | MIT | 9 | 2021-07 |
-| [ECG and GSR emotion recognition code](https://github.com/bezareva/emotion_recognition_ECG_GSR) (quiet) | Code for processing ECG and galvanic skin response (GSR) signals and computing HRV features. | hrv, ecg, eda | unknown | 7 | 2023-05 |
-| [RealTimePhysiologicalData](https://github.com/labsensacional/RealTimePhysiologicalData) | Real-time physiological signal pipeline using a Microsoft Band 2 and a Polar H9 for heart rate, HRV and EDA. | Microsoft Band 2, Polar H9 | unknown | 6 | 2026-06 |
-| [stream-processor](https://github.com/MD2Korg/stream-processor) (quiet) | Real-time Java processor running AutoSense algorithms (cStress stress and puffMarker smoking) with shipped model files. | AutoSense, MotionSense | BSD-2-Clause | 4 | 2018-07 |
-| [Stress-classification-by-Attention-based-CNN-LSTM](https://github.com/eejji/Stress-classification-by-Attention-based-CNN-LSTM) | Attention-based CNN-LSTM model that classifies stress from ECG and EEG in the DREAMER dataset. | ecg, eeg, stress | unknown | 3 | 2026-05 |
-| [cStress-model](https://github.com/MD2Korg/cStress-model) (quiet) | Training and evaluation code for cStress, a continuous stress model from chest ECG and respiration features. | AutoSense | BSD-2-Clause | 1 | 2018-07 |
-| [siawd Stress in Action wearables app](https://zenodo.org/doi/10.5281/zenodo.23317426) | R Shiny app with filters for analysing ambulatory wearable stress data from the Stress in Action database. | stress | GPL-3.0 |  |  |
 
 ## Signal quality
 
@@ -749,7 +756,27 @@ Signal processing and analysis code, grouped by the signal it works on.
 | [AndroidPolarPVC2](https://github.com/kbroman/AndroidPolarPVC2) (quiet) | Android app estimating premature ventricular contraction burden from Polar H10 ECG. | Polar H10 | MIT | 9 | 2024-06 |
 | [Robust-DL-pipeline-for-PVC-localization](https://github.com/ucuapps/Robust-DL-pipeline-for-PVC-localization) (quiet) | Deep learning pipeline for locating premature ventricular contractions in ECG. | ecg | unknown | 8 | 2020-11 |
 | [CPSC-2020-PVC-And-SPB-Detection](https://github.com/yshanyes/CPSC-2020-PVC-And-SPB-Detection) (quiet) | Challenge code detecting premature ventricular and supraventricular beats in long single-lead ECG. | ecg | unknown | 5 | 2020-11 |
+| [PulsewatchRelease](https://github.com/Cassey2016/PulsewatchRelease) | Pretrained models and code that detect AF and premature beats from Samsung watch PPG and motion, validated against an ECG patch in stroke survivors. | Samsung Gear S3, Samsung Galaxy Watch 3 | MIT | 4 | 2025-02 |
 | [ecg-ppg-simulator-arrhythmia](https://physionet.org/content/ecg-ppg-simulator-arrhythmia) | Model simulating ECG and PPG with arrhythmia episodes such as AF, for testing detectors. | ppg-raw, ecg | GPL-3.0-only |  |  |
+
+## SpO2 and sleep apnoea
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [MAX30102_by_RF](https://github.com/aromring/MAX30102_by_RF) | Arduino C code for heart rate and SpO2 from the MAX30102 using autocorrelation, as an alternative to the vendor routine. | MAX30102 | unknown | 211 | 2025-04 |
+| [ESP32_MAX30102_simple-SpO2_plotter](https://github.com/coniferconifer/ESP32_MAX30102_simple-SpO2_plotter) (quiet) | Simple SpO2 and pulse estimator for MAX30102 on ESP32, written from scratch. | MAX30102 | Apache-2.0 | 66 | 2024-06 |
+| [Apnea-ECG](https://github.com/ChiQiao/Apnea-ECG) (quiet) | Detects sleep apnea from heart-rate series of the kind wearables record. | heart-rate | MIT | 37 | 2024-08 |
+| [CNN_sleep_apnea](https://github.com/arlenejohn/CNN_sleep_apnea) (quiet) | 1D-CNN sleep apnea detection from single-lead ECG. | ecg | GPL-3.0 | 24 | 2024-11 |
+| [Spo2_evaluation](https://github.com/CoVital-Project/Spo2_evaluation) (quiet) | Scripts evaluating SpO2 estimation algorithms (including phone-camera methods) against reference oximeters. | ppg-raw, spo2 | unknown | 21 | 2020-05 |
+| [SPO2_HR](https://github.com/hzzhangqf0558/SPO2_HR) (quiet) | C++ code computing SpO2 and heart rate from red and infrared PPG. | heart-rate, ppg-raw, spo2 | unknown | 21 | 2021-06 |
+| [spo2](https://github.com/Kerollmops/spo2) (quiet) | Rust crate estimating SpO2 from red and infrared PPG samples. | ppg-raw, spo2 | MIT | 19 | 2024-06 |
+| [Detection-of-sleep-apnea-from-single-lead-ECG-signal-using-a-time-window-artificial-neural-network](https://github.com/JackAndCole/Detection-of-sleep-apnea-from-single-lead-ECG-signal-using-a-time-window-artificial-neural-network) (quiet) | Sleep apnea detection from single-lead ECG using RR and amplitude features in a time-window neural network. | ecg | Apache-2.0 | 18 | 2020-01 |
+| [Sleep_apnea_SpO2](https://github.com/arlenejohn/Sleep_apnea_SpO2) (quiet) | Deep-learning sleep apnea detection from SpO2, with code and trained models. | spo2 | GPL-3.0 | 13 | 2024-11 |
+| [ApSense](https://github.com/IoBT-VISTEC/ApSense) (quiet) | Deep-learning sleep apnea screening from PPG, with training code. | ppg-raw, spo2 | unknown | 9 | 2024-10 |
+| [Oximetry_Toolbox (pobm)](https://github.com/aim-lab/Oximetry_Toolbox) (quiet) | Python toolbox computing desaturation, hypoxic burden, periodicity and complexity measures from a continuous SpO2 time series. | spo2 | GPL-3.0 | 5 | 2024-01 |
+| [o2ring-analyzer](https://github.com/nighttimecf/o2ring-analyzer) | Command-line analyzer for Wellue O2Ring overnight oximetry: desaturation index, time below thresholds and reports. | Wellue O2Ring | MIT | 4 | 2026-07 |
+| [Sleep-Apnea-Detection](https://github.com/dattran-itrvn/Sleep-Apnea-Detection) (quiet) | Deep-learning sleep apnea detection from SpO2 and pulse rate. | heart-rate, spo2 | unknown | 3 | 2024-12 |
+| [apdet](https://physionet.org/content/apdet) | PhysioNet software detecting obstructive sleep apnea from single-lead ECG. | ecg | ODC-By-1.0 |  |  |
 
 ## Step counting
 
@@ -788,23 +815,20 @@ Signal processing and analysis code, grouped by the signal it works on.
 | [puka](https://physionet.org/content/puka) | PhysioNet software detecting breaths in strain-gauge respiration recordings. | respiration | ODC-By-1.0 |  |  |
 | [RespirAnalyzer](https://cran.r-project.org/web/packages/RespirAnalyzer/index.html) | R package with analysis functions for respiratory signals: breath detection, rate and variability. | respiration | MIT |  |  |
 
-## SpO2 and sleep apnoea
+## Temperature, cycle and illness
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
-| [MAX30102_by_RF](https://github.com/aromring/MAX30102_by_RF) | Arduino C code for heart rate and SpO2 from the MAX30102 using autocorrelation, as an alternative to the vendor routine. | MAX30102 | unknown | 211 | 2025-04 |
-| [ESP32_MAX30102_simple-SpO2_plotter](https://github.com/coniferconifer/ESP32_MAX30102_simple-SpO2_plotter) (quiet) | Simple SpO2 and pulse estimator for MAX30102 on ESP32, written from scratch. | MAX30102 | Apache-2.0 | 66 | 2024-06 |
-| [Apnea-ECG](https://github.com/ChiQiao/Apnea-ECG) (quiet) | Detects sleep apnea from heart-rate series of the kind wearables record. | heart-rate | MIT | 37 | 2024-08 |
-| [CNN_sleep_apnea](https://github.com/arlenejohn/CNN_sleep_apnea) (quiet) | 1D-CNN sleep apnea detection from single-lead ECG. | ecg | GPL-3.0 | 24 | 2024-11 |
-| [Spo2_evaluation](https://github.com/CoVital-Project/Spo2_evaluation) (quiet) | Scripts evaluating SpO2 estimation algorithms (including phone-camera methods) against reference oximeters. | ppg-raw, spo2 | unknown | 21 | 2020-05 |
-| [SPO2_HR](https://github.com/hzzhangqf0558/SPO2_HR) (quiet) | C++ code computing SpO2 and heart rate from red and infrared PPG. | heart-rate, ppg-raw, spo2 | unknown | 21 | 2021-06 |
-| [spo2](https://github.com/Kerollmops/spo2) (quiet) | Rust crate estimating SpO2 from red and infrared PPG samples. | ppg-raw, spo2 | MIT | 19 | 2024-06 |
-| [Detection-of-sleep-apnea-from-single-lead-ECG-signal-using-a-time-window-artificial-neural-network](https://github.com/JackAndCole/Detection-of-sleep-apnea-from-single-lead-ECG-signal-using-a-time-window-artificial-neural-network) (quiet) | Sleep apnea detection from single-lead ECG using RR and amplitude features in a time-window neural network. | ecg | Apache-2.0 | 18 | 2020-01 |
-| [Sleep_apnea_SpO2](https://github.com/arlenejohn/Sleep_apnea_SpO2) (quiet) | Deep-learning sleep apnea detection from SpO2, with code and trained models. | spo2 | GPL-3.0 | 13 | 2024-11 |
-| [ApSense](https://github.com/IoBT-VISTEC/ApSense) (quiet) | Deep-learning sleep apnea screening from PPG, with training code. | ppg-raw, spo2 | unknown | 9 | 2024-10 |
-| [o2ring-analyzer](https://github.com/nighttimecf/o2ring-analyzer) | Command-line analyzer for Wellue O2Ring overnight oximetry: desaturation index, time below thresholds and reports. | Wellue O2Ring | MIT | 4 | 2026-07 |
-| [Sleep-Apnea-Detection](https://github.com/dattran-itrvn/Sleep-Apnea-Detection) (quiet) | Deep-learning sleep apnea detection from SpO2 and pulse rate. | heart-rate, spo2 | unknown | 3 | 2024-12 |
-| [apdet](https://physionet.org/content/apdet) | PhysioNet software detecting obstructive sleep apnea from single-lead ECG. | ecg | ODC-By-1.0 |  |  |
+| [AnomalyDetect](https://github.com/gireeshkbogu/AnomalyDetect) (quiet) | Python code that flags anomalous resting heart rate from smartwatch data as an early illness signal. | Fitbit | MIT | 33 | 2022-06 |
+| [NightSignal](https://github.com/StanfordBioinformatics/wearable-infection) (quiet) | Stanford's rule-based alert that flags possible infection from overnight resting heart rate on Fitbit and Apple Watch data. | Fitbit, Apple Watch | Apache-2.0 | 18 | 2021-09 |
+| [LAAD](https://github.com/gireeshkbogu/LAAD) (quiet) | LSTM autoencoder detecting abnormal resting heart rate during COVID-19 infection from smartwatch data. | Fitbit | MIT | 12 | 2021-01 |
+| [mcphases example scripts](https://github.com/chai-toronto/mcphases) | Example analysis scripts from the authors of the mcPHASES dataset of Fitbit, glucose and hormone data across menstrual cycles. | Fitbit Sense | unknown | 10 | 2025-12 |
+| [menstrualcycleR](https://github.com/eisenlohrmoullab/menstrualcycleR) | R package that prepares longitudinal menstrual-cycle data and models outcomes across cycle phase. | cycle | GPL-3.0 | 8 | 2026-12 |
+| [CovIdentify](https://github.com/DigitalBiomarkerDiscoveryPipeline/CovIdentify) (quiet) | Features from wearable heart rate and steps to track and predict COVID-19 infection. | Fitbit, Garmin | MIT | 5 | 2022-04 |
+| [mcanalysis](https://github.com/kyradelray/mcanalysis) | Package that models how wearable and self-reported outcomes change across the days of the menstrual cycle. | cycle | MIT | 3 | 2026-03 |
+| [garmin-training-analytics](https://github.com/hakan-ay/garmin-training-analytics) | SQL pipeline and dashboard applying the NightSignal illness rule, Plews HRV baseline and TRIMP load to Garmin data. | Garmin | unknown | 0 | 2026-10 |
+| [hormone-from-physiology](https://github.com/skykauf/hormone-from-physiology) | Cycle-phase classifier and LH-surge detector from Fitbit resting heart rate and nightly wrist temperature, scored on hormone-labelled data. | Fitbit Sense | MIT | 0 | 2026-09 |
+| [womens-health-ml](https://github.com/YaaOppong/womens-health-ml) | Cycle-phase models on mcPHASES Fitbit data that compare wearable physiology with cycle day alone as a predictor. | Fitbit Sense | MIT | 0 | 2026-08 |
 
 ## Readiness, recovery and strain scores
 
@@ -849,15 +873,6 @@ Signal processing and analysis code, grouped by the signal it works on.
 | [HandsFreeWear](https://github.com/jsalatas/HandsFreeWear) (quiet) | Android Wear code recognising wrist gestures from the watch accelerometer to control the phone. | Wear OS | GPL-3.0 | 11 | 2018-11 |
 | [wear-your-scales](https://github.com/april-tools/wear-your-scales) (quiet) | Code for monitoring mood-disorder symptoms from multivariate wearable time-series sensor data. |  | MIT | 10 | 2024-03 |
 | [tang_pervhealth_14](https://github.com/qutang/tang_pervhealth_14) (quiet) | Dataset and code for detecting puffing and smoking from wrist accelerometers. | accelerometer | MIT | 1 | 2020-12 |
-
-## Temperature, cycle and illness
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [AnomalyDetect](https://github.com/gireeshkbogu/AnomalyDetect) (quiet) | Python code that flags anomalous resting heart rate from smartwatch data as an early illness signal. | Fitbit | MIT | 33 | 2022-06 |
-| [LAAD](https://github.com/gireeshkbogu/LAAD) (quiet) | LSTM autoencoder detecting abnormal resting heart rate during COVID-19 infection from smartwatch data. | Fitbit | MIT | 12 | 2021-01 |
-| [menstrualcycleR](https://github.com/eisenlohrmoullab/menstrualcycleR) | R package that prepares longitudinal menstrual-cycle data and models outcomes across cycle phase. | cycle | GPL-3.0 | 8 | 2026-12 |
-| [CovIdentify](https://github.com/DigitalBiomarkerDiscoveryPipeline/CovIdentify) (quiet) | Features from wearable heart rate and steps to track and predict COVID-19 infection. | Fitbit, Garmin | MIT | 5 | 2022-04 |
 
 ## Gadgetbridge database
 

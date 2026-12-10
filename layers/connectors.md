@@ -2,9 +2,9 @@
 
 MCP servers and other bridges between health data and AI assistants.
 
-694 projects in 36 groups. Generated from [`data/projects/connectors.jsonl`](../data/projects/connectors.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+704 projects in 40 groups. Generated from [`data/projects/connectors.jsonl`](../data/projects/connectors.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[Garmin](#garmin) · [Dexcom, Libre and Nightscout](#dexcom-libre-and-nightscout) · [Multi-vendor](#multi-vendor) · [Apple Health](#apple-health) · [COROS](#coros) · [Zepp, Amazfit and Xiaomi](#zepp-amazfit-and-xiaomi) · [Withings](#withings) · [Oura](#oura) · [Strava](#strava) · [WHOOP](#whoop) · [Fitbit and Google Health](#fitbit-and-google-health) · [AI pendants and glasses](#ai-pendants-and-glasses) · [Health Connect](#health-connect) · [Scales and blood pressure](#scales-and-blood-pressure) · [intervals.icu](#intervalsicu) · [TrainingPeaks](#trainingpeaks) · [Huawei](#huawei) · [Polar](#polar) · [EEG and lab instruments](#eeg-and-lab-instruments) · [Samsung Health](#samsung-health) · [CPAP](#cpap) · [Ultrahuman](#ultrahuman) · [Eight Sleep](#eight-sleep) · [Hevy](#hevy) · [Suunto](#suunto) · [Other devices](#other-devices) · [Nutrition](#nutrition) · [Peloton](#peloton) · [Gadgetbridge](#gadgetbridge) · [Runalyze](#runalyze) · [Wahoo](#wahoo) · [Health record](#health-record) · [iGPSport](#igpsport) · [Training](#training) · [Wellness](#wellness) · [Zwift](#zwift)
+[Garmin](#garmin) · [Dexcom, Libre and Nightscout](#dexcom-libre-and-nightscout) · [Multi-vendor](#multi-vendor) · [Apple Health](#apple-health) · [COROS](#coros) · [Withings](#withings) · [Zepp, Amazfit and Xiaomi](#zepp-amazfit-and-xiaomi) · [Oura](#oura) · [Strava](#strava) · [WHOOP](#whoop) · [Fitbit and Google Health](#fitbit-and-google-health) · [AI pendants and glasses](#ai-pendants-and-glasses) · [Health Connect](#health-connect) · [Scales and blood pressure](#scales-and-blood-pressure) · [intervals.icu](#intervalsicu) · [TrainingPeaks](#trainingpeaks) · [Huawei](#huawei) · [Polar](#polar) · [EEG and lab instruments](#eeg-and-lab-instruments) · [Samsung Health](#samsung-health) · [CPAP](#cpap) · [Suunto](#suunto) · [Ultrahuman](#ultrahuman) · [Eight Sleep](#eight-sleep) · [Hevy](#hevy) · [Other devices](#other-devices) · [Nutrition](#nutrition) · [Peloton](#peloton) · [Gadgetbridge](#gadgetbridge) · [Runalyze](#runalyze) · [Wahoo](#wahoo) · [Health apps](#health-apps) · [Health record](#health-record) · [Training apps](#training-apps) · [Biostrap / Sensor Bio](#biostrap--sensor-bio) · [iGPSport](#igpsport) · [Training](#training) · [Wellness](#wellness) · [Zepp / Amazfit](#zepp--amazfit) · [Zwift](#zwift)
 
 ## Garmin
 
@@ -248,6 +248,7 @@ MCP servers and other bridges between health data and AI assistants.
 | [nefesh-mcp-server](https://github.com/nefesh-ai/nefesh-mcp-server) | MCP server that gives agents real-time estimates of a person's state from biometric signals. | heart-rate, hrv, sleep, steps, activity | MIT | 0 | 2026-04 |
 | [openathlete](https://github.com/whz14/openathlete) | Coding-agent plugin for the OpenAthlete training platform. | heart-rate, hrv, sleep, steps, activity | MIT | 0 | 2026-11 |
 | [rn-connected-health](https://github.com/Sumeyya-Eser/rn-connected-health) | Claude Code plugin with skills for building React Native apps that read BLE health devices into HealthKit and Health Connect. | heart-rate, hrv, sleep, steps, activity | MIT | 0 | 2026-09 |
+| [vitabridge-server](https://github.com/Loo1015/vitabridge-server) | Self-hosted backend for the VitaBridge Android app: takes health updates over HTTPS and serves a read-only MCP server and REST API. |  | MIT | 0 | 2026-12 |
 | [vital-agent-sync](https://github.com/Coooder-Crypto/vital-agent-sync) | Local-first Apple Health connector for WorkBuddy and other MCP agents. | heart-rate, hrv, sleep, steps, activity | MIT | 0 | 2026-11 |
 | [Marrow Health: Apple Health for your AI](https://marrowhealthapp.com/connect) | Your Apple Health data, food diary and lifts, for ChatGPT, Claude and Gemini. Approved on iPhone. |  | unknown |  |  |
 
@@ -348,6 +349,44 @@ MCP servers and other bridges between health data and AI assistants.
 | [local-coros-mcp](https://github.com/zhaojingqian/local-coros-mcp) | Workspace for analysing COROS data that reads through the official MCP and keeps analysis on the user's server. | COROS watches | unknown | 0 | 2026-06 |
 | [recover-radar](https://github.com/AnpingWhale/recover-radar) | Native macOS sleep and recovery radar with widgets, fed by the COROS MCP. | COROS watches | MIT | 0 | 2026-10 |
 
+## Withings
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [withings-mcp](https://github.com/akutishevsky/withings-mcp) | MCP server for Withings health data. | Withings scales, Withings watches, Withings | MIT | 49 | 2026-09 |
+| [homebridge-withings-air-quality](https://github.com/dhayab/homebridge-withings-air-quality) (archived) | Homebridge plugin that shows air-quality data from a Withings WS-50 body analyser as HomeKit sensors. | Withings WS-50 | MIT | 17 | 2021-06 |
+| [withings-mcp](https://github.com/davidmosiah/withings-mcp) | Unofficial local-first Withings MCP server for health, sleep and activity. | Withings scales, Withings watches, Withings | MIT | 6 | 2026-12 |
+| [withings-agent-sync](https://github.com/yaeloss/withings-agent-sync) | Python command-line tool that syncs Withings metrics to local JSON for agents. | Withings scales, Withings watches | MIT | 2 | 2026-10 |
+| [withings-mcp](https://github.com/gchallen/withings-mcp) | MCP client for Withings scale weight and body composition. | Withings scales, Withings watches | unknown | 2 | 2025-09 |
+| [homebridge-withings-environment-data](https://github.com/LuudJacobs/homebridge-withings-environment-data) | Homebridge plugin that shows CO2 and room-temperature readings from a Withings WS-50 scale as HomeKit sensors. | Withings WS-50 | MIT | 1 | 2026-12 |
+| [n8n-nodes-withings](https://github.com/schimmmi/n8n-nodes-withings) | n8n node for the Withings API with built-in OAuth2 sign-in, for a person's Withings health data. | Withings | MIT | 1 | 2026-11 |
+| [withings-mcp](https://github.com/partymola/withings-mcp) | Withings MCP server with OAuth, a local cache and trend analysis. | Withings scales, Withings watches | GPL-3.0 | 1 | 2026-12 |
+| [withings-mcp](https://github.com/stefanocaronia/withings-mcp) | Local MCP server that gives Claude read access to Withings measurements, activity and sleep. | Withings scales, Withings watches | MIT | 1 | 2026-09 |
+| [withings-mcp-server](https://github.com/Schimmilab/withings-mcp-server) | MCP server for the Withings Health API. | Withings scales, Withings watches | MIT | 1 | 2026-11 |
+| [kcal](https://github.com/aktersnurra/kcal) | Authenticated MCP nutrition ledger for meals and weigh-ins with Withings weight sync, in OCaml. | Withings scales, Withings watches | MIT | 0 | 2026-12 |
+| [mcp-server-withings](https://github.com/borgels/mcp-server-withings) | Withings MCP server with per-user OAuth. | Withings scales, Withings watches | unknown | 0 | 2026-12 |
+| [mcp-withings](https://github.com/owenobyrne/mcp-withings) | MCP server wrapping the Withings Health API. | Withings scales, Withings watches | unknown | 0 | 2026-07 |
+| [mcp_withings](https://github.com/IcaroBichir/mcp_withings) | Withings MCP server for body composition, activity, workouts and sleep. | Withings scales, Withings watches | unknown | 0 | 2026-11 |
+| [personal-health-data-mcp](https://github.com/emilniclashofseth/personal-health-data-mcp) (archived) | Community MCP plugin for read-only access to Withings data through the user's own developer app. | Withings scales, Withings watches | unknown | 0 | 2026-10 |
+| [wellspring-mcp](https://github.com/jomargon/wellspring-mcp) | MCP server for health services, starting with Withings. | Withings scales, Withings watches | Apache-2.0 | 0 | 2026-10 |
+| [withings](https://github.com/withingscli/withings) | Agent-first command-line tool and MCP server for the Withings API. | Withings scales, Withings watches | Apache-2.0 | 0 | 2026-12 |
+| [withings-mcp](https://github.com/M1Z8N/withings-mcp) | MCP server for a Withings scale. | Withings scales, Withings watches | MIT | 0 | 2026-07 |
+| [withings-mcp](https://github.com/Npab19/withings-mcp) | Withings MCP server with OAuth 2.0. | Withings scales, Withings watches | MIT | 0 | 2026-03 |
+| [withings-mcp](https://github.com/YpsilonTM/withings-mcp) | Withings MCP server for scale and watch data including intraday vitals. | Withings scales, Withings watches | MIT | 0 | 2026-10 |
+| [withings-mcp](https://github.com/bigshanu/withings-mcp) | MCP server that connects Claude to Withings data. | Withings scales, Withings watches | unknown | 0 | 2026-06 |
+| [withings-mcp](https://github.com/brianokelly1/withings-mcp) | Local MCP server exposing Withings scale data to Claude. | Withings scales, Withings watches | unknown | 0 | 2026-08 |
+| [withings-mcp](https://github.com/bromanko/withings-mcp) | Personal Withings MCP server. | Withings scales, Withings watches | unknown | 0 | 2026-04 |
+| [withings-mcp](https://github.com/insalata-fresca/withings-mcp) | Read-only Withings body-composition MCP server over streamable HTTP. | Withings scales, Withings watches | MIT | 0 | 2026-09 |
+| [withings-mcp](https://github.com/jamesdelevoryas/withings-mcp) | Withings MCP server for scale, sleep, activity and heart data. | Withings scales, Withings watches | unknown | 0 | 2026-10 |
+| [withings-mcp](https://github.com/jlricon/withings-mcp) | MCP server for Withings weight data. | Withings scales, Withings watches | unknown | 0 | 2026-02 |
+| [withings-mcp](https://github.com/jlxq0/withings-mcp) | Rust MCP server for Withings body metrics on the official API. | Withings scales, Withings watches | MIT | 0 | 2026-10 |
+| [withings-mcp](https://github.com/madebydia/withings-mcp) | Read-only MCP server for Withings weight and body-composition history. | Withings scales, Withings watches | MIT | 0 | 2026-07 |
+| [withings-mcp](https://github.com/mrstevefay/withings-mcp) | MCP server for Withings weight, blood pressure, activity and workouts. | Withings scales, Withings watches | unknown | 0 | 2026-10 |
+| [withings-mcp](https://github.com/thomascoverstone/withings-mcp) | Withings MCP server as local Python or a Cloudflare Worker, read-only. | Withings scales, Withings watches | MIT | 0 | 2026-11 |
+| [withings-mcp-server](https://github.com/mattia-bugossi/withings-mcp-server) | Withings MCP server with OAuth2. | Withings scales, Withings watches | unknown | 0 | 2026-05 |
+| [withings-sync](https://github.com/rgryta/withings-sync) | Read-only MCP server and ingester over a local Withings measurement archive. | Withings scales, Withings watches | unknown | 0 | 2026-12 |
+| [Withings MCP](https://mcp.withings.com/mcp) | MCP endpoint on Withings' own domain that signs users in through their Withings account; undocumented. | Withings | proprietary, registration |  |  |
+
 ## Zepp, Amazfit and Xiaomi
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -385,43 +424,6 @@ MCP servers and other bridges between health data and AI assistants.
 | [zepp-mcp](https://github.com/kyosuke25/zepp-mcp) | Personal read-only Zepp MCP server for Cloudflare Workers. | Amazfit watches, Xiaomi Smart Band | MIT | 0 | 2026-11 |
 | [zepp-mcp-go](https://github.com/kondratjev/zepp-mcp-go) | Read-only Zepp MCP server in Go for activity, sleep, HRV, readiness, stress and workouts. | Amazfit watches, Xiaomi Smart Band | MIT | 0 | 2026-12 |
 | [zepp-sleep-llm-analysis](https://github.com/paulgarghe23/zepp-sleep-llm-analysis) (archived) | ETL pipeline for Zepp sleep data that emails weekly LLM summaries. | Amazfit watches, Xiaomi Smart Band | unknown | 0 | 2025-12 |
-
-## Withings
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [withings-mcp](https://github.com/akutishevsky/withings-mcp) | MCP server for Withings health data. | Withings scales, Withings watches, Withings | MIT | 49 | 2026-09 |
-| [homebridge-withings-air-quality](https://github.com/dhayab/homebridge-withings-air-quality) (archived) | Homebridge plugin that shows air-quality data from a Withings WS-50 body analyser as HomeKit sensors. | Withings WS-50 | MIT | 17 | 2021-06 |
-| [withings-mcp](https://github.com/davidmosiah/withings-mcp) | Unofficial local-first Withings MCP server for health, sleep and activity. | Withings scales, Withings watches, Withings | MIT | 6 | 2026-12 |
-| [withings-agent-sync](https://github.com/yaeloss/withings-agent-sync) | Python command-line tool that syncs Withings metrics to local JSON for agents. | Withings scales, Withings watches | MIT | 2 | 2026-10 |
-| [withings-mcp](https://github.com/gchallen/withings-mcp) | MCP client for Withings scale weight and body composition. | Withings scales, Withings watches | unknown | 2 | 2025-09 |
-| [homebridge-withings-environment-data](https://github.com/LuudJacobs/homebridge-withings-environment-data) | Homebridge plugin that shows CO2 and room-temperature readings from a Withings WS-50 scale as HomeKit sensors. | Withings WS-50 | MIT | 1 | 2026-12 |
-| [n8n-nodes-withings](https://github.com/schimmmi/n8n-nodes-withings) | n8n node for the Withings API with built-in OAuth2 sign-in, for a person's Withings health data. | Withings | MIT | 1 | 2026-11 |
-| [withings-mcp](https://github.com/partymola/withings-mcp) | Withings MCP server with OAuth, a local cache and trend analysis. | Withings scales, Withings watches | GPL-3.0 | 1 | 2026-12 |
-| [withings-mcp](https://github.com/stefanocaronia/withings-mcp) | Local MCP server that gives Claude read access to Withings measurements, activity and sleep. | Withings scales, Withings watches | MIT | 1 | 2026-09 |
-| [withings-mcp-server](https://github.com/Schimmilab/withings-mcp-server) | MCP server for the Withings Health API. | Withings scales, Withings watches | MIT | 1 | 2026-11 |
-| [kcal](https://github.com/aktersnurra/kcal) | Authenticated MCP nutrition ledger for meals and weigh-ins with Withings weight sync, in OCaml. | Withings scales, Withings watches | MIT | 0 | 2026-12 |
-| [mcp-server-withings](https://github.com/borgels/mcp-server-withings) | Withings MCP server with per-user OAuth. | Withings scales, Withings watches | unknown | 0 | 2026-12 |
-| [mcp-withings](https://github.com/owenobyrne/mcp-withings) | MCP server wrapping the Withings Health API. | Withings scales, Withings watches | unknown | 0 | 2026-07 |
-| [mcp_withings](https://github.com/IcaroBichir/mcp_withings) | Withings MCP server for body composition, activity, workouts and sleep. | Withings scales, Withings watches | unknown | 0 | 2026-11 |
-| [personal-health-data-mcp](https://github.com/emilniclashofseth/personal-health-data-mcp) (archived) | Community MCP plugin for read-only access to Withings data through the user's own developer app. | Withings scales, Withings watches | unknown | 0 | 2026-10 |
-| [wellspring-mcp](https://github.com/jomargon/wellspring-mcp) | MCP server for health services, starting with Withings. | Withings scales, Withings watches | Apache-2.0 | 0 | 2026-10 |
-| [withings](https://github.com/withingscli/withings) | Agent-first command-line tool and MCP server for the Withings API. | Withings scales, Withings watches | Apache-2.0 | 0 | 2026-12 |
-| [withings-mcp](https://github.com/M1Z8N/withings-mcp) | MCP server for a Withings scale. | Withings scales, Withings watches | MIT | 0 | 2026-07 |
-| [withings-mcp](https://github.com/Npab19/withings-mcp) | Withings MCP server with OAuth 2.0. | Withings scales, Withings watches | MIT | 0 | 2026-03 |
-| [withings-mcp](https://github.com/YpsilonTM/withings-mcp) | Withings MCP server for scale and watch data including intraday vitals. | Withings scales, Withings watches | MIT | 0 | 2026-10 |
-| [withings-mcp](https://github.com/bigshanu/withings-mcp) | MCP server that connects Claude to Withings data. | Withings scales, Withings watches | unknown | 0 | 2026-06 |
-| [withings-mcp](https://github.com/brianokelly1/withings-mcp) | Local MCP server exposing Withings scale data to Claude. | Withings scales, Withings watches | unknown | 0 | 2026-08 |
-| [withings-mcp](https://github.com/bromanko/withings-mcp) | Personal Withings MCP server. | Withings scales, Withings watches | unknown | 0 | 2026-04 |
-| [withings-mcp](https://github.com/insalata-fresca/withings-mcp) | Read-only Withings body-composition MCP server over streamable HTTP. | Withings scales, Withings watches | MIT | 0 | 2026-09 |
-| [withings-mcp](https://github.com/jamesdelevoryas/withings-mcp) | Withings MCP server for scale, sleep, activity and heart data. | Withings scales, Withings watches | unknown | 0 | 2026-10 |
-| [withings-mcp](https://github.com/jlricon/withings-mcp) | MCP server for Withings weight data. | Withings scales, Withings watches | unknown | 0 | 2026-02 |
-| [withings-mcp](https://github.com/jlxq0/withings-mcp) | Rust MCP server for Withings body metrics on the official API. | Withings scales, Withings watches | MIT | 0 | 2026-10 |
-| [withings-mcp](https://github.com/madebydia/withings-mcp) | Read-only MCP server for Withings weight and body-composition history. | Withings scales, Withings watches | MIT | 0 | 2026-07 |
-| [withings-mcp](https://github.com/mrstevefay/withings-mcp) | MCP server for Withings weight, blood pressure, activity and workouts. | Withings scales, Withings watches | unknown | 0 | 2026-10 |
-| [withings-mcp](https://github.com/thomascoverstone/withings-mcp) | Withings MCP server as local Python or a Cloudflare Worker, read-only. | Withings scales, Withings watches | MIT | 0 | 2026-11 |
-| [withings-mcp-server](https://github.com/mattia-bugossi/withings-mcp-server) | Withings MCP server with OAuth2. | Withings scales, Withings watches | unknown | 0 | 2026-05 |
-| [withings-sync](https://github.com/rgryta/withings-sync) | Read-only MCP server and ingester over a local Withings measurement archive. | Withings scales, Withings watches | unknown | 0 | 2026-12 |
 
 ## Oura
 
@@ -741,6 +743,20 @@ MCP servers and other bridges between health data and AI assistants.
 | [sleephq-mcp](https://github.com/garett09/sleephq-mcp) | Spring AI MCP server over the SleepHQ API for CPAP therapy analysis in Goose, Claude Desktop and other clients. | respiration, sleep | unknown | 0 | 2026-06 |
 | [somnipap](https://github.com/chuckiefan/somnipap) | Local-first hub that loads a ResMed AirSense 11 SD card into SQLite and serves it over MCP (Chinese README). | ResMed AirSense | Apache-2.0 | 0 | 2026-12 |
 
+## Suunto
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [suunto-mcp](https://github.com/googlarz/suunto-mcp) | MCP server that connects Suunto watch data to Claude and other assistants. | Suunto watches, Suunto | MIT | 43 | 2026-12 |
+| [suuntool](https://github.com/tajchert/suuntool) | Unofficial command-line tool and MCP server for the Suunto cloud that reads and writes the user's own data. | Suunto watches | MIT | 35 | 2026-08 |
+| [suunto-mcp](https://github.com/Mrc527/suunto-mcp) | MCP server that lets Claude, ChatGPT, Codex and other apps read Suunto data. | Suunto watches | MIT | 2 | 2026-12 |
+| [mcpSuunto](https://github.com/Low8/mcpSuunto) | Personal Suunto MCP server for all of the author's activities (French README). | Suunto watches | unknown | 1 | 2026-10 |
+| [suunto-analytics](https://github.com/inigoortin/suunto-analytics) | Local Suunto analytics: syncs through suuntool into SQLite with a read-only MCP and a dashboard. | Suunto watches | MIT | 1 | 2026-10 |
+| [suunto-mcp](https://github.com/adepssimius/suunto-mcp) | MCP server for writing and managing SuuntoPlus Guides workouts. | Suunto watches | unknown | 0 | 2026-08 |
+| [suunto-mcp](https://github.com/tonivinci/suunto-mcp) | Personal MCP server for analysing Suunto workouts with Claude. | Suunto watches | unknown | 0 | 2026-11 |
+| [MCP for Suunto](https://suunto.mcp.visin.ch) | Independent, not by Suunto: read your Suunto workouts, sleep and recovery, and add routes. | Suunto | unknown |  |  |
+| [Suunto MCP](https://mcp.suunto.com/mcpguide) | Suunto's own hosted, read-only MCP connector for workout, sleep, recovery and route data. | Suunto watches | proprietary, registration |  |  |
+
 ## Ultrahuman
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -781,19 +797,6 @@ MCP servers and other bridges between health data and AI assistants.
 | [hevy-mcp](https://github.com/diecoscai/hevy-mcp) | MCP server for Hevy workouts, routines, exercises and body measurements. | activity | MIT | 0 | 2026-12 |
 | [hevy-mcp](https://github.com/gCuadros/hevy-mcp) | Hevy coaching MCP server that fetches workouts and routines live. | activity | MIT | 0 | 2026-10 |
 
-## Suunto
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [suunto-mcp](https://github.com/googlarz/suunto-mcp) | MCP server that connects Suunto watch data to Claude and other assistants. | Suunto watches, Suunto | MIT | 43 | 2026-12 |
-| [suuntool](https://github.com/tajchert/suuntool) | Unofficial command-line tool and MCP server for the Suunto cloud that reads and writes the user's own data. | Suunto watches | MIT | 35 | 2026-08 |
-| [suunto-mcp](https://github.com/Mrc527/suunto-mcp) | MCP server that lets Claude, ChatGPT, Codex and other apps read Suunto data. | Suunto watches | MIT | 2 | 2026-12 |
-| [mcpSuunto](https://github.com/Low8/mcpSuunto) | Personal Suunto MCP server for all of the author's activities (French README). | Suunto watches | unknown | 1 | 2026-10 |
-| [suunto-analytics](https://github.com/inigoortin/suunto-analytics) | Local Suunto analytics: syncs through suuntool into SQLite with a read-only MCP and a dashboard. | Suunto watches | MIT | 1 | 2026-10 |
-| [suunto-mcp](https://github.com/adepssimius/suunto-mcp) | MCP server for writing and managing SuuntoPlus Guides workouts. | Suunto watches | unknown | 0 | 2026-08 |
-| [suunto-mcp](https://github.com/tonivinci/suunto-mcp) | Personal MCP server for analysing Suunto workouts with Claude. | Suunto watches | unknown | 0 | 2026-11 |
-| [MCP for Suunto](https://suunto.mcp.visin.ch) | Independent, not by Suunto: read your Suunto workouts, sleep and recovery, and add routes. | Suunto | unknown |  |  |
-
 ## Other devices
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -824,6 +827,7 @@ MCP servers and other bridges between health data and AI assistants.
 | [mcp-peloton](https://github.com/markswendsen-code/mcp-peloton) | MCP server that lets agents manage Peloton workouts. | Peloton Bike, Peloton Tread | unknown | 0 | 2026-06 |
 | [mymcps-peloton](https://github.com/mattia-bugossi/mymcps-peloton) | Peloton MCP server on AWS Lambda with OAuth 2.1. | Peloton Bike, Peloton Tread | unknown | 0 | 2026-05 |
 | [peloton-token-extension](https://github.com/jray83/peloton-token-extension) | Chrome extension that captures a Peloton token into the macOS keychain for a Peloton MCP server. | Peloton Bike, Peloton Tread | unknown | 0 | 2026-07 |
+| [Peloton MCP](https://mcp.onepeloton.com/mcp) | MCP server on Peloton's own domain; answers an initialize request as peloton-mcp. | Peloton | proprietary, registration |  |  |
 
 ## Gadgetbridge
 
@@ -849,12 +853,32 @@ MCP servers and other bridges between health data and AI assistants.
 | [wahoo-mcp](https://github.com/ClemensHar/wahoo-mcp) | Wahoo MCP server for the Wahoo cloud API that can create plans and workouts. | Wahoo | GPL-3.0 | 0 | 2026-07 |
 | [wahoo-mcp](https://github.com/joaodrp/wahoo-mcp) | Wahoo MCP server that can create plans. | Wahoo | GPL-3.0 | 0 | 2025-12 |
 
+## Health apps
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Bevel MCP](https://mcp.bevel.health/mcp) | MCP endpoint on the Bevel health app's own domain with a read scope for the user's data. |  | proprietary, registration |  |  |
+| [Welltory MCP](https://mcp.welltory.com/mcp) | MCP endpoint on the Welltory app's own domain with a read scope for health data. |  | proprietary, registration |  |  |
+
 ## Health record
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [health-skill](https://github.com/googlarz/health-skill) | Claude skill that connects labs, training, sleep and family health records. |  | MIT | 18 | 2026-09 |
 | [cairn](https://github.com/zilet/cairn) | Self-hosted wellness app combining labs, training, food and Garmin sleep data with MCP. | Garmin | MIT | 13 | 2026-12 |
+
+## Training apps
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Fitbod MCP](https://mcp.fitbod.me/mcp) | MCP server on the Fitbod training app's own domain; answers an initialize request as fitbod-mcp-server. | activity | proprietary, registration |  |  |
+| [Hevy MCP](https://mcp.hevy.com/mcp) | MCP endpoint on the Hevy strength-training app's own domain; signs users in through hevy.com. | activity | proprietary, registration |  |  |
+
+## Biostrap / Sensor Bio
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [sensr-mcp-server](https://github.com/Biostrap/sensr-mcp-server) | Vendor MCP server over the Sensr (formerly Biostrap) API: biometrics, sleep, activity, scores and requests for raw PPG and motion exports. | Biostrap | MIT, credentialed | 0 | 2026-02 |
 
 ## iGPSport
 
@@ -873,6 +897,12 @@ MCP servers and other bridges between health data and AI assistants.
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [delx-wellness-hermes](https://github.com/davidmosiah/delx-wellness-hermes) | Hermes agent setup with wellness skills and MCP connectors for wearables. |  | MIT | 22 | 2026-12 |
+
+## Zepp / Amazfit
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Zepp MCP](https://mcp.zepp.com/mcp) | MCP endpoint on Zepp's own domain with read and write scopes for profile, health, workout and device data; undocumented. | Amazfit, Zepp | proprietary, registration |  |  |
 
 ## Zwift
 

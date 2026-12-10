@@ -2,7 +2,7 @@
 
 Schemas, file formats, device profiles and validation protocols.
 
-241 projects in 40 groups. Generated from [`data/projects/standards.jsonl`](../data/projects/standards.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+242 projects in 40 groups. Generated from [`data/projects/standards.jsonl`](../data/projects/standards.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
 [Validation](#validation) · [Bluetooth health services](#bluetooth-health-services) · [FIT](#fit) · [File formats](#file-formats) · [FHIR](#fhir) · [Raw signal containers](#raw-signal-containers) · [Data standards](#data-standards) · [BLE](#ble) · [IEEE](#ieee) · [Regulatory](#regulatory) · [Google](#google) · [Open mHealth](#open-mhealth) · [Apple](#apple) · [Clinical codes](#clinical-codes) · [Concept2](#concept2) · [OMOP](#omop) · [Phone health stores](#phone-health-stores) · [Unified schemas](#unified-schemas) · [WHOOP](#whoop) · [ANT](#ant) · [Empatica](#empatica) · [Garmin](#garmin) · [GPX](#gpx) · [Hevy](#hevy) · [Huawei](#huawei) · [iHealth](#ihealth) · [intervals.icu](#intervalsicu) · [Omron](#omron) · [Oura](#oura) · [PineTime / InfiniTime](#pinetime--infinitime) · [Polar](#polar) · [Samsung](#samsung) · [Sleep as Android](#sleep-as-android) · [Strava](#strava) · [Suunto](#suunto) · [Training data](#training-data) · [TrainingPeaks](#trainingpeaks) · [Ultrahuman](#ultrahuman) · [Wahoo](#wahoo) · [Withings](#withings)
 
@@ -153,12 +153,13 @@ Schemas, file formats, device profiles and validation protocols.
 | [android-fhir](https://github.com/ohs-foundation/android-fhir) | Android FHIR SDK for offline-first health apps. |  | Apache-2.0 | 613 | 2026-03 |
 | [kotlin-fhir](https://github.com/ohs-foundation/kotlin-fhir) | Kotlin Multiplatform implementation of the HL7 FHIR data model. |  | Apache-2.0 | 72 | 2026-11 |
 | [HealthKitOnFHIR](https://github.com/StanfordBDHG/HealthKitOnFHIR) | Swift package that converts Apple HealthKit samples into FHIR Observations. | Apple Watch | MIT | 30 | 2026-12 |
+| [fhir-converter](https://github.com/fhirfli/fhir-converter) (quiet) | Converter that maps health and lifestyle data, including Fitbit exports, into FHIR resources. | Fitbit | MIT | 12 | 2017-08 |
 | [Open mHealth to FHIR mapping (mFHIR)](https://github.com/Healthedata1/mFHIR) (quiet) | Draft mapping of Open mHealth schemas onto FHIR resources by an HL7 contributor. | heart-rate, hrv, sleep, steps, activity | unknown | 12 | 2022-12 |
 | [HealthConnectOnFHIR](https://github.com/vishnuravi/HealthConnectOnFHIR) | Converts Android Health Connect records into FHIR resources. | Health Connect | unknown | 1 | 2025-08 |
 | [CardinalKit OMH-to-FHIR](https://github.com/CardinalKit/CardinalKit-OMH-to-FHIR) (quiet) | Converts Open mHealth data into HL7 FHIR resources. | heart-rate, hrv, sleep, steps, activity | unknown | 0 | 2022-04 |
-| [fhir-converter](https://github.com/fhirfli/fhir-converter) | Converter that maps health and lifestyle data, including Fitbit exports, into FHIR resources. | Fitbit | MIT |  |  |
 | [Apple Health Records (HealthKit)](https://developer.apple.com/documentation/healthkit/accessing-health-records) | Apple docs for reading clinical FHIR records in HealthKit; they sit beside, not inside, wearable samples. | iPhone | proprietary |  |  |
 | [FHIR core vital-signs profiles](https://hl7.org/fhir/R4/observation-vitalsigns.html) | Base FHIR R4 profiles and LOINC codes every vital-sign Observation must use, including heart rate and SpO2. | heart-rate, spo2, skin-temperature, respiration, blood-pressure, weight | CC0-1.0 |  |  |
+| [gematik Health Device Data Transfer (HDDT)](https://gemspec.gematik.de/ig/fhir/hddt/1.0.1/index.html) | German FHIR guide that obliges medical aids and implants to hand device data to prescribed health apps: glucose, lung function, blood pressure. | glucose, blood-pressure | unknown |  |  |
 | [HL7 CardX hypertension management IG](https://hl7.org/fhir/uv/cardx-htn-mng) | FHIR guide for home blood-pressure readings and hypertension care plans. | blood-pressure | CC0-1.0 |  |  |
 | [HL7 CGM IG](https://hl7.org/fhir/uv/cgm) | FHIR guide for sharing continuous glucose monitor data and summary reports with clinicians. | glucose | CC0-1.0 |  |  |
 | [HL7 mHealth App Data Exchange Framework](https://hl7.org/fhir/uv/mhealth-framework) | Early FHIR draft for exchanging data between mobile health apps and EHRs. |  | CC0-1.0 |  |  |
@@ -433,7 +434,7 @@ Schemas, file formats, device profiles and validation protocols.
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
-| [Ultrahuman Partner API docs](https://vision.ultrahuman.com/developer-docs) | Ultrahuman's developer documentation for the Partner API, which returns daily ring metrics for users who authorise an approved app. | Ultrahuman Ring Air | docs-only, application |  |  |
+| [Ultrahuman Partner API docs](https://vision.ultrahuman.com/developer-docs) | Ultrahuman's developer documentation for the Partner API, which returns daily ring metrics for users who authorise an approved app. | Ultrahuman Ring Air | docs-only, registration |  |  |
 
 ## Wahoo
 

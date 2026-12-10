@@ -2,9 +2,9 @@
 
 EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing.
 
-493 projects in 16 groups. Generated from [`data/projects/adjacent.jsonl`](../data/projects/adjacent.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+494 projects in 16 groups. Generated from [`data/projects/adjacent.jsonl`](../data/projects/adjacent.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[EEG](#eeg) · [CPAP](#cpap) · [Smart glasses](#smart-glasses) · [Lab Streaming Layer](#lab-streaming-layer) · [Camera vital signs](#camera-vital-signs) · [Hearing](#hearing) · [AI pendants](#ai-pendants) · [HRV biofeedback](#hrv-biofeedback) · [Cycle tracking](#cycle-tracking) · [ECG viewers](#ecg-viewers) · [Run and ride sensors](#run-and-ride-sensors) · [fNIRS](#fnirs) · [Wi-Fi sensing](#wi-fi-sensing) · [EMG](#emg) · [Light exposure](#light-exposure) · [Personal analytics](#personal-analytics)
+[EEG](#eeg) · [CPAP](#cpap) · [Smart glasses](#smart-glasses) · [Camera vital signs](#camera-vital-signs) · [Lab Streaming Layer](#lab-streaming-layer) · [Hearing](#hearing) · [AI pendants](#ai-pendants) · [HRV biofeedback](#hrv-biofeedback) · [Cycle tracking](#cycle-tracking) · [ECG viewers](#ecg-viewers) · [Run and ride sensors](#run-and-ride-sensors) · [fNIRS](#fnirs) · [Wi-Fi sensing](#wi-fi-sensing) · [EMG](#emg) · [Light exposure](#light-exposure) · [Personal analytics](#personal-analytics)
 
 ## EEG
 
@@ -326,6 +326,44 @@ EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing.
 | [Even enterprise SDK](https://github.com/even-realities/enterprise_sdk) | Native Android and iOS SDKs for authorised enterprise Even G2 glasses. | Even Realities G2 | Apache-2.0 | 2 | 2026-12 |
 | [EDGE glasses SDK](https://github.com/narbiscorp/edge-SDK) | Python and JavaScript SDKs for LCD-lens glasses driven by EEG, HRV or GSR feedback from OpenBCI, Muse or Polar. | Narbis EDGE, Muse 2, Polar H10, OpenBCI Cyton | unknown | 0 | 2026-09 |
 
+## Camera vital signs
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [rPPG-Toolbox](https://github.com/ubicomplab/rPPG-Toolbox) | Deep-learning and classic toolbox for training and testing camera-based pulse and breathing models on public datasets. | heart-rate, ppg-raw, respiration | unknown | 1.3k | 2025-09 |
+| [heartbeat](https://github.com/prouast/heartbeat) | Desktop app that measures heart rate from facial video. | heart-rate, ppg-raw | GPL-3.0 | 631 | 2026-03 |
+| [pyVHR](https://github.com/phuselab/pyVHR) (quiet) | Python framework for heart rate from face video, with classic and deep methods and benchmarking. | heart-rate, ppg-raw | GPL-3.0 | 601 | 2024-11 |
+| [rppg benchmark](https://github.com/remotebiosensing/rppg) | Benchmark framework for fair evaluation of camera pulse methods. | heart-rate, ppg-raw | Apache-2.0 | 344 | 2025-12 |
+| [MMPD dataset](https://github.com/McJackTang/MMPD_rPPG_dataset) (quiet) | Mobile phone video dataset with physiological ground truth for camera vital-sign research. | heart-rate, ppg-raw | MIT, application | 195 | 2024-09 |
+| [open-rppg](https://github.com/KegangWangCCNU/open-rppg) | Easy rPPG inference toolbox that returns pulse and HRV from video with pretrained models. | heart-rate, hrv | MIT | 102 | 2026-11 |
+| [rppg-web](https://github.com/ubicomplab/rppg-web) (quiet) | Browser demo of camera-based pulse sensing from the rPPG-Toolbox group. | heart-rate, ppg-raw | unknown | 96 | 2021-03 |
+| [vitallens-python](https://github.com/Rouast-Labs/vitallens-python) | Official Python client for the VitalLens API, with batch and real-time streaming estimates of pulse, breathing and HRV. | heart-rate, hrv, ppg-raw, respiration | MIT, registration | 89 | 2026-12 |
+| [yarppg](https://github.com/SamProell/yarppg) (quiet) | Python implementation of remote photoplethysmography with a live webcam viewer. | heart-rate, ppg-raw | MIT | 84 | 2024-12 |
+| [oximetry-phone-cam-data](https://github.com/ubicomplab/oximetry-phone-cam-data) | Smartphone-camera fingertip recordings with reference SpO2 from 70% to 100%, with example code for estimating oxygen saturation. | ppg-raw, spo2 | MIT | 50 | 2025-02 |
+| [DeepPulse-pytorch](https://github.com/Oichii/DeepPulse-pytorch) | PyTorch implementation of neural networks measuring pulse from face video. | heart-rate | unknown | 40 | 2025-05 |
+| [Heart-Rate-Monitor (Flutter)](https://github.com/7-USH/Heart-Rate-Monitor) (quiet) | Flutter app estimating heart rate from PPG-style signal data. | heart-rate | GPL-3.0 | 38 | 2022-07 |
+| [Corvo](https://github.com/Ayushxxy/Corvo) | Offline Android running companion that estimates heart rate from the phone camera and tracks GPS. | heart-rate, gps | GPL-3.0 | 20 | 2026-12 |
+| [vitallens.js](https://github.com/Rouast-Labs/vitallens.js) | Official JavaScript client for the VitalLens API for vital-sign estimates in the browser. | heart-rate, hrv, ppg-raw, respiration | MIT, registration | 18 | 2026-12 |
+| [rppg-datasets](https://github.com/Simplar/rppg-datasets) (quiet) | Notes and loaders for public camera-pulse datasets. | heart-rate | MIT | 15 | 2021-08 |
+| [StreamMyHeart](https://github.com/maciejrytlewski/StreamMyHeart) | OBS plugin that estimates heart rate in real time from webcam video of the face. | heart-rate | GPL-2.0 | 11 | 2025-03 |
+| [Video-based blood pressure estimate](https://github.com/iAmGiG/ImproveBloodPressureMeasurements) (quiet) | Estimates heart rate from facial video with face tracking, then derives blood pressure from it. | heart-rate, blood-pressure | unknown | 11 | 2024-06 |
+| [webcam-heart-rate-monitor](https://github.com/pamudu123/webcam-heart-rate-monitor) (quiet) | Measures heart rate from a webcam video. | heart-rate | MIT | 11 | 2023-06 |
+| [Heart rate from facial video](https://github.com/ArvindSubramaniam/Heart_Rate_from_Facial_Video) (quiet) | Estimates heart rate from facial video, robust to motion and lighting, using independent component analysis. | heart-rate | unknown | 10 | 2020-08 |
+| [LifeLens](https://github.com/zalo/LifeLens) (quiet) | Browser demo estimating heart rate from webcam face video. | heart-rate | MIT | 8 | 2021-07 |
+| [rPPG blood pressure](https://github.com/DanilLugli/rPPG_BloodPressure) | Estimates blood pressure from camera-based remote PPG, as a university affective-computing project. | blood-pressure | unknown | 8 | 2025-03 |
+| [HeartBest](https://github.com/0ry0n/HeartBest) (quiet) | Android app that estimates heart rate from the phone camera with face detection. | heart-rate | MIT | 7 | 2021-05 |
+| [VitalSense rPPG](https://github.com/Arhamurrahemeen/VitalSense) | Webcam-based vital-signs monitor using rPPG that estimates heart rate, HRV and stress without sensors. | heart-rate, hrv, stress | MIT | 7 | 2026-08 |
+| [Ip_Project](https://github.com/sauravrao637/Ip_Project) (quiet) | Android app computing HRV from a fingertip over the phone camera. | hrv | unknown | 6 | 2022-06 |
+| [remotePPG](https://github.com/dnwjddl/remotePPG) (quiet) | Estimates heart rate from subtle skin-colour changes in camera video. | heart-rate | unknown | 6 | 2020-12 |
+| [vitalcamera-sdk](https://github.com/KegangWangCCNU/vitalcamera-sdk) | Browser SDK that estimates heart rate, HRV and emotion from a webcam picture in real time. | heart-rate, hrv | MIT | 6 | 2026-08 |
+| [gd-mobile-physiology](https://github.com/kiwijuice56/gd-mobile-physiology) | Godot library that turns smartphone sensor data into heart and respiratory rate estimates. | heart-rate, respiration | unknown | 5 | 2025-05 |
+| [vault-vital-trace](https://github.com/Primatio/vault-vital-trace) | Flutter collector that records face video in sync with Polar H10 ground truth. | Polar H10 | Apache-2.0 | 0 | 2026-09 |
+| [Blood pressure data acquisition app](https://figshare.com/articles/bpdataacquisition_apk/7725320) | Android app that records fingertip camera and microphone signals to support blood pressure estimation. | Android phone | CC-BY-4.0 |  |  |
+| [rt-rppg](https://zenodo.org/doi/10.5281/zenodo.23485902) | C++ real-time app estimating heart rate from a webcam video of the face, with a REST API. | heart-rate | unknown |  |  |
+| [Three-wavelength camera-PPG lighting](https://doi.org/10.1016/j.ohx.2026.e00787) | Low-cost three-wavelength illumination system for camera-based PPG. | camera PPG light | unknown |  |  |
+| [VitalLens API](https://www.rouast.com/api) | Hosted API estimating heart rate, breathing rate and HRV from face video; free key tier, HRV on paid plans. | heart-rate, hrv, respiration | proprietary, registration |  |  |
+| [VitRad Doppler radar](https://doi.org/10.17605/OSF.IO/8D429) | Low-cost continuous-wave Doppler radar with 3D-printed horn antennas for contactless vital signs. | VitRad | unknown |  |  |
+
 ## Lab Streaming Layer
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -363,43 +401,6 @@ EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing.
 | [PolarMobile](https://github.com/markspan/PolarMobile) | Android relay from a Polar H10 to LSL, the mobile counterpart of PolarBLE. | Polar H10 | LGPL-2.1 | 0 | 2026-11 |
 | [streaminghub](https://github.com/bwmabe/streaminghub) (quiet) | Python connectors that stream Empatica E4 and other device data through LSL. | Empatica E4 | MIT | 0 | 2020-01 |
 | [Wearable Sensing LSL](https://github.com/WearableSensing/LSL) | Vendor's current LSL app for Wearable Sensing DSI dry EEG headsets. | Wearable Sensing DSI | BSD-3-Clause | 0 | 2025-12 |
-
-## Camera vital signs
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [rPPG-Toolbox](https://github.com/ubicomplab/rPPG-Toolbox) | Deep-learning and classic toolbox for training and testing camera-based pulse and breathing models on public datasets. | heart-rate, ppg-raw, respiration | unknown | 1.3k | 2025-09 |
-| [heartbeat](https://github.com/prouast/heartbeat) | Desktop app that measures heart rate from facial video. | heart-rate, ppg-raw | GPL-3.0 | 631 | 2026-03 |
-| [pyVHR](https://github.com/phuselab/pyVHR) (quiet) | Python framework for heart rate from face video, with classic and deep methods and benchmarking. | heart-rate, ppg-raw | GPL-3.0 | 601 | 2024-11 |
-| [rppg benchmark](https://github.com/remotebiosensing/rppg) | Benchmark framework for fair evaluation of camera pulse methods. | heart-rate, ppg-raw | Apache-2.0 | 344 | 2025-12 |
-| [MMPD dataset](https://github.com/McJackTang/MMPD_rPPG_dataset) (quiet) | Mobile phone video dataset with physiological ground truth for camera vital-sign research. | heart-rate, ppg-raw | MIT, application | 195 | 2024-09 |
-| [open-rppg](https://github.com/KegangWangCCNU/open-rppg) | Easy rPPG inference toolbox that returns pulse and HRV from video with pretrained models. | heart-rate, hrv | MIT | 102 | 2026-11 |
-| [rppg-web](https://github.com/ubicomplab/rppg-web) (quiet) | Browser demo of camera-based pulse sensing from the rPPG-Toolbox group. | heart-rate, ppg-raw | unknown | 96 | 2021-03 |
-| [vitallens-python](https://github.com/Rouast-Labs/vitallens-python) | Official Python client for the VitalLens API, with batch and real-time streaming estimates of pulse, breathing and HRV. | heart-rate, hrv, ppg-raw, respiration | MIT, registration | 89 | 2026-12 |
-| [yarppg](https://github.com/SamProell/yarppg) (quiet) | Python implementation of remote photoplethysmography with a live webcam viewer. | heart-rate, ppg-raw | MIT | 84 | 2024-12 |
-| [DeepPulse-pytorch](https://github.com/Oichii/DeepPulse-pytorch) | PyTorch implementation of neural networks measuring pulse from face video. | heart-rate | unknown | 40 | 2025-05 |
-| [Heart-Rate-Monitor (Flutter)](https://github.com/7-USH/Heart-Rate-Monitor) (quiet) | Flutter app estimating heart rate from PPG-style signal data. | heart-rate | GPL-3.0 | 38 | 2022-07 |
-| [Corvo](https://github.com/Ayushxxy/Corvo) | Offline Android running companion that estimates heart rate from the phone camera and tracks GPS. | heart-rate, gps | GPL-3.0 | 20 | 2026-12 |
-| [vitallens.js](https://github.com/Rouast-Labs/vitallens.js) | Official JavaScript client for the VitalLens API for vital-sign estimates in the browser. | heart-rate, hrv, ppg-raw, respiration | MIT, registration | 18 | 2026-12 |
-| [rppg-datasets](https://github.com/Simplar/rppg-datasets) (quiet) | Notes and loaders for public camera-pulse datasets. | heart-rate | MIT | 15 | 2021-08 |
-| [StreamMyHeart](https://github.com/maciejrytlewski/StreamMyHeart) | OBS plugin that estimates heart rate in real time from webcam video of the face. | heart-rate | GPL-2.0 | 11 | 2025-03 |
-| [Video-based blood pressure estimate](https://github.com/iAmGiG/ImproveBloodPressureMeasurements) (quiet) | Estimates heart rate from facial video with face tracking, then derives blood pressure from it. | heart-rate, blood-pressure | unknown | 11 | 2024-06 |
-| [webcam-heart-rate-monitor](https://github.com/pamudu123/webcam-heart-rate-monitor) (quiet) | Measures heart rate from a webcam video. | heart-rate | MIT | 11 | 2023-06 |
-| [Heart rate from facial video](https://github.com/ArvindSubramaniam/Heart_Rate_from_Facial_Video) (quiet) | Estimates heart rate from facial video, robust to motion and lighting, using independent component analysis. | heart-rate | unknown | 10 | 2020-08 |
-| [LifeLens](https://github.com/zalo/LifeLens) (quiet) | Browser demo estimating heart rate from webcam face video. | heart-rate | MIT | 8 | 2021-07 |
-| [rPPG blood pressure](https://github.com/DanilLugli/rPPG_BloodPressure) | Estimates blood pressure from camera-based remote PPG, as a university affective-computing project. | blood-pressure | unknown | 8 | 2025-03 |
-| [HeartBest](https://github.com/0ry0n/HeartBest) (quiet) | Android app that estimates heart rate from the phone camera with face detection. | heart-rate | MIT | 7 | 2021-05 |
-| [VitalSense rPPG](https://github.com/Arhamurrahemeen/VitalSense) | Webcam-based vital-signs monitor using rPPG that estimates heart rate, HRV and stress without sensors. | heart-rate, hrv, stress | MIT | 7 | 2026-08 |
-| [Ip_Project](https://github.com/sauravrao637/Ip_Project) (quiet) | Android app computing HRV from a fingertip over the phone camera. | hrv | unknown | 6 | 2022-06 |
-| [remotePPG](https://github.com/dnwjddl/remotePPG) (quiet) | Estimates heart rate from subtle skin-colour changes in camera video. | heart-rate | unknown | 6 | 2020-12 |
-| [vitalcamera-sdk](https://github.com/KegangWangCCNU/vitalcamera-sdk) | Browser SDK that estimates heart rate, HRV and emotion from a webcam picture in real time. | heart-rate, hrv | MIT | 6 | 2026-08 |
-| [gd-mobile-physiology](https://github.com/kiwijuice56/gd-mobile-physiology) | Godot library that turns smartphone sensor data into heart and respiratory rate estimates. | heart-rate, respiration | unknown | 5 | 2025-05 |
-| [vault-vital-trace](https://github.com/Primatio/vault-vital-trace) | Flutter collector that records face video in sync with Polar H10 ground truth. | Polar H10 | Apache-2.0 | 0 | 2026-09 |
-| [Blood pressure data acquisition app](https://figshare.com/articles/bpdataacquisition_apk/7725320) | Android app that records fingertip camera and microphone signals to support blood pressure estimation. | Android phone | CC-BY-4.0 |  |  |
-| [rt-rppg](https://zenodo.org/doi/10.5281/zenodo.23485902) | C++ real-time app estimating heart rate from a webcam video of the face, with a REST API. | heart-rate | unknown |  |  |
-| [Three-wavelength camera-PPG lighting](https://doi.org/10.1016/j.ohx.2026.e00787) | Low-cost three-wavelength illumination system for camera-based PPG. | camera PPG light | unknown |  |  |
-| [VitalLens API](https://www.rouast.com/api) | Hosted API estimating heart rate, breathing rate and HRV from face video; free key tier, HRV on paid plans. | heart-rate, hrv, respiration | proprietary, registration |  |  |
-| [VitRad Doppler radar](https://doi.org/10.17605/OSF.IO/8D429) | Low-cost continuous-wave Doppler radar with 3D-printed horn antennas for contactless vital signs. | VitRad | unknown |  |  |
 
 ## Hearing
 

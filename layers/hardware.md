@@ -2,9 +2,9 @@
 
 Open device designs, sensor boards, reference designs and sensor drivers you can build on.
 
-490 projects in 27 groups. Generated from [`data/projects/hardware.jsonl`](../data/projects/hardware.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+514 projects in 27 groups. Generated from [`data/projects/hardware.jsonl`](../data/projects/hardware.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[Sensor drivers](#sensor-drivers) · [Watches](#watches) · [Research platforms](#research-platforms) · [Pulse oximeters](#pulse-oximeters) · [ECG](#ecg) · [Biopotential boards](#biopotential-boards) · [EMG](#emg) · [Motion and gait](#motion-and-gait) · [EEG](#eeg) · [Rings](#rings) · [Bands and straps](#bands-and-straps) · [Bioimpedance](#bioimpedance) · [Patches and pods](#patches-and-pods) · [Respiration and sleep](#respiration-and-sleep) · [Blood pressure](#blood-pressure) · [Temperature](#temperature) · [EDA](#eda) · [Glucose](#glucose) · [Test equipment](#test-equipment) · [Sensor boards](#sensor-boards) · [Stethoscopes](#stethoscopes) · [BLE heart rate](#ble-heart-rate) · [Electrodes](#electrodes) · [Glasses](#glasses) · [Prototypes](#prototypes) · [Safety](#safety) · [Telemedicine](#telemedicine)
+[Sensor drivers](#sensor-drivers) · [Watches](#watches) · [Research platforms](#research-platforms) · [Biopotential boards](#biopotential-boards) · [ECG](#ecg) · [Pulse oximeters](#pulse-oximeters) · [EMG](#emg) · [Motion and gait](#motion-and-gait) · [Rings](#rings) · [EEG](#eeg) · [Bioimpedance](#bioimpedance) · [Bands and straps](#bands-and-straps) · [Blood pressure](#blood-pressure) · [Patches and pods](#patches-and-pods) · [Respiration and sleep](#respiration-and-sleep) · [Temperature](#temperature) · [EDA](#eda) · [Glucose](#glucose) · [Stethoscopes](#stethoscopes) · [Test equipment](#test-equipment) · [Sensor boards](#sensor-boards) · [BLE heart rate](#ble-heart-rate) · [Electrodes](#electrodes) · [Glasses](#glasses) · [Prototypes](#prototypes) · [Safety](#safety) · [Telemedicine](#telemedicine)
 
 ## Sensor drivers
 
@@ -16,6 +16,7 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [PulseSensorPlayground](https://github.com/WorldFamousElectronics/PulseSensorPlayground) | Arduino library and example projects for the PulseSensor optical heart-rate sensor. | PulseSensor | MIT | 236 | 2026-11 |
 | [Arduino-MAX30100 (MAX30100lib)](https://github.com/oxullo/Arduino-MAX30100) (quiet) | The standard Arduino library for the Maxim MAX30100: raw IR/red samples plus beat detection and SpO2 calculation. | heart-rate, ppg-raw, spo2 | GPL-3.0 | 216 | 2021-08 |
 | [SparkFun ICM-20948 Arduino Library](https://github.com/sparkfun/SparkFun_ICM-20948_ArduinoLibrary) | Arduino library for the TDK ICM-20948 9-axis IMU, including optional DMP firmware for on-chip orientation and step counting. | accelerometer, gyroscope, steps | MIT | 209 | 2025-05 |
+| [SiFli-SDK sensor drivers](https://github.com/OpenSiFli/SiFli-SDK) | SiFli's SDK for its watch chips, with vendor drivers for heart-rate sensors including VCare VC32S and VC52S and PixArt PAH8007. | heart-rate, ppg-raw | Apache-2.0 | 192 | 2026-12 |
 | [MikroE mikroSDK click drivers (health clicks)](https://github.com/MikroElektronika/mikrosdk_click_v2) | MikroE's portable C drivers for its click boards, incl. Heart Rate, Oximeter, ECG, GSR and IR thermo clicks built on MAX30100/30102/30105 and other AFEs. | heart-rate, ppg-raw, ecg, spo2, skin-temperature, eda | MIT | 182 | 2026-12 |
 | [Bosch BMI270 SensorAPI](https://github.com/boschsensortec/BMI270_SensorAPI) | Bosch's official C driver for the BMI270 IMU: loads feature config and exposes step counter, wrist gestures and wrist-wear wake-up. | accelerometer, gyroscope, steps, activity | BSD-3-Clause | 162 | 2025-06 |
 | [OpenBCI Cyton Library](https://github.com/OpenBCI/OpenBCI_Cyton_Library) | OpenBCI's firmware library for the Cyton board, driving the TI ADS1299 over SPI for 8/16-channel biopotential data. | OpenBCI Cyton | MIT | 129 | 2025-07 |
@@ -29,6 +30,7 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [stm32-max30102](https://github.com/eepj/stm32-max30102) (quiet) | STM32 HAL driver for the MAX30102 pulse oximeter. | MAX30102 | MIT | 78 | 2024-08 |
 | [max30102-tutorial-raspberrypi](https://github.com/vrano714/max30102-tutorial-raspberrypi) (quiet) | Raspberry Pi Python port of MAX30102 heart-rate and SpO2 example code. | MAX30102 | unknown | 68 | 2020-09 |
 | [Adafruit LSM6DS Arduino library](https://github.com/adafruit/Adafruit_LSM6DS) (quiet) | Adafruit's Arduino driver for ST LSM6DSOX, LSM6DSO32, LSM6DS3TR-C and ISM330 IMUs, with pedometer support. | accelerometer, gyroscope, steps | BSD-3-Clause | 64 | 2024-12 |
+| [arduino-nRF5-smartwatches (PAH8001)](https://github.com/micooke/arduino-nRF5-smartwatches) (quiet) | Arduino board variants for cheap nRF5 smartwatches, with PixArt PAH8001 heart-rate sensor support. | ppg-raw | MIT | 63 | 2019-11 |
 | [Melexis mlx90632-library](https://github.com/melexis/mlx90632-library) | Melexis' official portable C library for the MLX90632 infrared thermometer, implementing the calibration maths for object and ambient temperature. | skin-temperature | Apache-2.0 | 56 | 2025-02 |
 | [ADI ad5940lib](https://github.com/analogdevicesinc/ad5940lib) | Analog Devices' firmware library for the AD594x and ADuCM355 impedance front ends: sequencer, DFT, waveform generator and calibration. | ecg, eda | proprietary | 55 | 2026-12 |
 | [max30102](https://github.com/doug-burrell/max30102) (quiet) | Raspberry Pi code for the MAX30102 pulse oximetry sensor. | MAX30102 | unknown | 52 | 2022-05 |
@@ -97,6 +99,7 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [Adafruit CircuitPython TMP117](https://github.com/adafruit/Adafruit_CircuitPython_TMP117) | CircuitPython driver for the TI TMP117 high-accuracy temperature sensor. | skin-temperature | MIT | 4 | 2026-07 |
 | [AFE4950 Arduino library](https://github.com/jjlondonoc/AFE4950-Arduino-Library) | Arduino library for the TI AFE4950 combined PPG and ECG analog front end. | ppg-raw, ecg | MIT | 4 | 2025-05 |
 | [bma423-rs](https://github.com/pyaillet/bma423-rs) (quiet) | Rust embedded-hal driver for the Bosch BMA423 accelerometer used in LilyGo T-Watch style devices. | accelerometer | Apache-2.0 | 4 | 2024-10 |
+| [skatebuddy (VC31 in Rust)](https://github.com/ftilde/skatebuddy) | Work-in-progress Rust firmware for the SMA Q3 and Bangle.js 2 with its own VC31 heart-rate sensor code. | Bangle.js 2, SMA Q3 | MPL-2.0 | 4 | 2025-06 |
 | [AFE4404 (Rust)](https://github.com/pulse-loop/AFE4404) (quiet) | Rust embedded-hal driver for the TI AFE4404 optical heart-rate and SpO2 front end. | ppg-raw | MIT | 3 | 2023-04 |
 | [lsm6dso (Rust)](https://github.com/cameronkinsella/lsm6dso) | Platform-agnostic Rust driver for the ST LSM6DSO 6-axis IMU. | accelerometer, gyroscope | MIT | 3 | 2025-03 |
 | [Sensirion arduino-i2c-sts4x](https://github.com/Sensirion/arduino-i2c-sts4x) (quiet) | Sensirion's official Arduino library for the STS4x digital temperature sensors. | skin-temperature | BSD-3-Clause | 3 | 2024-05 |
@@ -126,6 +129,7 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [ProtoCentral MAX30205 MicroPython driver](https://github.com/Protocentral/protocentral-micropython-max30205) | MicroPython and Raspberry Pi Python driver for the Maxim MAX30205 body temperature sensor. | skin-temperature | MIT | 0 | 2026-06 |
 | [ProtoCentral ST1VAFE3BX Arduino library](https://github.com/Protocentral/protocentral_st1vafe3bx_arduino) | Arduino library for the ST ST1VAFE3BX biosensor: accelerometer plus vAFE biopotential channel for ECG-type signals. | ecg, accelerometer | MIT | 0 | 2026-06 |
 | [SparkFun BMA456 Arduino Library](https://github.com/sparkfun/SparkFun_BMA456_Arduino_Library) | Arduino library wrapping Bosch's BMA456 API, with step counter, activity, tap, significant-motion and FIFO examples. | accelerometer, steps, activity | MIT | 0 | 2026-10 |
+| [vitachrona AS7058 Zephyr driver](https://github.com/sbilkus1/vitachrona-firmware) | Out-of-tree Zephyr drivers for the ams AS7058 (raw 20-bit PPG FIFO), MAX86176, AD5940 and ADS1299. | ppg-raw, ecg | Apache-2.0 | 0 | 2026-08 |
 | [wasp-os BMA423-Sensor-API (preserved Bosch copy)](https://github.com/wasp-os/BMA423-Sensor-API) (quiet) | Preserved copy of Bosch's BMA423 SensorAPI C driver, with step counter, activity, any-motion and tap features. | accelerometer, steps, activity | BSD-3-Clause | 0 | 2024-06 |
 | [ADI no-OS AD5933 driver](https://github.com/analogdevicesinc/no-OS/tree/main/drivers/impedance-analyzer/ad5933) | Analog Devices' bare-metal C driver for the AD5933 impedance converter, running frequency sweeps and returning real/imaginary data. | eda | BSD-3-Clause |  |  |
 | [ADI no-OS AD5940 driver](https://github.com/analogdevicesinc/no-OS/tree/main/drivers/afe/ad5940) | Analog Devices' BSD-licensed bare-metal C driver for the AD5940/AD5941 impedance and electrochemical analog front end. | eda | BSD-3-Clause |  |  |
@@ -159,9 +163,11 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [max30102](https://crates.io/crates/max30102) | Blocking and async Rust driver for the MAX30102 pulse oximeter and heart-rate sensor. | MAX30102 | MIT OR Apache-2.0 |  |  |
 | [max30102-i2c-nostd](https://crates.io/crates/max30102-i2c-nostd) | Async no_std I2C driver for the MAX30102 pulse-oximeter and heart-rate sensor. | MAX30102 | GPL-2.0 |  |  |
 | [max86150 (Rust crate)](https://crates.io/crates/max86150) | Async Rust embedded-hal driver for the Maxim MAX86150 combined ECG and PPG sensor. | ppg-raw, ecg | MIT OR Apache-2.0 |  |  |
+| [PebbleOS GH3x2x PPG driver](https://github.com/coredevices/PebbleOS/blob/main/drivers/sensor/ppg/gh3x2x.c) | Register-level I2C driver for the Goodix GH3x2x optical front end, giving raw green, red and infrared PPG samples. | Pebble Time 2 | Apache-2.0 |  |  |
 | [ROHM Arduino KX126 library](https://github.com/RohmSemiconductor/Arduino/tree/master/KX126) (quiet) | ROHM/Kionix's official Arduino library for the KX126 accelerometer, part of their Arduino sensor collection. | accelerometer | MIT |  |  |
 | [ROHM Linux input driver for BH1792GLC](https://github.com/RohmSemiconductor/Linux-Kernel-Input-Drivers/tree/master/driver/bh1792) (quiet) | ROHM's out-of-tree Linux input driver for the BH1792GLC optical heart-rate sensor, with a Raspberry Pi overlay. | ppg-raw | unknown |  |  |
 | [ROHM Linux input driver for KX126](https://github.com/RohmSemiconductor/Linux-Kernel-Input-Drivers/tree/master/driver/kx126) (quiet) | ROHM/Kionix out-of-tree Linux input driver for the KX126 accelerometer, including its pedometer. | accelerometer, steps | unknown |  |  |
+| [Teebeutel PPSI262 MicroPython driver](https://github.com/entropia/Teebeutel-Firmware/blob/master/Teebeutel/PPSI262.py) (quiet) | MicroPython driver for the PPSI262 optical front end (sister part of TI's AFE4410) from a 2022 conference badge. | ppg-raw | GPL-3.0 |  |  |
 | [wasp-os HRS3300 MicroPython driver](https://github.com/wasp-os/wasp-os/blob/main/wasp/drivers/hrs3300.py) | Pure MicroPython driver for the HRS3300 optical heart-rate sensor used in PineTime and other nRF52 watches. | PineTime | LGPL-3.0-or-later |  |  |
 | [Zephyr in-tree BH1790 driver](https://github.com/zephyrproject-rtos/zephyr/tree/main/drivers/sensor/rohm/bh1790) | Zephyr driver for the Rohm BH1790GLC green-light optical heart-rate sensor, returning raw LED-on and LED-off counts. | ppg-raw | Apache-2.0 |  |  |
 | [Zephyr in-tree BMA400 driver](https://github.com/zephyrproject-rtos/zephyr/tree/main/drivers/sensor/bosch/bma400) | Zephyr driver for the Bosch BMA400 ultra-low-power accelerometer with FIFO streaming and interrupts. | accelerometer | Apache-2.0 |  |  |
@@ -185,6 +191,7 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [Zephyr in-tree MLX90632 driver](https://github.com/zephyrproject-rtos/zephyr/tree/main/drivers/sensor/melexis/mlx90632) | Zephyr driver for the Melexis MLX90632 infrared thermometer, giving object and ambient temperature. | skin-temperature | Apache-2.0 |  |  |
 | [Zephyr in-tree STS4x driver](https://github.com/zephyrproject-rtos/zephyr/tree/main/drivers/sensor/sensirion/sts4x) | Zephyr driver for Sensirion STS4x digital temperature sensors. | skin-temperature | Apache-2.0 |  |  |
 | [Zephyr in-tree TMP11x driver](https://github.com/zephyrproject-rtos/zephyr/tree/main/drivers/sensor/ti/tmp11x) | Zephyr driver for TI TMP116/TMP117 high-accuracy digital temperature sensors with alert trigger. | skin-temperature | Apache-2.0 |  |  |
+| [ZSBand AFE4900 driver](https://github.com/walidbadar/ZSband/blob/main/drivers/sensor/afe4900/afe4900.c) | Zephyr driver for TI's AFE4900 optical front end, written for custom firmware on the Xiaomi Mi Band 4. | Xiaomi Mi Band 4 | Apache-2.0 |  |  |
 | [ZSWatch BMI270 Zephyr driver](https://github.com/ZSWatch/ZSWatch/tree/main/app/drivers/sensor/bmi270) | Zephyr sensor driver from ZSWatch wrapping Bosch's BMI270 API to expose step counter, wrist gestures and activity on top of raw IMU data. | ZSWatch | GPL-3.0 |  |  |
 
 ## Watches
@@ -276,6 +283,80 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [UFBGA micro-board for wearables](https://doi.org/10.1016/j.ohx.2022.e00281) | Open-source UFBGA micro-board meant as the core of small wearables. | UFBGA µ-board | unknown |  |  |
 | [Vital-sign device with Nextion display](https://doi.org/10.17605/OSF.IO/XZKTP) | Research vital-signs device measuring NIBP, temperature, respiration, pulse and SpO2. | vital sign device | unknown |  |  |
 
+## Biopotential boards
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [BioAmp EXG Pill](https://github.com/upsidedownlabs/BioAmp-EXG-Pill) (quiet) | 2.5 x 1 cm analogue front end that records ECG, EMG, EOG or EEG into any microcontroller ADC. | BioAmp EXG Pill | unknown | 461 | 2024-08 |
+| [OpenBCI Cyton and Daisy](https://github.com/OpenBCI/V3_Hardware_Design_Files) (quiet) | Design files for OpenBCI's eight-channel Cyton board and the Daisy add-on for 16 channels of EEG, EMG or ECG. | OpenBCI Cyton, Daisy | CC-BY-SA-4.0 | 232 | 2023-02 |
+| [OpenBCI Ganglion](https://github.com/OpenBCI/Ganglion_Hardware_Design_Files) (quiet) | KiCad files for OpenBCI's four-channel BLE biosensing board. | OpenBCI Ganglion | CC-BY-SA-4.0 | 93 | 2023-12 |
+| [ADS1298 breakout (Feuer)](https://github.com/adamfeuer/ADS1298-breakout) (quiet) | Breakout for the TI ADS1294/6/8 eight-channel biopotential converters. | ADS1298 | CC-BY-SA-3.0 | 50 | 2019-04 |
+| [Single-lead ECG acquisition and arrhythmia classifier](https://github.com/manideep2510/ECG-acquisition-classification) (quiet) | Arduino single-lead ECG acquisition paired with a deep-learning arrhythmia classifier. | Arduino | Apache-2.0 | 44 | 2022-12 |
+| [BioAmp v1.5](https://github.com/upsidedownlabs/BioAmp-v1.5) (quiet) | Single-chip biopotential amplifier compatible with Backyard Brains Spike Recorder. | BioAmp v1.5 | CERN-OHL-S-2.0 | 43 | 2023-03 |
+| [protocentral_healthypi_5_firmware](https://github.com/Protocentral/protocentral_healthypi_5_firmware) | Arduino firmware and library for the ProtoCentral HealthyPi 5. | HealthyPi 5 | MIT | 29 | 2026-11 |
+| [Portable WiFi ECG monitor](https://github.com/reubn/ecg) (quiet) | Portable WiFi ECG monitor built on the AD8232 sensor and an ESP8266. | AD8232, ESP8266 | unknown | 28 | 2023-01 |
+| [nRF5x Biosensing Boards](https://github.com/joshbrew/nRF5x-Biosensing-Boards) | nRF52 and nRF53 biosensing board prototypes with ADS131 front ends: Eagle files, Gerbers and firmware. | ppg-raw, ecg, eeg, emg | AGPL-3.0 | 27 | 2026-10 |
+| [NRF52_Smart_ECG_PPG_example](https://github.com/AxDen-Dev/NRF52_Smart_ECG_PPG_example) (quiet) | nRF52 BLE ECG and PPG example on MAX30003. | MAX30003 | unknown | 23 | 2022-03 |
+| [SYNAPSE (Neuphony)](https://github.com/Neuphony/EXG-Synapse) (quiet) | ESP32 ExG board for EEG, ECG and EMG from Neuphony. | SYNAPSE | CERN-OHL-S-2.0 | 21 | 2024-05 |
+| [BioRec-One](https://github.com/chirpyjay/BioRec-One) | Single-channel biopotential recorder with a fully discrete analogue front end, for teaching. | BioRec-One | CERN-OHL-P-2.0 | 16 | 2026-05 |
+| [BioSignals (Grassin)](https://github.com/CGrassin/biosignals) (quiet) | Work-in-progress multi-channel 24-bit acquisition system for EMG, ECG and EEG with 3D-printed electrodes. | BioSignals | MIT | 16 | 2023-04 |
+| [AD8232 ECG acquisition board](https://github.com/GGChe/ECG-Data-Acquisition-Board-AD8232) (quiet) | Thesis project for a home-built ECG acquisition board using the AD8232 front end. | AD8232 | unknown | 14 | 2022-09 |
+| [BIO_SENSOR](https://github.com/DoctorTag/BIO_SENSOR) (quiet) | Hardware and software for a bio-sensor board that records ECG, PPG, respiration and motion. | ppg-raw, ecg, accelerometer, respiration | BSD-3-Clause | 14 | 2022-07 |
+| [s1-ecg-demo](https://github.com/siliconwitchery/s1-ecg-demo) (quiet) | Open board built on the AD8232 ECG front end for deploying and testing ECG algorithms. | AD8232 | CERN-OHL-P-2.0 | 14 | 2022-12 |
+| [ADS1298 breakout (Open Electronics Lab)](https://github.com/OpenElectronicsLab/ads1298-breakout) (quiet) | Hand-solderable ADS1298 breakout with anti-aliasing filters for ECG and EEG work. | ADS1298 | CERN-OHL-1.1 | 9 | 2014-06 |
+| [OpenEarable ExG](https://github.com/OpenEarable/open-earable-ExG) | Ear-worn biopotential add-on from the OpenEarable group: EasyEDA schematic and board files and Fusion and STL case files. | eeg, emg | unknown | 8 | 2026-11 |
+| [EEG32 board](https://github.com/rickb3n/EEG32) | Open ESP32 board with an ADS1118 converter for EEG and ECG acquisition. | ESP32, ADS1118 | MIT | 6 | 2025-03 |
+| [Spiker:Bit MakeCode extension](https://github.com/BackyardBrains/pxt-spikerbit) | MakeCode extension for a micro:bit biosignal board that records EMG, EEG and ECG. | Spiker:Bit | MIT | 6 | 2025-10 |
+| [Alcmaeon One](https://github.com/alcmaeon-labs/alcmaeon-one) | Eight-channel wireless ADS1299 board recording EEG, EMG and ECG over BLE or Wi-Fi with SD logging. | Alcmaeon One | unknown | 5 | 2026-12 |
+| [CONVEY biosignal front end](https://github.com/kennito2035/convey) | Patient-isolated eight-channel ADS1299 front end with ESP32-S3 and ICM-42688 on a 64 mm board. | CONVEY | CERN-OHL-S-2.0 | 5 | 2026-08 |
+| [SA-ECG_AD8233_Single-Arm_ECG](https://github.com/Mic-Tsai/SA-ECG_AD8233_Single-Arm_ECG) (quiet) | Single-arm ECG sensor board built on the AD8233 front end with an ESP8266. | ecg | MIT | 5 | 2020-12 |
+| [Three-point Arduino ECG](https://github.com/arhangoyal/Electrocardiogram) (quiet) | Arduino build that records a three-electrode electrocardiogram. | Arduino | unknown | 5 | 2021-05 |
+| [Cardia](https://github.com/nisamaasoglu/Cardia) | Single-lead ECG monitor on an AD8232 and Arduino, streaming heart rate to a web dashboard. | heart-rate, ecg | MIT | 3 | 2026-11 |
+| [ADS1292R ECG and respiration shield](https://certification.oshwa.org/in000001.html) | Breakout board for the ADS1292R front end that adds ECG and respiration measurement to a microcontroller. | ecg, respiration | CC-BY-SA-4.0 |  |  |
+| [BioAmp](https://certification.oshwa.org/in000019.html) | Single-chip biopotential amplifier that records EMG, ECG, EOG and EEG signals from electrodes on the body. | ecg, eeg, emg | CC-BY-SA-4.0 |  |  |
+| [Ganglion](https://certification.oshwa.org/us000081.html) | Four-channel wireless biosensing board for EEG, EMG and ECG recording. | ecg, eeg, emg | CC-BY-SA-4.0 |  |  |
+| [HealthyPi 5](https://certification.oshwa.org/in000046.html) | Open-source development board for exploring biosignals, including ECG and SpO2. | HealthyPi 5 | CC-BY-SA-4.0 |  |  |
+| [HealthyPi ECG, respiration and SpO2 HAT](https://certification.oshwa.org/in000005.html) | Raspberry Pi HAT that adds ECG, respiration and pulse oximetry measurement to a Raspberry Pi 3. | ecg, spo2, respiration | CC-BY-SA-4.0 |  |  |
+| [HealthyPi v4](https://certification.oshwa.org/in000010.html) | Open-source vital-signs board measuring ECG, heart rate, HRV, respiration, SpO2 and body temperature. | HealthyPi 4 | CC-BY-SA-4.0 |  |  |
+| [Neuphony SYNAPSE](https://certification.oshwa.org/in000049.html) | Hexagonal analog front-end chip for recording ECG, EEG, EOG and EMG biopotentials from the body. | ecg, eeg, emg | CC-BY-SA-4.0 |  |  |
+
+## ECG
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Open cardiography device](https://github.com/MilosRasic98/OpenCardiographySignalMeasuringDevice) | Research ECG and cardiography signal recorder built around AD8232 and INA826 stages. | Open cardiography device | GPL-3.0 | 389 | 2025-09 |
+| [SparkFun AD8232 heart rate monitor](https://github.com/sparkfun/AD8232_Heart_Rate_Monitor) (quiet) | Single-lead analogue ECG breakout on the AD8232, the board most hobby ECG builds start from. | AD8232 | CC-BY-SA-3.0 | 229 | 2024-11 |
+| [ProtoCentral ADS1292R shield](https://github.com/Protocentral/ADS1292rShield_Breakout) | Arduino shield and breakout for the TI ADS1292R two-channel ECG and respiration front end. | ADS1292R | CERN-OHL-P-2.0 | 63 | 2026-10 |
+| [ECG and SpO2 monitor (ADS1293/AFE4400)](https://github.com/jingjie-li/ECGMonitor) (quiet) | Student ECG and SpO2 monitor combining TI ADS1293 and AFE4400 front ends. | ADS1293, AFE4400 | MIT | 55 | 2023-06 |
+| [ProtoCentral MAX86150 ECG and PPG](https://github.com/Protocentral/protocentral_max86150_ecg_ppg) | Breakout for the MAX86150, which reads ECG and two-wavelength PPG from one chip. | MAX86150 | CERN-OHL-P-2.0 | 43 | 2025-04 |
+| [MobilECG II](https://github.com/openmeddev/MobilECG-II) (quiet) | Preliminary schematic of an open clinical-grade Holter ECG. | MobilECG II | unknown | 34 | 2014-10 |
+| [Upside Down Labs ADS1292R breakout](https://github.com/upsidedownlabs/ADS1292R-Breakout) (quiet) | Two-channel ECG plus respiration breakout around the TI ADS1292R. | ADS1292R | CERN-OHL-S-2.0 | 18 | 2021-01 |
+| [olimex-arduino-ecg-and-heart-rate-variability](https://github.com/Yleisnero/olimex-arduino-ecg-and-heart-rate-variability) (quiet) | Arduino sketch that records an ECG with an Olimex EKG shield and computes heart rate variability. | Olimex EKG-EMG shield, Arduino Uno | MIT | 15 | 2022-11 |
+| [Open Hardware Holter Monitor](https://github.com/OpenElectronicsLab/OpenHardwareHolterMonitor) (quiet) | Early-stage open ECG Holter recorder from the Open Electronics Lab. | OpenHardwareHolterMonitor | GPL-3.0 | 10 | 2021-02 |
+| [ProtoCentral ADS1293 breakout](https://github.com/Protocentral/protocentral_ads1293) | Three-channel 24-bit multi-lead ECG breakout on the TI ADS1293. | ADS1293 | CERN-OHL-P-2.0 | 10 | 2026-08 |
+| [Heart BioAmp Candy](https://github.com/upsidedownlabs/Heart-BioAmp-Candy) (quiet) | Candy-sized analogue ECG amplifier for students and researchers. | Heart BioAmp Candy | CERN-OHL-S-2.0 | 9 | 2024-11 |
+| [ProtoCentral MAX30001 breakout](https://github.com/Protocentral/protocentral_max30001) (quiet) | ECG and bioimpedance (respiration) breakout built on the MAX30001. | MAX30001 | CERN-OHL-P-2.0 | 9 | 2022-10 |
+| [ECG-Arrhythmia-Detection](https://github.com/Arindam111123/ECG-Arrhythmia-Detection) | Low-cost ESP32 and AD8232 ECG monitor with FIR and IIR filters that flags tachycardia, bradycardia and irregular R-R intervals. | ESP32, AD8232 | unknown | 3 | 2026-05 |
+| [HeartyBadge](https://github.com/Protocentral/HeartyBadge) (quiet) | DEFCON 26 badge version of HeartyPatch that records ECG and derives HRV. | HeartyBadge | GPL-3.0 | 3 | 2018-09 |
+| [ProtoCentral tinyECG MAX30001](https://github.com/Protocentral/protocentral_tinyecg_max30001) | Tiny ESP32-C3 module with MAX30001G for single-lead ECG and respiration. | MAX30001G | unknown | 3 | 2025-04 |
+| [12-lead Holter monitor](https://github.com/kumarveluru/12-Lead-Holter-Monitor) | ESP32-S3 and ADS1298 twelve-lead Holter design using ten electrodes. | 12-lead Holter | MIT | 2 | 2026-05 |
+| [AD8232 stamp board](https://github.com/nwasr/Stamp-Board-of-AD8232) | Compact KiCad 9 stamp board of the AD8232 following the datasheet's reference circuit. | AD8232 | MIT | 2 | 2025-03 |
+| [Nervous ECG](https://github.com/sensors-inl/Nervous-ECG) | ECG acquisition board with firmware from the INL sensors group. | Nervous ECG | MIT | 2 | 2025-03 |
+| [ProtoCentral ST1VAFE3BX breakout](https://github.com/Protocentral/protocentral_st1vafe3bx_hardware) | Breakout for ST's ST1VAFE3BX, a biopotential front end combined with a three-axis accelerometer. | ST1VAFE3BX | CERN-OHL-P-2.0 | 2 | 2026-06 |
+| [AD8232 mini board](https://github.com/EObianom/AD8232_Board) | Small AD8232 ECG front end in KiCad meant to drop into wearables. | AD8232 | unknown | 1 | 2026-04 |
+| [ECG teaching board](https://github.com/emptydave/ecg_teaching_board) | Educational biosignal board for teaching electrophysiology. | ecg_teaching_board | CERN-OHL-W-2.0 | 1 | 2026-03 |
+| [ProtoCentral easyECG](https://github.com/Protocentral/protocentral_easyecg_hardware) | Single-lead ECG breakout on I2C/Qwiic built from discrete INA333 stages instead of one AFE chip. | INA333 | CERN-OHL-P-2.0 | 1 | 2026-11 |
+| [ProtoCentral MAX30003 breakout](https://github.com/Protocentral/protocentral_max30003_hardware) | Single-lead ECG breakout built on the MAX30003 with on-chip R-to-R detection. | MAX30003 | CERN-OHL-P-2.0 | 1 | 2026-10 |
+| [ECG_Belt](https://github.com/Repsejs/ECG_Belt) | Firmware and GUI for an ECG chest belt. | ecg | MIT | 0 | 2026-04 |
+| [Embedded single-channel ECG AF detector](https://zenodo.org/record/4560263) | ESP32 firmware source for a stand-alone patch that detects atrial fibrillation from single-channel ECG. | MAX30003, ESP32 | BSD-2-Clause |  |  |
+| [MAX30001 ECG and bioimpedance breakout](https://certification.oshwa.org/in000038.html) | Breakout for the MAX30001 front end, giving ECG waveforms and respiration from bioimpedance. | ecg, respiration | CC-BY-SA-4.0 |  |  |
+| [MAX30003 single-lead ECG breakout](https://certification.oshwa.org/in000004.html) | Breakout for the MAX30003 single-lead ECG chip with R-R detection, aimed at wearable ECG. | ecg | CC-BY-SA-4.0 |  |  |
+| [Mobile cardiac monitor](https://certification.oshwa.org/id000013.html) | Portable heart monitor design that combines phonocardiogram and ECG to time systolic and diastolic phases. | ecg | CC-BY-SA-4.0 |  |  |
+| [Mobile cardiac monitor (PCG + ECG)](https://osf.io/yxtkj) | Heart monitor combining phonocardiogram and ECG. | mobile cardiac monitor | unknown |  |  |
+| [Non-contact ECG with active dry electrodes](https://doi.org/10.1016/j.ohx.2025.e00718) | Open low-cost ECG system that records through clothing with active dry electrodes. | non-contact ECG | unknown |  |  |
+| [SparkFun AD8232 heart rate monitor](https://certification.oshwa.org/us000986.html) | Single-lead ECG front-end board for measuring the heart's electrical activity as an analog ECG output. | heart-rate, ecg | CC-BY-SA-4.0 |  |  |
+| [uECG wearable ECG sensor](https://certification.oshwa.org/ua000002.html) | Lightweight wireless wearable ECG sensor that streams processed ECG in real time during physical activity. | ecg | CC-BY-SA-4.0 |  |  |
+
 ## Pulse oximeters
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -312,77 +393,6 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [Pulse Sensor Amped](https://certification.oshwa.org/us000075.html) | Optical heart rate sensor board for reading heartbeats in a project. | heart-rate | CC-BY-SA-4.0 |  |  |
 | [SparkFun MAX30101 and MAX32664 pulse oximeter](https://certification.oshwa.org/us000755.html) | Qwiic I2C pulse oximeter and heart rate sensor using the MAX32664 hub and MAX30101 optical module. | heart-rate, spo2 | CC-BY-SA-4.0 |  |  |
 | [uOxy](https://hackaday.io/project/171106-uoxy-open-source-pulse-oximeter) | Open-source SpO2 pulse oximeter documented on Hackaday.io. | uOxy | unknown |  |  |
-
-## ECG
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [Open cardiography device](https://github.com/MilosRasic98/OpenCardiographySignalMeasuringDevice) | Research ECG and cardiography signal recorder built around AD8232 and INA826 stages. | Open cardiography device | GPL-3.0 | 389 | 2025-09 |
-| [SparkFun AD8232 heart rate monitor](https://github.com/sparkfun/AD8232_Heart_Rate_Monitor) (quiet) | Single-lead analogue ECG breakout on the AD8232, the board most hobby ECG builds start from. | AD8232 | CC-BY-SA-3.0 | 229 | 2024-11 |
-| [ProtoCentral ADS1292R shield](https://github.com/Protocentral/ADS1292rShield_Breakout) | Arduino shield and breakout for the TI ADS1292R two-channel ECG and respiration front end. | ADS1292R | CERN-OHL-P-2.0 | 63 | 2026-10 |
-| [ECG and SpO2 monitor (ADS1293/AFE4400)](https://github.com/jingjie-li/ECGMonitor) (quiet) | Student ECG and SpO2 monitor combining TI ADS1293 and AFE4400 front ends. | ADS1293, AFE4400 | MIT | 55 | 2023-06 |
-| [ProtoCentral MAX86150 ECG and PPG](https://github.com/Protocentral/protocentral_max86150_ecg_ppg) | Breakout for the MAX86150, which reads ECG and two-wavelength PPG from one chip. | MAX86150 | CERN-OHL-P-2.0 | 43 | 2025-04 |
-| [MobilECG II](https://github.com/openmeddev/MobilECG-II) (quiet) | Preliminary schematic of an open clinical-grade Holter ECG. | MobilECG II | unknown | 34 | 2014-10 |
-| [Upside Down Labs ADS1292R breakout](https://github.com/upsidedownlabs/ADS1292R-Breakout) (quiet) | Two-channel ECG plus respiration breakout around the TI ADS1292R. | ADS1292R | CERN-OHL-S-2.0 | 18 | 2021-01 |
-| [olimex-arduino-ecg-and-heart-rate-variability](https://github.com/Yleisnero/olimex-arduino-ecg-and-heart-rate-variability) (quiet) | Arduino sketch that records an ECG with an Olimex EKG shield and computes heart rate variability. | Olimex EKG-EMG shield, Arduino Uno | MIT | 15 | 2022-11 |
-| [Open Hardware Holter Monitor](https://github.com/OpenElectronicsLab/OpenHardwareHolterMonitor) (quiet) | Early-stage open ECG Holter recorder from the Open Electronics Lab. | OpenHardwareHolterMonitor | GPL-3.0 | 10 | 2021-02 |
-| [ProtoCentral ADS1293 breakout](https://github.com/Protocentral/protocentral_ads1293) | Three-channel 24-bit multi-lead ECG breakout on the TI ADS1293. | ADS1293 | CERN-OHL-P-2.0 | 10 | 2026-08 |
-| [Heart BioAmp Candy](https://github.com/upsidedownlabs/Heart-BioAmp-Candy) (quiet) | Candy-sized analogue ECG amplifier for students and researchers. | Heart BioAmp Candy | CERN-OHL-S-2.0 | 9 | 2024-11 |
-| [ProtoCentral MAX30001 breakout](https://github.com/Protocentral/protocentral_max30001) (quiet) | ECG and bioimpedance (respiration) breakout built on the MAX30001. | MAX30001 | CERN-OHL-P-2.0 | 9 | 2022-10 |
-| [ECG-Arrhythmia-Detection](https://github.com/Arindam111123/ECG-Arrhythmia-Detection) | Low-cost ESP32 and AD8232 ECG monitor with FIR and IIR filters that flags tachycardia, bradycardia and irregular R-R intervals. | ESP32, AD8232 | unknown | 3 | 2026-05 |
-| [HeartyBadge](https://github.com/Protocentral/HeartyBadge) (quiet) | DEFCON 26 badge version of HeartyPatch that records ECG and derives HRV. | HeartyBadge | GPL-3.0 | 3 | 2018-09 |
-| [ProtoCentral tinyECG MAX30001](https://github.com/Protocentral/protocentral_tinyecg_max30001) | Tiny ESP32-C3 module with MAX30001G for single-lead ECG and respiration. | MAX30001G | unknown | 3 | 2025-04 |
-| [12-lead Holter monitor](https://github.com/kumarveluru/12-Lead-Holter-Monitor) | ESP32-S3 and ADS1298 twelve-lead Holter design using ten electrodes. | 12-lead Holter | MIT | 2 | 2026-05 |
-| [AD8232 stamp board](https://github.com/nwasr/Stamp-Board-of-AD8232) | Compact KiCad 9 stamp board of the AD8232 following the datasheet's reference circuit. | AD8232 | MIT | 2 | 2025-03 |
-| [Nervous ECG](https://github.com/sensors-inl/Nervous-ECG) | ECG acquisition board with firmware from the INL sensors group. | Nervous ECG | MIT | 2 | 2025-03 |
-| [ProtoCentral ST1VAFE3BX breakout](https://github.com/Protocentral/protocentral_st1vafe3bx_hardware) | Breakout for ST's ST1VAFE3BX, a biopotential front end combined with a three-axis accelerometer. | ST1VAFE3BX | CERN-OHL-P-2.0 | 2 | 2026-06 |
-| [AD8232 mini board](https://github.com/EObianom/AD8232_Board) | Small AD8232 ECG front end in KiCad meant to drop into wearables. | AD8232 | unknown | 1 | 2026-04 |
-| [ECG teaching board](https://github.com/emptydave/ecg_teaching_board) | Educational biosignal board for teaching electrophysiology. | ecg_teaching_board | CERN-OHL-W-2.0 | 1 | 2026-03 |
-| [ProtoCentral easyECG](https://github.com/Protocentral/protocentral_easyecg_hardware) | Single-lead ECG breakout on I2C/Qwiic built from discrete INA333 stages instead of one AFE chip. | INA333 | CERN-OHL-P-2.0 | 1 | 2026-11 |
-| [ProtoCentral MAX30003 breakout](https://github.com/Protocentral/protocentral_max30003_hardware) | Single-lead ECG breakout built on the MAX30003 with on-chip R-to-R detection. | MAX30003 | CERN-OHL-P-2.0 | 1 | 2026-10 |
-| [Embedded single-channel ECG AF detector](https://zenodo.org/record/4560263) | ESP32 firmware source for a stand-alone patch that detects atrial fibrillation from single-channel ECG. | MAX30003, ESP32 | BSD-2-Clause |  |  |
-| [MAX30001 ECG and bioimpedance breakout](https://certification.oshwa.org/in000038.html) | Breakout for the MAX30001 front end, giving ECG waveforms and respiration from bioimpedance. | ecg, respiration | CC-BY-SA-4.0 |  |  |
-| [MAX30003 single-lead ECG breakout](https://certification.oshwa.org/in000004.html) | Breakout for the MAX30003 single-lead ECG chip with R-R detection, aimed at wearable ECG. | ecg | CC-BY-SA-4.0 |  |  |
-| [Mobile cardiac monitor](https://certification.oshwa.org/id000013.html) | Portable heart monitor design that combines phonocardiogram and ECG to time systolic and diastolic phases. | ecg | CC-BY-SA-4.0 |  |  |
-| [Mobile cardiac monitor (PCG + ECG)](https://osf.io/yxtkj) | Heart monitor combining phonocardiogram and ECG. | mobile cardiac monitor | unknown |  |  |
-| [Non-contact ECG with active dry electrodes](https://doi.org/10.1016/j.ohx.2025.e00718) | Open low-cost ECG system that records through clothing with active dry electrodes. | non-contact ECG | unknown |  |  |
-| [SparkFun AD8232 heart rate monitor](https://certification.oshwa.org/us000986.html) | Single-lead ECG front-end board for measuring the heart's electrical activity as an analog ECG output. | heart-rate, ecg | CC-BY-SA-4.0 |  |  |
-| [uECG wearable ECG sensor](https://certification.oshwa.org/ua000002.html) | Lightweight wireless wearable ECG sensor that streams processed ECG in real time during physical activity. | ecg | CC-BY-SA-4.0 |  |  |
-
-## Biopotential boards
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [BioAmp EXG Pill](https://github.com/upsidedownlabs/BioAmp-EXG-Pill) (quiet) | 2.5 x 1 cm analogue front end that records ECG, EMG, EOG or EEG into any microcontroller ADC. | BioAmp EXG Pill | unknown | 461 | 2024-08 |
-| [OpenBCI Cyton and Daisy](https://github.com/OpenBCI/V3_Hardware_Design_Files) (quiet) | Design files for OpenBCI's eight-channel Cyton board and the Daisy add-on for 16 channels of EEG, EMG or ECG. | OpenBCI Cyton, Daisy | CC-BY-SA-4.0 | 232 | 2023-02 |
-| [OpenBCI Ganglion](https://github.com/OpenBCI/Ganglion_Hardware_Design_Files) (quiet) | KiCad files for OpenBCI's four-channel BLE biosensing board. | OpenBCI Ganglion | CC-BY-SA-4.0 | 93 | 2023-12 |
-| [ADS1298 breakout (Feuer)](https://github.com/adamfeuer/ADS1298-breakout) (quiet) | Breakout for the TI ADS1294/6/8 eight-channel biopotential converters. | ADS1298 | CC-BY-SA-3.0 | 50 | 2019-04 |
-| [Single-lead ECG acquisition and arrhythmia classifier](https://github.com/manideep2510/ECG-acquisition-classification) (quiet) | Arduino single-lead ECG acquisition paired with a deep-learning arrhythmia classifier. | Arduino | Apache-2.0 | 44 | 2022-12 |
-| [BioAmp v1.5](https://github.com/upsidedownlabs/BioAmp-v1.5) (quiet) | Single-chip biopotential amplifier compatible with Backyard Brains Spike Recorder. | BioAmp v1.5 | CERN-OHL-S-2.0 | 43 | 2023-03 |
-| [protocentral_healthypi_5_firmware](https://github.com/Protocentral/protocentral_healthypi_5_firmware) | Arduino firmware and library for the ProtoCentral HealthyPi 5. | HealthyPi 5 | MIT | 29 | 2026-11 |
-| [Portable WiFi ECG monitor](https://github.com/reubn/ecg) (quiet) | Portable WiFi ECG monitor built on the AD8232 sensor and an ESP8266. | AD8232, ESP8266 | unknown | 28 | 2023-01 |
-| [NRF52_Smart_ECG_PPG_example](https://github.com/AxDen-Dev/NRF52_Smart_ECG_PPG_example) (quiet) | nRF52 BLE ECG and PPG example on MAX30003. | MAX30003 | unknown | 23 | 2022-03 |
-| [SYNAPSE (Neuphony)](https://github.com/Neuphony/EXG-Synapse) (quiet) | ESP32 ExG board for EEG, ECG and EMG from Neuphony. | SYNAPSE | CERN-OHL-S-2.0 | 21 | 2024-05 |
-| [BioRec-One](https://github.com/chirpyjay/BioRec-One) | Single-channel biopotential recorder with a fully discrete analogue front end, for teaching. | BioRec-One | CERN-OHL-P-2.0 | 16 | 2026-05 |
-| [BioSignals (Grassin)](https://github.com/CGrassin/biosignals) (quiet) | Work-in-progress multi-channel 24-bit acquisition system for EMG, ECG and EEG with 3D-printed electrodes. | BioSignals | MIT | 16 | 2023-04 |
-| [AD8232 ECG acquisition board](https://github.com/GGChe/ECG-Data-Acquisition-Board-AD8232) (quiet) | Thesis project for a home-built ECG acquisition board using the AD8232 front end. | AD8232 | unknown | 14 | 2022-09 |
-| [BIO_SENSOR](https://github.com/DoctorTag/BIO_SENSOR) (quiet) | Hardware and software for a bio-sensor board that records ECG, PPG, respiration and motion. | ppg-raw, ecg, accelerometer, respiration | BSD-3-Clause | 14 | 2022-07 |
-| [s1-ecg-demo](https://github.com/siliconwitchery/s1-ecg-demo) (quiet) | Open board built on the AD8232 ECG front end for deploying and testing ECG algorithms. | AD8232 | CERN-OHL-P-2.0 | 14 | 2022-12 |
-| [ADS1298 breakout (Open Electronics Lab)](https://github.com/OpenElectronicsLab/ads1298-breakout) (quiet) | Hand-solderable ADS1298 breakout with anti-aliasing filters for ECG and EEG work. | ADS1298 | CERN-OHL-1.1 | 9 | 2014-06 |
-| [EEG32 board](https://github.com/rickb3n/EEG32) | Open ESP32 board with an ADS1118 converter for EEG and ECG acquisition. | ESP32, ADS1118 | MIT | 6 | 2025-03 |
-| [Spiker:Bit MakeCode extension](https://github.com/BackyardBrains/pxt-spikerbit) | MakeCode extension for a micro:bit biosignal board that records EMG, EEG and ECG. | Spiker:Bit | MIT | 6 | 2025-10 |
-| [Alcmaeon One](https://github.com/alcmaeon-labs/alcmaeon-one) | Eight-channel wireless ADS1299 board recording EEG, EMG and ECG over BLE or Wi-Fi with SD logging. | Alcmaeon One | unknown | 5 | 2026-12 |
-| [CONVEY biosignal front end](https://github.com/kennito2035/convey) | Patient-isolated eight-channel ADS1299 front end with ESP32-S3 and ICM-42688 on a 64 mm board. | CONVEY | CERN-OHL-S-2.0 | 5 | 2026-08 |
-| [SA-ECG_AD8233_Single-Arm_ECG](https://github.com/Mic-Tsai/SA-ECG_AD8233_Single-Arm_ECG) (quiet) | Single-arm ECG sensor board built on the AD8233 front end with an ESP8266. | ecg | MIT | 5 | 2020-12 |
-| [Three-point Arduino ECG](https://github.com/arhangoyal/Electrocardiogram) (quiet) | Arduino build that records a three-electrode electrocardiogram. | Arduino | unknown | 5 | 2021-05 |
-| [Cardia](https://github.com/nisamaasoglu/Cardia) | Single-lead ECG monitor on an AD8232 and Arduino, streaming heart rate to a web dashboard. | heart-rate, ecg | MIT | 3 | 2026-11 |
-| [ADS1292R ECG and respiration shield](https://certification.oshwa.org/in000001.html) | Breakout board for the ADS1292R front end that adds ECG and respiration measurement to a microcontroller. | ecg, respiration | CC-BY-SA-4.0 |  |  |
-| [BioAmp](https://certification.oshwa.org/in000019.html) | Single-chip biopotential amplifier that records EMG, ECG, EOG and EEG signals from electrodes on the body. | ecg, eeg, emg | CC-BY-SA-4.0 |  |  |
-| [Ganglion](https://certification.oshwa.org/us000081.html) | Four-channel wireless biosensing board for EEG, EMG and ECG recording. | ecg, eeg, emg | CC-BY-SA-4.0 |  |  |
-| [HealthyPi 5](https://certification.oshwa.org/in000046.html) | Open-source development board for exploring biosignals, including ECG and SpO2. | HealthyPi 5 | CC-BY-SA-4.0 |  |  |
-| [HealthyPi ECG, respiration and SpO2 HAT](https://certification.oshwa.org/in000005.html) | Raspberry Pi HAT that adds ECG, respiration and pulse oximetry measurement to a Raspberry Pi 3. | ecg, spo2, respiration | CC-BY-SA-4.0 |  |  |
-| [HealthyPi v4](https://certification.oshwa.org/in000010.html) | Open-source vital-signs board measuring ECG, heart rate, HRV, respiration, SpO2 and body temperature. | HealthyPi 4 | CC-BY-SA-4.0 |  |  |
-| [Neuphony SYNAPSE](https://certification.oshwa.org/in000049.html) | Hexagonal analog front-end chip for recording ECG, EEG, EOG and EMG biopotentials from the body. | ecg, eeg, emg | CC-BY-SA-4.0 |  |  |
 
 ## EMG
 
@@ -442,6 +452,28 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [Thumb acceleration setup](https://zenodo.org/records/10014129) | Compact device measuring thumb acceleration for studies of neuronal plasticity. | thumb accelerometer | CERN-OHL-W-2.0 |  |  |
 | [Tremor wearable](https://doi.org/10.1016/j.ohx.2026.e00823) | Low-cost wearable that records tremor-like motion. | tremor wearable | unknown |  |  |
 
+## Rings
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Open Ring (BLE controller)](https://github.com/stawiski/open-ring) | Open hardware and firmware BLE ring for controlling devices, meant as a reference for ring design. | Open Ring | unknown | 247 | 2025-07 |
+| [rring](https://github.com/state-of-the-art/rring) (quiet) | DA14531 smart ring with ICM-20948 IMU, vibration alerts and a tiny LED display. | rring | unknown | 98 | 2023-08 |
+| [τ-Ring app (OpenRing)](https://github.com/thuhci/OpenRing) | Android app from the UbiComp 2025 τ-Ring work for collecting PPG, IMU and temperature from a smart ring. | τ-Ring, OpenRing | MIT | 67 | 2025-11 |
+| [SensWear](https://github.com/Sens-Wear/hardware) | Open smart ring platform with PPG and temperature modules: Altium sources, manufacturing outputs, ring enclosures in twelve sizes and firmware. | SensWear | MIT | 61 | 2026-12 |
+| [OmniRing](https://github.com/hzhou3/omniring) | Code and data from the IoTDI 2023 paper on an open smart ring platform for finger motion and health sensing. | OmniRing | unknown | 50 | 2025-01 |
+| [Intring](https://github.com/weierruisi/Intring) | Open ESP32-C3 interactive smart ring with trackball and air mouse. | accelerometer | Apache-2.0 | 25 | 2026-07 |
+| [SenseRing](https://github.com/Sense-Ring/Sense-Ring-1.0) | Finger-worn nRF52832 research ring with MAX30102 PPG and BMA530 accelerometer, with firmware, app and power measurements. | SenseRing | GPL-3.0 | 21 | 2026-09 |
+| [Open smart ring (AFE4404)](https://github.com/josearruticuanda/smart-ring) | Flex-PCB ring with TI AFE4404 three-wavelength PPG, ICM-42670 IMU for motion cancellation and TMP117 temperature. | smart-ring | MIT | 3 | 2026-09 |
+| [Open-source wearable stack](https://github.com/RoniSeppala/open-source-wearable-stack) | Open ecosystem for modular smart wearables, with a BLE smart-ring focus and an emphasis on transportability and UX. |  | unknown | 3 | 2026-09 |
+| [Swipe smart ring](https://github.com/Curtisflo/swipe-smart-ring) | nRF52832 ring main board with LSM6DSV16X IMU gestures and capacitive touch. | Swipe ring | MIT | 1 | 2026-08 |
+| [NadiSense](https://github.com/yeswantsakthi-hub/NadiSense) | Smart ring for overnight pulse screening: KiCad schematic and board, Gerbers, CAD, BOM and app. | heart-rate, ppg-raw | unknown | 0 | 2026-11 |
+| [nRF52832 smart ring schematic](https://github.com/SpeedUp-Tech/nrf52832-smart-ring-kicad-schematic) | Editable KiCad schematic for an nRF52832 ring with MAX30101 PPG and LIS2DW12, generated by a design tool. | smart ring schematic | unknown | 0 | 2026-09 |
+| [PulseFit Ring](https://github.com/hoilett/PulseFit-Ring) (quiet) | 2016 Eagle schematic and board for a ring with an optical pulse sensor. | heart-rate | unknown | 0 | 2016-08 |
+| [senswear-kicad](https://github.com/HeyPCB/senswear-kicad) | KiCad 10 conversion of the SensWear ring's Altium design. | SensWear | MIT | 0 | 2026-12 |
+| [smart-ring-hw](https://github.com/opsec-bot/smart-ring-hw) | Smart ring hardware: KiCad schematic and parametric CAD. |  | unknown | 0 | 2026-11 |
+| [smart-ring-project](https://github.com/Vipin1113/smart-ring-project) | Compact Bluetooth ring board for health monitoring and gestures: KiCad files and Gerbers. |  | MIT | 0 | 2026-05 |
+| [KuoQuo Pivot](https://gitlab.com/kuoquotech/kuoquo-pivot) | Open smart ring platform with PCB designs, firmware and docs for prototyping low-power ring wearables. |  | unknown |  |  |
+
 ## EEG
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -460,49 +492,52 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [OpenBCI Daisy Module](https://certification.oshwa.org/us000079.html) | Expansion card that adds eight biosensing input channels to the Cyton EEG board. | eeg | CC-BY-SA-4.0 |  |  |
 | [OpenBCI Dongle](https://certification.oshwa.org/us000080.html) | USB radio dongle that links an OpenBCI Cyton EEG board to computers and tablets. | eeg | CC-BY-SA-4.0 |  |  |
 
-## Rings
+## Bioimpedance
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
-| [Open Ring (BLE controller)](https://github.com/stawiski/open-ring) | Open hardware and firmware BLE ring for controlling devices, meant as a reference for ring design. | Open Ring | unknown | 247 | 2025-07 |
-| [rring](https://github.com/state-of-the-art/rring) (quiet) | DA14531 smart ring with ICM-20948 IMU, vibration alerts and a tiny LED display. | rring | unknown | 98 | 2023-08 |
-| [τ-Ring app (OpenRing)](https://github.com/thuhci/OpenRing) | Android app from the UbiComp 2025 τ-Ring work for collecting PPG, IMU and temperature from a smart ring. | τ-Ring, OpenRing | MIT | 67 | 2025-11 |
-| [OmniRing](https://github.com/hzhou3/omniring) | Code and data from the IoTDI 2023 paper on an open smart ring platform for finger motion and health sensing. | OmniRing | unknown | 50 | 2025-01 |
-| [Intring](https://github.com/weierruisi/Intring) | Open ESP32-C3 interactive smart ring with trackball and air mouse. | accelerometer | Apache-2.0 | 25 | 2026-07 |
-| [SenseRing](https://github.com/Sense-Ring/Sense-Ring-1.0) | Finger-worn nRF52832 research ring with MAX30102 PPG and BMA530 accelerometer, with firmware, app and power measurements. | SenseRing | GPL-3.0 | 21 | 2026-09 |
-| [Open smart ring (AFE4404)](https://github.com/josearruticuanda/smart-ring) | Flex-PCB ring with TI AFE4404 three-wavelength PPG, ICM-42670 IMU for motion cancellation and TMP117 temperature. | smart-ring | MIT | 3 | 2026-09 |
-| [Open-source wearable stack](https://github.com/RoniSeppala/open-source-wearable-stack) | Open ecosystem for modular smart wearables, with a BLE smart-ring focus and an emphasis on transportability and UX. |  | unknown | 3 | 2026-09 |
-| [Swipe smart ring](https://github.com/Curtisflo/swipe-smart-ring) | nRF52832 ring main board with LSM6DSV16X IMU gestures and capacitive touch. | Swipe ring | MIT | 1 | 2026-08 |
-| [nRF52832 smart ring schematic](https://github.com/SpeedUp-Tech/nrf52832-smart-ring-kicad-schematic) | Editable KiCad schematic for an nRF52832 ring with MAX30101 PPG and LIS2DW12, generated by a design tool. | smart ring schematic | unknown | 0 | 2026-09 |
-| [KuoQuo Pivot](https://gitlab.com/kuoquotech/kuoquo-pivot) | Open smart ring platform with PCB designs, firmware and docs for prototyping low-power ring wearables. |  | unknown |  |  |
+| [AD5933-arduino-bioimpedance](https://github.com/dyarleniber/AD5933-arduino-bioimpedance) (quiet) | Arduino code for an AD5933 bioimpedance analyser that computes fat mass, fat-free mass and body water and sends them over Bluetooth. | weight | GPL-3.0 | 44 | 2020-05 |
+| [Myohm](https://github.com/santifs/myohm) | nRF5340 and AD5941 bioimpedance platform for research and teaching with firmware, browser lab and apps. | Myohm | CERN-OHL-S-2.0 | 43 | 2026-12 |
+| [Biocoin](https://github.com/ProfDrewHall/Biocoin) | Modular wearable electrochemical sensing platform for sweat and other biofluids on nRF52840 and AD5940. | Biocoin | unknown | 41 | 2026-04 |
+| [Portable impedance tomography](https://github.com/ashtonchase/portable_impedance_tomography) (quiet) | University AD5933 portable impedance-tomography system. | AD5933 | MIT | 11 | 2017-12 |
+| [BioScan AD5941 module](https://github.com/SecArt1/BioScan-AD5941-Two-Layer-PCB-Module) | Two-layer bioimpedance front-end board based on the AD5941. | AD5941 | unknown | 8 | 2025-06 |
+| [BioimpedanceScale_OF2](https://github.com/rjrobsonjunior/BioimpedanceScale_OF2) | Student bioimpedance scale: KiCad board, firmware and app. | weight | unknown | 2 | 2025-02 |
+| [body-comp-scale](https://github.com/TroggoMan/body-comp-scale) | Firmware and analysis code for a DIY 8-electrode body-composition scale (ESP32-C3, AD5933, HX711 load cells). | weight | MIT | 0 | 2026-08 |
+| [Body-Composition (ESP-IDF)](https://github.com/MoShamy/Body-Composition) | ESP-IDF firmware and app for a body-composition scale; the bioimpedance part is described as in progress. | weight | MIT | 0 | 2026-05 |
+| [2D bioimpedance estimator](https://doi.org/10.17632/27m65n9mk7.1) | Low-cost portable device that maps bioimpedance in two dimensions with an AD5933. | AD5933 | CC-BY-4.0 |  |  |
+| [32-channel AFE4300 EIT](https://doi.org/10.17632/zgdjg5b3cs.1) | Portable 32-channel electrical impedance tomography system with four electrode rings on AFE4300. | AFE4300 | CC-BY-4.0 |  |  |
+| [We-VoltamoStat](https://doi.org/10.17632/266vrryspz.3) | Wearable potentiostat for voltammetry with a smartphone app, for sweat and biofluid sensing. | We-VoltamoStat | CC-BY-4.0 |  |  |
+| [Wearable EIT device](https://doi.org/10.17632/xn4pj3rt7b.1) | Wearable open-source electrical impedance tomography device. | wearable EIT | unknown |  |  |
 
 ## Bands and straps
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [OpenHRStrap](https://github.com/MilosRasic98/OpenHRStrap) | DIY ESP32 chest strap using an AD8232 module and Pan-Tompkins R-peak detection, tested against a watch on a 5K run. | OpenHRStrap | MIT | 68 | 2025-11 |
-| [SensWear](https://github.com/Sens-Wear/hardware) | Modular wearable sensing platform with Altium sources, libraries and manufacturing outputs. | SensWear | MIT | 61 | 2026-12 |
 | [OpenHAK](https://github.com/OpenHAK/OpenHAK_Hardware) (quiet) | Open fitness wristband with MAX30101 PPG, BMI160 IMU and a Simblee BLE module, aimed at self-tracking researchers. | OpenHAK | unknown | 56 | 2020-09 |
 | [medical_bracelet](https://github.com/alksarioglou/medical_bracelet) | Portable bracelet design that sends heart-rate and ECG readings wirelessly to a web page and a phone app. | heart-rate, ecg | GPL-3.0 | 5 | 2026-04 |
 | [CardioGuard-Band](https://github.com/khairesachin101-Rock/CardioGuard-Band) | Open wearable band design with SpO2 and heart-rate sensing and an AI cardiac risk score. | heart-rate, spo2 | unknown | 3 | 2026-04 |
 | [ABBY biometric band](https://github.com/aleciabelle6/ABBY-Biometric-Wearable-Band) | Student-designed wrist band combining EDA with BH1792GLC heart-rate and SpO2 sensing and a BMA400 accelerometer. | ABBY | unknown | 2 | 2025-08 |
+| [Fitness_Band](https://github.com/JoeNeglia/Fitness_Band) | DIY wrist tracker from modules (XIAO nRF52840, MAX30102, LSM6DS3) that streams over Bluetooth, with model code. | heart-rate, ppg-raw, accelerometer | MIT | 1 | 2026-11 |
+| [Movuino Open Health Band](https://github.com/movuino/OpenHealthBand) (quiet) | Screenless nRF52840 wrist band with a MAX86141 PPG shield and 9-axis IMU: Eagle schematics and boards, GATT document. | ppg-raw, accelerometer, gyroscope | MIT | 1 | 2022-05 |
 | [PUFA bracelet](https://github.com/sergio-isidoro/PUFA) | Heart-rate bracelet with accelerometer, published as a KiCad project. | PUFA | unknown | 1 | 2025-08 |
 | [Spitalul virtual band and watch](https://github.com/stancupatrick1/spitalul-virtual) | ESP32-C3 band and smartwatch with MAX30102, TMP117 and LIS3DH for remote vital-sign monitoring with a web dashboard. | spitalul-virtual | MIT | 1 | 2026-12 |
 | [Open Source Fitness Band (Hackaday)](https://hackaday.io/project/5448-open-source-fitness-band) | Hobby smartwatch-cum-fitness band with heart-rate monitoring, documented as build logs. | Open Source Fitness Band | unknown |  |  |
 | [ProtoCentral Move Ultralight](https://protocentral.com/move-ultralight) | Planned screenless open wrist band with AS7058 PPG, STM32U595 and nRF54L15 running Zephyr. | Move Ultralight | unknown |  |  |
 
-## Bioimpedance
+## Blood pressure
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
-| [Myohm](https://github.com/santifs/myohm) | nRF5340 and AD5941 bioimpedance platform for research and teaching with firmware, browser lab and apps. | Myohm | CERN-OHL-S-2.0 | 43 | 2026-12 |
-| [Biocoin](https://github.com/ProfDrewHall/Biocoin) | Modular wearable electrochemical sensing platform for sweat and other biofluids on nRF52840 and AD5940. | Biocoin | unknown | 41 | 2026-04 |
-| [Portable impedance tomography](https://github.com/ashtonchase/portable_impedance_tomography) (quiet) | University AD5933 portable impedance-tomography system. | AD5933 | MIT | 11 | 2017-12 |
-| [BioScan AD5941 module](https://github.com/SecArt1/BioScan-AD5941-Two-Layer-PCB-Module) | Two-layer bioimpedance front-end board based on the AD5941. | AD5941 | unknown | 8 | 2025-06 |
-| [2D bioimpedance estimator](https://doi.org/10.17632/27m65n9mk7.1) | Low-cost portable device that maps bioimpedance in two dimensions with an AD5933. | AD5933 | CC-BY-4.0 |  |  |
-| [32-channel AFE4300 EIT](https://doi.org/10.17632/zgdjg5b3cs.1) | Portable 32-channel electrical impedance tomography system with four electrode rings on AFE4300. | AFE4300 | CC-BY-4.0 |  |  |
-| [We-VoltamoStat](https://doi.org/10.17632/266vrryspz.3) | Wearable potentiostat for voltammetry with a smartphone app, for sweat and biofluid sensing. | We-VoltamoStat | CC-BY-4.0 |  |  |
-| [Wearable EIT device](https://doi.org/10.17632/xn4pj3rt7b.1) | Wearable open-source electrical impedance tomography device. | wearable EIT | unknown |  |  |
+| [Cuffless BP research platform (PAT)](https://github.com/GCY/Continuous-Non-Invasive-Blood-Pressure-Research-Platform---ECG-and-PPG-Pulse-Arrival-Time-Based-) (quiet) | STM32 research platform that estimates blood pressure from ECG-to-PPG pulse arrival time. | cNIBP platform | MIT | 74 | 2020-07 |
+| [Bloody_pressure_monitor](https://github.com/JamesQFreeman/Bloody_pressure_monitor) | ESP32 cuff blood-pressure monitor with pump, two valves, ADS1115 and an LM324 filter stage: Arduino code and a Multisim circuit. | blood-pressure | unknown | 73 | 2025-09 |
+| [Oscillometric BP and AF research platform](https://github.com/GCY/Atrial-Fibrillation-Detection-Blood-Pressure-Monitor-Oscillometric-Method-) | Cuff blood-pressure monitor research platform with SBP/DBP estimation, AF detection, calibration and GUI. | oscillometric BP monitor | MIT | 61 | 2024-12 |
+| [SLIIT-FYP-BloodPressure](https://github.com/Nirosshh/SLIIT-FYP-BloodPressure) | Ambulatory blood-pressure monitor built on an ESP32-S3 with PPG and ECG sensors and BLE. | ESP32-S3, MAX30102, AD8232 | unknown | 4 | 2026-03 |
+| [SLIIT-FYP-BloodPressure](https://github.com/costasyncretistic62/SLIIT-FYP-BloodPressure) | Firmware and hardware design for an ambulatory wearable that estimates blood pressure and heart rate from ECG and PPG over BLE. | heart-rate, ecg, blood-pressure | unknown | 3 | 2026-10 |
+| [Cuffless blood pressure (AD8232 + Si1143)](https://github.com/m-iasiello/Cuffless-Blood-Pressure) (quiet) | Student cuffless BP monitor combining an AD8232 ECG front end with a Si1143 pulse sensor. | cuffless BP | unknown | 2 | 2018-05 |
+| [mmMercury](https://github.com/wyolum/mmM) | Open automatic cuff blood-pressure monitor for citizen science: KiCad board, case, pump mount, Arduino firmware and Python tools. | blood-pressure | CERN-OHL-1.2 | 2 | 2026-06 |
+| [IM-PULSE cuffless BP](https://github.com/krunalvaghela1262-eng/IMPULSE-CUFFLESS-BP) | Battery-powered device estimating blood pressure without a cuff from ECG and PPG timing. | IM-PULSE | unknown | 1 | 2026-11 |
+| [Semi-automatic BP monitor](https://doi.org/10.1016/j.ohx.2026.e00843) | Low-cost semi-automatic blood-pressure monitor described end to end. | semi-automatic BP monitor | unknown |  |  |
 
 ## Patches and pods
 
@@ -529,18 +564,6 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [RespiCo breathing coach](https://osf.io/u2gfc) | Flexible stand-alone electronic coach that senses breathing and guides respiratory exercises. | RespiCo | unknown |  |  |
 | [Respiratory flow and belt device](https://data.mendeley.com/datasets/wfw7nyctcy/1) | Venturi flow sensor plus thoracic and abdominal circumference belts for recording breathing alongside a ventilator. | respiratory belts | CC-BY-4.0 |  |  |
 | [Three-electrode sleep monitor](https://doi.org/10.17605/OSF.IO/RJCHP) | Low-cost portable open-hardware device recording sleep from three electrodes. | 3-electrode sleep monitor | unknown |  |  |
-
-## Blood pressure
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [Cuffless BP research platform (PAT)](https://github.com/GCY/Continuous-Non-Invasive-Blood-Pressure-Research-Platform---ECG-and-PPG-Pulse-Arrival-Time-Based-) (quiet) | STM32 research platform that estimates blood pressure from ECG-to-PPG pulse arrival time. | cNIBP platform | MIT | 74 | 2020-07 |
-| [Oscillometric BP and AF research platform](https://github.com/GCY/Atrial-Fibrillation-Detection-Blood-Pressure-Monitor-Oscillometric-Method-) | Cuff blood-pressure monitor research platform with SBP/DBP estimation, AF detection, calibration and GUI. | oscillometric BP monitor | MIT | 61 | 2024-12 |
-| [SLIIT-FYP-BloodPressure](https://github.com/Nirosshh/SLIIT-FYP-BloodPressure) | Ambulatory blood-pressure monitor built on an ESP32-S3 with PPG and ECG sensors and BLE. | ESP32-S3, MAX30102, AD8232 | unknown | 4 | 2026-03 |
-| [SLIIT-FYP-BloodPressure](https://github.com/costasyncretistic62/SLIIT-FYP-BloodPressure) | Firmware and hardware design for an ambulatory wearable that estimates blood pressure and heart rate from ECG and PPG over BLE. | heart-rate, ecg, blood-pressure | unknown | 3 | 2026-10 |
-| [Cuffless blood pressure (AD8232 + Si1143)](https://github.com/m-iasiello/Cuffless-Blood-Pressure) (quiet) | Student cuffless BP monitor combining an AD8232 ECG front end with a Si1143 pulse sensor. | cuffless BP | unknown | 2 | 2018-05 |
-| [IM-PULSE cuffless BP](https://github.com/krunalvaghela1262-eng/IMPULSE-CUFFLESS-BP) | Battery-powered device estimating blood pressure without a cuff from ECG and PPG timing. | IM-PULSE | unknown | 1 | 2026-11 |
-| [Semi-automatic BP monitor](https://doi.org/10.1016/j.ohx.2026.e00843) | Low-cost semi-automatic blood-pressure monitor described end to end. | semi-automatic BP monitor | unknown |  |  |
 
 ## Temperature
 
@@ -573,6 +596,14 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [Libre-to-CGM converter](https://doi.org/10.17605/OSF.IO/4SGKC) | Real-time converter that turns intermittently scanned glucose sensors into continuous readings. | FreeStyle Libre | CC-BY-SA-4.0 |  |  |
 | [OpenAmp-BLE](https://doi.org/10.1016/j.ohx.2026.e00861) | Low-cost wireless amperometric readout for three-electrode sensors such as enzymatic glucose strips. | OpenAmp-BLE | unknown |  |  |
 
+## Stethoscopes
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Glia stethoscope](https://github.com/GliaX/Stethoscope) | 3D-printed acoustic stethoscope costing a few dollars to make, with OpenSCAD sources, print files and a build manual. | audio | TAPR-OHL-1.0 | 1k | 2026-04 |
+| [Digital stethoscope (HS Flensburg)](https://github.com/hs-flensburg-konstruktion/digital-stethoscope-) | 3D-printable ESP32-S3 digital stethoscope for recording heart and lung sounds, aimed at local manufacture. | Stethogram | GPL-3.0 | 3 | 2026-09 |
+| [Fioscope](https://github.com/Fioscopeco/Fioscope_3d_print_v1) (quiet) | Affordable 3D-printed digital stethoscope that records through a smartphone. | Fioscope | Apache-2.0 | 2 | 2021-02 |
+
 ## Test equipment
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -587,13 +618,6 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | --- | --- | --- | --- | ---: | --- |
 | [FlexModule](https://github.com/FyberLabs/FlexModule) (quiet) | Fyber Labs' library of small flex-PCB sensor modules, including a MAX30100 pulse module. | FlexModule | MIT | 35 | 2017-08 |
 | [ZSWatch Heartrate DevKit](https://github.com/ZSWatch/Heartrate-DevKit-HW) | Small PPG development board from the ZSWatch project for trying optical heart-rate and SpO2 parts before they go into the watch. | MAX32664, MAX86141 | GPL-3.0 | 5 | 2025-11 |
-
-## Stethoscopes
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [Digital stethoscope (HS Flensburg)](https://github.com/hs-flensburg-konstruktion/digital-stethoscope-) | 3D-printable ESP32-S3 digital stethoscope for recording heart and lung sounds, aimed at local manufacture. | Stethogram | GPL-3.0 | 3 | 2026-09 |
-| [Fioscope](https://github.com/Fioscopeco/Fioscope_3d_print_v1) (quiet) | Affordable 3D-printed digital stethoscope that records through a smartphone. | Fioscope | Apache-2.0 | 2 | 2021-02 |
 
 ## BLE heart rate
 

@@ -2,9 +2,9 @@
 
 Protocol write-ups, courses, books, talks and communities.
 
-434 projects in 53 groups. Generated from [`data/projects/learning.jsonl`](../data/projects/learning.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+439 projects in 56 groups. Generated from [`data/projects/learning.jsonl`](../data/projects/learning.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[Protocol write-ups](#protocol-write-ups) · [Teardowns](#teardowns) · [BLE reverse-engineering tools](#ble-reverse-engineering-tools) · [SDK docs](#sdk-docs) · [Legal and terms](#legal-and-terms) · [Communities](#communities) · [Talks](#talks) · [Teardowns and reverse engineering](#teardowns-and-reverse-engineering) · [BLE guides](#ble-guides) · [Docs and wikis](#docs-and-wikis) · [Security papers](#security-papers) · [AFE design notes](#afe-design-notes) · [Courses](#courses) · [Events](#events) · [Sensor selection](#sensor-selection) · [Bluetooth specifications](#bluetooth-specifications) · [Podcasts and newsletters](#podcasts-and-newsletters) · [Surveys with companion lists](#surveys-with-companion-lists) · [Validation reviews](#validation-reviews) · [Huami / Zepp](#huami--zepp) · [Auth keys](#auth-keys) · [Books](#books) · [Device-to-sensor tables](#device-to-sensor-tables) · [FCC filings](#fcc-filings) · [Gadgetbridge](#gadgetbridge) · [Withings](#withings) · [Apple](#apple) · [Google](#google) · [Huawei](#huawei) · [Rings](#rings) · [Xiaomi](#xiaomi) · [AsteroidOS](#asteroidos) · [Berry](#berry) · [Bluetooth health services](#bluetooth-health-services) · [Comparisons](#comparisons) · [ECG](#ecg) · [Empatica](#empatica) · [Fossil](#fossil) · [Gadgetbridge database](#gadgetbridge-database) · [Garmin](#garmin) · [Linux on watches](#linux-on-watches) · [Movesense](#movesense) · [Ollee](#ollee) · [Oura](#oura) · [Peloton](#peloton) · [PineTime / InfiniTime](#pinetime--infinitime) · [Polar](#polar) · [Raw sensor loggers](#raw-sensor-loggers) · [Samsung](#samsung) · [Sleep Number](#sleep-number) · [Suunto](#suunto) · [Ultrahuman](#ultrahuman) · [WHOOP](#whoop)
+[Protocol write-ups](#protocol-write-ups) · [Teardowns](#teardowns) · [BLE reverse-engineering tools](#ble-reverse-engineering-tools) · [SDK docs](#sdk-docs) · [Legal and terms](#legal-and-terms) · [Communities](#communities) · [Talks](#talks) · [Teardowns and reverse engineering](#teardowns-and-reverse-engineering) · [BLE guides](#ble-guides) · [Docs and wikis](#docs-and-wikis) · [Security papers](#security-papers) · [AFE design notes](#afe-design-notes) · [Courses](#courses) · [Events](#events) · [Sensor selection](#sensor-selection) · [Bluetooth specifications](#bluetooth-specifications) · [Podcasts and newsletters](#podcasts-and-newsletters) · [Surveys with companion lists](#surveys-with-companion-lists) · [Validation reviews](#validation-reviews) · [Huami / Zepp](#huami--zepp) · [Auth keys](#auth-keys) · [Books](#books) · [Device-to-sensor tables](#device-to-sensor-tables) · [FCC filings](#fcc-filings) · [Gadgetbridge](#gadgetbridge) · [Google](#google) · [Withings](#withings) · [Apple](#apple) · [Garmin](#garmin) · [Huawei](#huawei) · [Rings](#rings) · [Xiaomi](#xiaomi) · [Apple HealthKit](#apple-healthkit) · [AsteroidOS](#asteroidos) · [Berry](#berry) · [Bluetooth health services](#bluetooth-health-services) · [Comparisons](#comparisons) · [ECG](#ecg) · [Empatica](#empatica) · [Fitbit](#fitbit) · [Fossil](#fossil) · [Gadgetbridge database](#gadgetbridge-database) · [Linux on watches](#linux-on-watches) · [Movesense](#movesense) · [Ollee](#ollee) · [Oura](#oura) · [Peloton](#peloton) · [PineTime / InfiniTime](#pinetime--infinitime) · [Polar](#polar) · [Raw sensor loggers](#raw-sensor-loggers) · [Samsung](#samsung) · [Sleep Number](#sleep-number) · [Suunto](#suunto) · [Ultrahuman](#ultrahuman) · [Wear OS](#wear-os) · [WHOOP](#whoop)
 
 ## Protocol write-ups
 
@@ -530,6 +530,14 @@ Protocol write-ups, courses, books, talks and communities.
 | [Health Connect integration](https://gadgetbridge.org/basics/integrations/health-connect) | Which Gadgetbridge data types are written to Android Health Connect and how syncing works. | heart-rate, hrv, spo2, skin-temperature, respiration, sleep and 5 more | AGPL-3.0 |  |  |
 | [OpenTracks API in Gadgetbridge](https://gadgetbridge.org/internals/topics/opentracks-api) | How Gadgetbridge starts and stops OpenTracks recordings from the watch and shows live stats, with adb test commands. | activity, gps | AGPL-3.0 |  |  |
 
+## Google
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [FitBitDeviceScanner](https://github.com/samdmarshall/FitBitDeviceScanner) (quiet) | Early notes and code recreating the Fitbit Bluetooth protocol. | Fitbit Flex, Fitbit One | unknown | 2 | 2014-09 |
+| [Google Fit APIs](https://developers.google.com/fit) | Google Fit APIs documentation, the older Android and REST fitness store that Health Connect replaces. | Wear OS watches | docs-only |  |  |
+| [Google Health API: about and Fitbit shutdown timeline](https://developers.google.com/health/about) | Google's overview of the Google Health API with the Fitbit Web API timeline: support ended 30 September 2026, turned off 2 November 2026, HTTP 410. | Fitbit, Pixel Watch | docs-only |  |  |
+
 ## Withings
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -545,12 +553,12 @@ Protocol write-ups, courses, books, talks and communities.
 | [health-auto-export](https://github.com/Lybron/health-auto-export) | Documentation for the Health Auto Export app's REST API that pushes Apple Health data to your own server. | Apple Watch, iPhone | unknown | 277 | 2026-01 |
 | [Apple Health Research (ResearchKit, CareKit, SensorKit)](https://healthresearch.apple.com) | Apple's health-research site covering ResearchKit, CareKit and SensorKit for study builders. | Apple Watch, iPhone | docs-only |  |  |
 
-## Google
+## Garmin
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
-| [FitBitDeviceScanner](https://github.com/samdmarshall/FitBitDeviceScanner) (quiet) | Early notes and code recreating the Fitbit Bluetooth protocol. | Fitbit Flex, Fitbit One | unknown | 2 | 2014-09 |
-| [Google Fit APIs](https://developers.google.com/fit) | Google Fit APIs documentation, the older Android and REST fitness store that Health Connect replaces. | Wear OS watches | docs-only |  |  |
+| [Garmin Connect Personal API FAQ](https://developer.garmin.com/gc-developer-program/personal/personal-faq) | Garmin's FAQ for the Personal API: a self-made key for your own data, key expiry of 30 days to a year, 24-hour tokens, not for multi-user apps. | Garmin | docs-only, registration |  |  |
+| [Garmin devices in Gadgetbridge](https://gadgetbridge.org/basics/topics/garmin) | What Gadgetbridge does with Garmin watches: FIT file sync, data kept on the phone, fake OAuth for weather and AGPS, and import of a Garmin Connect export. | Garmin | AGPL-3.0 |  |  |
 
 ## Huawei
 
@@ -572,6 +580,12 @@ Protocol write-ups, courses, books, talks and communities.
 | --- | --- | --- | --- | ---: | --- |
 | [Xiaomi_scale_scan](https://github.com/chaeplin/Xiaomi_scale_scan) (quiet) | Reads Xiaomi scale advertisement data and documents its format. | Xiaomi Mi Scale | unknown | 38 | 2016-06 |
 | [Xiaomi protobuf watches](https://gadgetbridge.org/basics/topics/xiaomi-protobuf) | Feature list and activity-sync notes for newer Xiaomi bands and watches that use the protobuf protocol. | Xiaomi Smart Band 8+, Redmi Watch | AGPL-3.0 |  |  |
+
+## Apple HealthKit
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [HKHeartbeatSeriesBuilder](https://developer.apple.com/documentation/healthkit/hkheartbeatseriesbuilder) | HealthKit's builder for saving a beat-to-beat series: the one raw-ish wearable signal a third-party app can write into Apple Health. | hrv | docs-only |  |  |
 
 ## AsteroidOS
 
@@ -609,6 +623,12 @@ Protocol write-ups, courses, books, talks and communities.
 | --- | --- | --- | --- | ---: | --- |
 | [Empatica E4 sunset notice](https://www.empatica.com/research/e4-sunset) | Empatica's notice retiring the E4 wristband and its developer tools, pointing research users to EmbracePlus. | Empatica E4 | docs-only |  |  |
 
+## Fitbit
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Fitbit third-party apps and clock faces notice](https://support.google.com/fitbit/answer/14237121) | Google's help page saying Fitbit smartwatches can no longer install or update third-party apps and clock faces from 28 November 2026. | Fitbit Sense 2, Fitbit Sense, Fitbit Versa 4, Fitbit Versa 3, Fitbit Versa 2, Fitbit Versa Lite and 2 more | docs-only |  |  |
+
 ## Fossil
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -620,12 +640,6 @@ Protocol write-ups, courses, books, talks and communities.
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [Gadgetbridge data management](https://gadgetbridge.org/internals/development/data-management) | Where Gadgetbridge keeps its SQLite database, how to export and merge it, with SQL and Python examples for reading samples. | heart-rate, spo2, sleep, steps, activity, stress | AGPL-3.0 |  |  |
-
-## Garmin
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [Garmin devices in Gadgetbridge](https://gadgetbridge.org/basics/topics/garmin) | What Gadgetbridge does with Garmin watches: FIT file sync, data kept on the phone, fake OAuth for weather and AGPS, and import of a Garmin Connect export. | Garmin | AGPL-3.0 |  |  |
 
 ## Linux on watches
 
@@ -698,6 +712,12 @@ Protocol write-ups, courses, books, talks and communities.
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [Ultrahuman Partnership API post](https://www.ultrahuman.com/blog/accessing-the-ultrahuman-partnership-api) | Ultrahuman's post explaining how partners get OAuth access to user-consented ring data. | Ultrahuman Ring Air | docs-only |  |  |
+
+## Wear OS
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [TicWatch Pro 3 sensor list](https://github.com/VictorRubia/TFM) | Thesis repository with a sensor dump of a TicWatch Pro 3 that lists a raw PPG sensor beside the heart rate sensor. | TicWatch Pro 3 | CC0-1.0 | 0 | 2025-01 |
 
 ## WHOOP
 

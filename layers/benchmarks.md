@@ -2,9 +2,9 @@
 
 Leaderboards, challenges and shared tasks for comparing methods on wearable data.
 
-75 projects in 15 groups. Generated from [`data/projects/benchmarks.jsonl`](../data/projects/benchmarks.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+79 projects in 15 groups. Generated from [`data/projects/benchmarks.jsonl`](../data/projects/benchmarks.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[Challenges](#challenges) · [Activity](#activity) · [Signal benchmarks](#signal-benchmarks) · [Glucose](#glucose) · [Foundation-model suites](#foundation-model-suites) · [LLM health evals](#llm-health-evals) · [Kaggle](#kaggle) · [ECG](#ecg) · [Digital phenotyping](#digital-phenotyping) · [Sleep](#sleep) · [Biosignals](#biosignals) · [EEG](#eeg) · [Emotion](#emotion) · [Research platforms](#research-platforms) · [Time series](#time-series)
+[Challenges](#challenges) · [Signal benchmarks](#signal-benchmarks) · [Activity](#activity) · [Glucose](#glucose) · [Foundation-model suites](#foundation-model-suites) · [LLM health evals](#llm-health-evals) · [Kaggle](#kaggle) · [ECG](#ecg) · [Digital phenotyping](#digital-phenotyping) · [EEG](#eeg) · [Sleep](#sleep) · [Biosignals](#biosignals) · [Emotion](#emotion) · [Research platforms](#research-platforms) · [Time series](#time-series)
 
 ## Challenges
 
@@ -26,22 +26,6 @@ Leaderboards, challenges and shared tasks for comparing methods on wearable data
 | [PhysioNet/CinC Challenge 2021: Will Two Do?](https://physionet.org/content/challenge-2021) | ECG diagnosis from 12, 6, 4, 3 and 2 leads over 88,000 training records, testing how far reduced-lead devices can go; evaluation code and leaderboard. | ecg | CC-BY-4.0 |  |  |
 | [SPHERE challenge activity dataset](https://data.bris.ac.uk/data/dataset/8gccwpx47rav19vk8x4xapcog) | Wrist acceleration in an instrumented home, with environmental and vision sensors, for daily-living activity recognition. | accelerometer | application |  |  |
 
-## Activity
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [wear](https://github.com/mariusbock/wear) | WEAR: outdoor sports dataset for wearable and egocentric activity recognition with baselines. | accelerometer, activity | unknown | 30 | 2026-06 |
-| [WHAR Datasets](https://github.com/teco-kit/whar-datasets) | Python library that downloads and converts many wearable HAR datasets into one format so methods can be compared on the same splits. | accelerometer, gyroscope, activity | MIT | 23 | 2026-11 |
-| [BenchHAR (HAR-Bench)](https://github.com/saiketa/HAR-Bench) | Benchmarks eight self-supervised HAR methods across 14 public accelerometer and gyroscope datasets under subject, device and body-position shifts. | accelerometer, gyroscope, activity | unknown | 8 | 2026-10 |
-| [HARENA](https://github.com/teco-kit/HARena) | Living HAR leaderboard: one protocol over 29 public datasets and 19 models, ranking unseen-subject F1 against latency, memory and energy on phone, watch, MCU. | accelerometer, gyroscope, activity | unknown | 4 | 2026-12 |
-| [Wearable fall detection under real-world scarcity (fall-lm)](https://github.com/mlgig/fall-lm) | Streaming evaluation pipeline comparing motion representations for wearable fall detection on real falls (FARSEEING) and simulated falls (FallAllD). | accelerometer | unknown | 1 | 2026-10 |
-| [3rd WEAR Dataset Challenge @ HASCA 2026](https://www.kaggle.com/competitions/3rd-wear-dataset-challenge-hasca-2026) | Recognise 18 outdoor workout activities from inertial windows (plus video features) on unseen participants; Kaggle leaderboards, macro-F1. | accelerometer, activity | CC-BY-NC-SA-4.0, registration |  |  |
-| [DAGHAR](https://zenodo.org/records/13987073) | Six public smartphone accelerometer HAR datasets harmonised (units, rate, labels, user splits) to test cross-dataset adaptation and generalisation. | accelerometer, activity | CC-BY-4.0 |  |  |
-| [OpenPack Challenge](https://open-pack.github.io/challenge2022) | Recognise ten packaging work operations from four wearable IMUs plus keypoints and IoT logs; Codalab-scored competition with code checks. | accelerometer, gyroscope, activity | CC-BY-NC-SA-4.0 |  |  |
-| [OpenWatch](https://huggingface.co/datasets/pietrobonazzi/openwatch) | Benchmark of 59 hand gestures recorded by a custom smartwatch with PPG, accelerometer and gyroscope, for wrist gesture recognition. | ppg-raw, accelerometer, gyroscope | CC-BY-4.0, registration |  |  |
-| [SHL Activity Recognition Challenge](http://www.shl-dataset.org/challenges) | Yearly challenge on recognising eight locomotion and transport modes from smartphone motion data; 2025-2026 editions require frozen foundation models. | accelerometer, gyroscope, activity, gps | registration |  |  |
-| [WristHARBench](https://huggingface.co/datasets/Zipeng365/WristHARBench) | Suite of wrist-accelerometer activity tasks built from public datasets (CAPTURE-24, WISDM watch and others) with fixed participant-held-out splits. | accelerometer, activity | unknown |  |  |
-
 ## Signal benchmarks
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -50,6 +34,8 @@ Leaderboards, challenges and shared tasks for comparing methods on wearable data
 | [ecg-representation-clustering](https://github.com/TheAxeC/ecg-representation-clustering) | Benchmark of ECG representations for unsupervised arrhythmia clustering on PTB-XL and MIT-BIH data. | ecg | MIT | 3 | 2026-12 |
 | [MIMIC-III-Ext-PPG benchmarks](https://github.com/AI4HealthUOL/MIMIC-III-Ext-PPG_benchmarking) | Baselines for deriving AF, heart rate, respiratory rate, blood pressure and more from PPG on the MIMIC-III-Ext-PPG dataset. | heart-rate, ppg-raw, respiration, blood-pressure | MIT, credentialed | 1 | 2026-03 |
 | [UTSA-PPG](https://github.com/utsanpb2-234/UTSA-PPG) | Wrist and finger PPG with accelerometer, Holter ECG reference, and Fitbit Charge 6 and O2Ring outputs, for testing HR and HRV estimation. | Fitbit Charge 6, Wellue O2Ring | MIT | 1 | 2025-08 |
+| [GalaxyPPG_HRV](https://github.com/NibrasAz7/GalaxyPPG_HRV) | Scores four PPG beat detectors and an ensemble on Galaxy Watch 5 and Empatica E4 wrist PPG against Polar H10 ECG, beat by beat, across six activity conditions. | Samsung Galaxy Watch 5, Empatica E4, Polar H10 | MIT | 0 | 2026-12 |
+| [hormonesignal-bench](https://github.com/ccamposlozano/hormonesignal-bench) | Benchmark harness comparing wearable features for four-phase menstrual cycle classification on the mcPHASES data. | Fitbit Sense | MIT | 0 | 2026-07 |
 | [PPG-PRV Benchmark](https://github.com/aphassler/ppg-prv-benchmark) | Scores six PPG beat detectors on beat-interval and HRV (RMSSD) error rather than detection F1, on resting finger PPG with ECG reference. | heart-rate, hrv, ppg-raw | MIT | 0 | 2026-09 |
 | [BigIdeasLab_STEP: smartwatch heart rate vs ECG](https://physionet.org/content/bigideaslab-step-hr-smartwatch/1.0) | Heart rate from six consumer wearables (Apple Watch 4, Fitbit, Garmin, Mi Band, Empatica, Biovotion) against an ECG patch across skin tones and activities. | Apple Watch 4, Fitbit Charge 2, Garmin Vivosmart 3, Xiaomi Mi Band, Empatica E4, Biovotion Everion | proprietary, registration |  |  |
 | [EgoInertia-MI motor impairment benchmark](https://zenodo.org/doi/10.5281/zenodo.21128232) | Synchronized egocentric video and inertial sensor recordings of daily and motor tasks under simulated impairment. | accelerometer, gyroscope | unknown |  |  |
@@ -57,6 +43,23 @@ Leaderboards, challenges and shared tasks for comparing methods on wearable data
 | [OpenOximetry Repository](https://physionet.org/content/openox-repo/1.1.1) | Paired pulse-oximeter SpO2 and arterial SaO2 with PPG, skin-colour measurements and vitals, for checking oximeter accuracy across skin tones. | ppg-raw, spo2 | proprietary, registration |  |  |
 | [PRISM heart-rate imputation benchmark](https://zenodo.org/doi/10.5281/zenodo.21241007) | Benchmark built from two public wearable heart-rate datasets for scoring heart-rate imputation methods. | heart-rate | CC-BY-4.0 |  |  |
 | [WBAN-OBAB on-body attack benchmark](https://ieee-dataport.org/documents/wban-obab-body-attack-benchmark-wireless-body-area-network-intrusion-detection) | Intrusion-detection benchmark with features from wearable physiological recordings of 22 healthy subjects, plus synthetic attacks. |  | CC-BY-4.0, registration |  |  |
+
+## Activity
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [wear](https://github.com/mariusbock/wear) | WEAR: outdoor sports dataset for wearable and egocentric activity recognition with baselines. | accelerometer, activity | unknown | 30 | 2026-06 |
+| [WHAR Datasets](https://github.com/teco-kit/whar-datasets) | Python library that downloads and converts many wearable HAR datasets into one format so methods can be compared on the same splits. | accelerometer, gyroscope, activity | MIT | 23 | 2026-11 |
+| [BenchHAR (HAR-Bench)](https://github.com/saiketa/HAR-Bench) | Benchmarks eight self-supervised HAR methods across 14 public accelerometer and gyroscope datasets under subject, device and body-position shifts. | accelerometer, gyroscope, activity | unknown | 8 | 2026-10 |
+| [HARENA](https://github.com/teco-kit/HARena) | Living HAR leaderboard: one protocol over 29 public datasets and 19 models, ranking unseen-subject F1 against latency, memory and energy on phone, watch, MCU. | accelerometer, gyroscope, activity | unknown | 4 | 2026-12 |
+| [WAVES](https://github.com/WAVES-Collaborative/WAVES) | R package that runs many open wrist-accelerometer algorithms for activity, energy, steps and sleep against collaborators' validation data. | accelerometer, sleep, steps, activity, energy | MIT | 2 | 2026-12 |
+| [Wearable fall detection under real-world scarcity (fall-lm)](https://github.com/mlgig/fall-lm) | Streaming evaluation pipeline comparing motion representations for wearable fall detection on real falls (FARSEEING) and simulated falls (FallAllD). | accelerometer | unknown | 1 | 2026-10 |
+| [3rd WEAR Dataset Challenge @ HASCA 2026](https://www.kaggle.com/competitions/3rd-wear-dataset-challenge-hasca-2026) | Recognise 18 outdoor workout activities from inertial windows (plus video features) on unseen participants; Kaggle leaderboards, macro-F1. | accelerometer, activity | CC-BY-NC-SA-4.0, registration |  |  |
+| [DAGHAR](https://zenodo.org/records/13987073) | Six public smartphone accelerometer HAR datasets harmonised (units, rate, labels, user splits) to test cross-dataset adaptation and generalisation. | accelerometer, activity | CC-BY-4.0 |  |  |
+| [OpenPack Challenge](https://open-pack.github.io/challenge2022) | Recognise ten packaging work operations from four wearable IMUs plus keypoints and IoT logs; Codalab-scored competition with code checks. | accelerometer, gyroscope, activity | CC-BY-NC-SA-4.0 |  |  |
+| [OpenWatch](https://huggingface.co/datasets/pietrobonazzi/openwatch) | Benchmark of 59 hand gestures recorded by a custom smartwatch with PPG, accelerometer and gyroscope, for wrist gesture recognition. | ppg-raw, accelerometer, gyroscope | CC-BY-4.0, registration |  |  |
+| [SHL Activity Recognition Challenge](http://www.shl-dataset.org/challenges) | Yearly challenge on recognising eight locomotion and transport modes from smartphone motion data; 2025-2026 editions require frozen foundation models. | accelerometer, gyroscope, activity, gps | registration |  |  |
+| [WristHARBench](https://huggingface.co/datasets/Zipeng365/WristHARBench) | Suite of wrist-accelerometer activity tasks built from public datasets (CAPTURE-24, WISDM watch and others) with fixed participant-held-out splits. | accelerometer, activity | unknown |  |  |
 
 ## Glucose
 
@@ -119,6 +122,13 @@ Leaderboards, challenges and shared tasks for comparing methods on wearable data
 | [GLOBEM](https://github.com/UW-EXP/GLOBEM) (quiet) | Platform and multi-year phone plus Fitbit data testing whether depression-detection models generalise across years and cohorts; reimplements published methods. | Fitbit | Apache-2.0, credentialed | 352 | 2024-01 |
 | [Neurai-VN benchmark](https://github.com/neurai-vn/Neurai-VN-benchmark) | Standard ML pipelines for depression and anxiety classification from two weeks of phone and wearable sensing in 100 Vietnamese adults. | heart-rate, sleep, steps, activity | application | 3 | 2026-08 |
 
+## EEG
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [moabb](https://github.com/NeuroTechX/moabb) | Benchmark and dataset collection for brain-computer interface algorithms. | eeg | BSD-3-Clause | 1.1k | 2026-12 |
+| [Ear-EEG FM Benchmark checkpoints](https://huggingface.co/Zachary1150/ear-eeg-fm-benchmark-loso) | 386 leave-one-subject-out checkpoints from a benchmark of EEG foundation models on in-ear versus scalp EEG sleep staging. | sleep, eeg | unknown |  |  |
+
 ## Sleep
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -131,12 +141,6 @@ Leaderboards, challenges and shared tasks for comparing methods on wearable data
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [biodg](https://github.com/aristotelisballas/biodg) | BioDG: framework to evaluate domain generalisation on biosignals. | ecg, eeg | Apache-2.0 | 27 | 2025-12 |
-
-## EEG
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [moabb](https://github.com/NeuroTechX/moabb) | Benchmark and dataset collection for brain-computer interface algorithms. | eeg | BSD-3-Clause | 1.1k | 2026-12 |
 
 ## Emotion
 

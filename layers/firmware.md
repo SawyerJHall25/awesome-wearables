@@ -2,9 +2,9 @@
 
 Open firmware and operating systems that run on the wearable itself.
 
-185 projects in 25 groups. Generated from [`data/projects/firmware.jsonl`](../data/projects/firmware.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+189 projects in 26 groups. Generated from [`data/projects/firmware.jsonl`](../data/projects/firmware.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[ESP32 and DIY watches](#esp32-and-diy-watches) · [Bootloaders and DFU](#bootloaders-and-dfu) · [PineTime alternative firmware](#pinetime-alternative-firmware) · [Other watch firmware](#other-watch-firmware) · [PineTime / InfiniTime](#pinetime--infinitime) · [Watchy](#watchy) · [AsteroidOS](#asteroidos) · [Cheap band and clone firmware](#cheap-band-and-clone-firmware) · [LilyGO T-Watch](#lilygo-t-watch) · [Pebble](#pebble) · [Huami / Zepp](#huami--zepp) · [Bangle.js / Espruino](#banglejs--espruino) · [nRF52 and Zephyr watches](#nrf52-and-zephyr-watches) · [Smart rings](#smart-rings) · [Xiaomi Vela and Mi Band](#xiaomi-vela-and-mi-band) · [Linux on watches](#linux-on-watches) · [LVGL watch UI](#lvgl-watch-ui) · [Sensor Watch](#sensor-watch) · [Casio F91 Kepler](#casio-f91-kepler) · [Glasses](#glasses) · [Open-SmartWatch](#open-smartwatch) · [SMA](#sma) · [wasp-os](#wasp-os) · [Wearable connectivity](#wearable-connectivity) · [ZSWatch](#zswatch)
+[ESP32 and DIY watches](#esp32-and-diy-watches) · [Bootloaders and DFU](#bootloaders-and-dfu) · [Other watch firmware](#other-watch-firmware) · [PineTime alternative firmware](#pinetime-alternative-firmware) · [PineTime / InfiniTime](#pinetime--infinitime) · [Watchy](#watchy) · [AsteroidOS](#asteroidos) · [Cheap band and clone firmware](#cheap-band-and-clone-firmware) · [LilyGO T-Watch](#lilygo-t-watch) · [Pebble](#pebble) · [Huami / Zepp](#huami--zepp) · [Bangle.js / Espruino](#banglejs--espruino) · [nRF52 and Zephyr watches](#nrf52-and-zephyr-watches) · [Smart rings](#smart-rings) · [Xiaomi Vela and Mi Band](#xiaomi-vela-and-mi-band) · [Linux on watches](#linux-on-watches) · [LVGL watch UI](#lvgl-watch-ui) · [Sensor Watch](#sensor-watch) · [Casio F91 Kepler](#casio-f91-kepler) · [Glasses](#glasses) · [Open-SmartWatch](#open-smartwatch) · [SMA](#sma) · [Smart scales](#smart-scales) · [wasp-os](#wasp-os) · [Wearable connectivity](#wearable-connectivity) · [ZSWatch](#zswatch)
 
 ## ESP32 and DIY watches
 
@@ -65,6 +65,29 @@ Open firmware and operating systems that run on the wearable itself.
 | [ota-dfu-python](https://github.com/wasp-os/ota-dfu-python) | Python over-the-air DFU client for Linux that pushes firmware packages to Nordic nRF5x devices over BLE. | PineTime, P8 | Apache-2.0 | 4 | 2026-11 |
 | [mcumgr-web](https://github.com/ZSWatch/mcumgr-web) | Browser tool that updates firmware on MCUboot/Zephyr devices over Web Bluetooth using the MCU Manager protocol. | ZSWatch, ZSWatch WatchDK, Zephyr devices | MIT | 1 | 2026-03 |
 
+## Other watch firmware
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [OpenEarable firmware](https://github.com/OpenEarable/open-earable) (quiet) | Arduino firmware for the OpenEarable ear-worn sensing device. | OpenEarable | MIT | 345 | 2024-10 |
+| [HealthyPi Move firmware](https://github.com/Protocentral/healthypi-move-fw) | Zephyr-based firmware codebase for the HealthyPi Move watch system. | HealthyPi Move | unknown | 186 | 2026-11 |
+| [qlock-os](https://github.com/qewer33/qlock-os) (quiet) | Smartwatch firmware for the LILYGO T-Display-S3 board on ESP32 with Arduino. | LILYGO T-Display-S3 | unknown | 28 | 2023-05 |
+| [ESP32-S3-WATCH-rs](https://github.com/QuackHack-McBlindy/ESP32-S3-WATCH-rs) | Bare-metal Rust voice-driven wearable OS for an ESP32-S3 smartwatch. | ESP32-S3 watch | MIT | 27 | 2026-09 |
+| [EmotiBit firmware](https://github.com/EmotiBit/EmotiBit_FeatherWing) | Firmware that runs the EmotiBit wearable sensor on Feather M0 WiFi and Feather ESP32 boards. | EmotiBit | MIT | 24 | 2026-10 |
+| [SensWear firmware](https://github.com/Sens-Wear/firmware) | Firmware for the SensWear modular wearable platform. | SensWear | MIT | 19 | 2026-12 |
+| [movesense-ble-ecg-firmware](https://github.com/JonasPrimbs/movesense-ble-ecg-firmware) | Firmware for Movesense sensors that streams ECG voltage over a Bluetooth LE service. | Movesense | unknown | 14 | 2026-03 |
+| [garmin-gcd-toolkit](https://github.com/theodorebeaupre-prog/garmin-gcd-toolkit) | Documented format and Python tools to inspect and extract Garmin .GCD firmware containers. | Garmin | MIT | 11 | 2026-07 |
+| [OpenTimeWatch-OS](https://github.com/OpenTimeWatch-Project/OpenTimeWatch-OS) | Open-source watch operating system for ESP32-S3 smartwatches. |  | GPL-3.0 | 11 | 2025-10 |
+| [SpawnWear](https://github.com/LostBeard/SpawnWear) | .NET nanoFramework firmware for a Waveshare ESP32-S3 AMOLED watch, with a Blazor companion web app. | Waveshare ESP32-S3 Touch AMOLED 2.06 | unknown | 10 | 2026-10 |
+| [hacktivite](https://github.com/0xbf00/hacktivite) (quiet) | Resources for building and installing custom firmware on the Withings Activite watch. | Withings Activite | MIT | 6 | 2018-09 |
+| [Timely](https://github.com/calebe94/Timely) (quiet) | UI launcher for the KairOS smartwatch operating system, built with LVGL. |  | GPL-3.0 | 6 | 2022-07 |
+| [OpenWatchFace](https://github.com/Neol00/OpenWatchFace) | From-scratch minimalist smartwatch firmware for Arduino and ESP32 boards. | ESP32 | GPL-3.0 | 5 | 2026-09 |
+| [EdgeESP](https://github.com/cervellopl/EdgeESP) | ESP32-S3 bike computer firmware that records FIT files, navigates from GPX and reads BLE sensors. | gps | MIT | 4 | 2026-08 |
+| [whoop-alternative](https://github.com/uqjwy/whoop-alternative) | Zephyr firmware and Flutter app for a screenless nRF52840 arm band with MAX86141 PPG, BMA400 and MAX30205. | heart-rate, ppg-raw, accelerometer, skin-temperature | unknown | 4 | 2025-09 |
+| [low-power STM32 smartwatch firmware](https://github.com/duli07556-sudo/low-power-smartwatch) | STM32F411 smartwatch firmware with FreeRTOS, sensor acquisition and a YMODEM bootloader; reports measured power draw. | STM32F411 | unknown | 3 | 2026-10 |
+| [wearable-team-sports-monitoring](https://github.com/beatrixfigueiredo/wearable-team-sports-monitoring) | nRF54L15 firmware and GUI for an ECG and motion chest belt (ADS131M04, LSM6DSO) from a KTH thesis. | heart-rate, ecg, accelerometer, gyroscope | MIT | 0 | 2026-08 |
+| [klok](https://gitlab.com/caspermeijn/klok) | Smartwatch operating system focused on showing the time. |  | unknown |  |  |
+
 ## PineTime alternative firmware
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -87,27 +110,6 @@ Open firmware and operating systems that run on the wearable itself.
 | [ur](https://github.com/jonhoo/ur) | Minimal retro-style PineTime firmware written in Rust. | PineTime | Apache-2.0 | 4 | 2026-12 |
 | [pinetime-tock](https://github.com/JayKickliter/pinetime-tock) (quiet) | Out-of-tree port of the Tock embedded operating system to the PineTime. | PineTime | Apache-2.0 | 3 | 2020-04 |
 | [goPineTime](https://github.com/M45-Software/goPineTime) | PineTime firmware written in Go. | PineTime | MIT | 0 | 2026-12 |
-
-## Other watch firmware
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [OpenEarable firmware](https://github.com/OpenEarable/open-earable) (quiet) | Arduino firmware for the OpenEarable ear-worn sensing device. | OpenEarable | MIT | 345 | 2024-10 |
-| [HealthyPi Move firmware](https://github.com/Protocentral/healthypi-move-fw) | Zephyr-based firmware codebase for the HealthyPi Move watch system. | HealthyPi Move | unknown | 186 | 2026-11 |
-| [qlock-os](https://github.com/qewer33/qlock-os) (quiet) | Smartwatch firmware for the LILYGO T-Display-S3 board on ESP32 with Arduino. | LILYGO T-Display-S3 | unknown | 28 | 2023-05 |
-| [ESP32-S3-WATCH-rs](https://github.com/QuackHack-McBlindy/ESP32-S3-WATCH-rs) | Bare-metal Rust voice-driven wearable OS for an ESP32-S3 smartwatch. | ESP32-S3 watch | MIT | 27 | 2026-09 |
-| [EmotiBit firmware](https://github.com/EmotiBit/EmotiBit_FeatherWing) | Firmware that runs the EmotiBit wearable sensor on Feather M0 WiFi and Feather ESP32 boards. | EmotiBit | MIT | 24 | 2026-10 |
-| [SensWear firmware](https://github.com/Sens-Wear/firmware) | Firmware for the SensWear modular wearable platform. | SensWear | MIT | 19 | 2026-12 |
-| [movesense-ble-ecg-firmware](https://github.com/JonasPrimbs/movesense-ble-ecg-firmware) | Firmware for Movesense sensors that streams ECG voltage over a Bluetooth LE service. | Movesense | unknown | 14 | 2026-03 |
-| [garmin-gcd-toolkit](https://github.com/theodorebeaupre-prog/garmin-gcd-toolkit) | Documented format and Python tools to inspect and extract Garmin .GCD firmware containers. | Garmin | MIT | 11 | 2026-07 |
-| [OpenTimeWatch-OS](https://github.com/OpenTimeWatch-Project/OpenTimeWatch-OS) | Open-source watch operating system for ESP32-S3 smartwatches. |  | GPL-3.0 | 11 | 2025-10 |
-| [SpawnWear](https://github.com/LostBeard/SpawnWear) | .NET nanoFramework firmware for a Waveshare ESP32-S3 AMOLED watch, with a Blazor companion web app. | Waveshare ESP32-S3 Touch AMOLED 2.06 | unknown | 10 | 2026-10 |
-| [hacktivite](https://github.com/0xbf00/hacktivite) (quiet) | Resources for building and installing custom firmware on the Withings Activite watch. | Withings Activite | MIT | 6 | 2018-09 |
-| [Timely](https://github.com/calebe94/Timely) (quiet) | UI launcher for the KairOS smartwatch operating system, built with LVGL. |  | GPL-3.0 | 6 | 2022-07 |
-| [OpenWatchFace](https://github.com/Neol00/OpenWatchFace) | From-scratch minimalist smartwatch firmware for Arduino and ESP32 boards. | ESP32 | GPL-3.0 | 5 | 2026-09 |
-| [EdgeESP](https://github.com/cervellopl/EdgeESP) | ESP32-S3 bike computer firmware that records FIT files, navigates from GPX and reads BLE sensors. | gps | MIT | 4 | 2026-08 |
-| [low-power STM32 smartwatch firmware](https://github.com/duli07556-sudo/low-power-smartwatch) | STM32F411 smartwatch firmware with FreeRTOS, sensor acquisition and a YMODEM bootloader; reports measured power draw. | STM32F411 | unknown | 3 | 2026-10 |
-| [klok](https://gitlab.com/caspermeijn/klok) | Smartwatch operating system focused on showing the time. |  | unknown |  |  |
 
 ## PineTime / InfiniTime
 
@@ -244,6 +246,7 @@ Open firmware and operating systems that run on the wearable itself.
 | [ATC_RF03_Ring](https://github.com/atc1441/ATC_RF03_Ring) | Findings and custom firmware for the Colmi R02 and similar smart rings on the BlueX RF03 chip. | Colmi R02, Colmi R03, Colmi R06, RF03-based rings | GPL-3.0 | 508 | 2025-03 |
 | [ATC_SR08_Ring](https://github.com/atc1441/ATC_SR08_Ring) | Custom firmware for the SR08 LED smart BLE ring. | SR08 ring | unknown | 140 | 2025-12 |
 | [Pebble Index 01 CFW](https://github.com/elvisoliveira/pebble-index-cfw) | Minimal experimental alternative firmware for the Pebble Index 01 ring's DA14535 Bluetooth chip. | Pebble Index 01 ring | MIT | 24 | 2026-11 |
+| [Ringularity](https://github.com/inphage/ringularity) (quiet) | nRF52 firmware framework for smart rings with a MAX30101 driver and Bluetooth heart-rate and pulse-oximeter services. | heart-rate, spo2 | MIT | 1 | 2021-03 |
 
 ## Xiaomi Vela and Mi Band
 
@@ -297,6 +300,12 @@ Open firmware and operating systems that run on the wearable itself.
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [SMA-Q2 open firmware](https://github.com/Emeryth/sma-q2-oss) (quiet) | Open firmware for the SMA-Q2 / SMA Time watch, which Gadgetbridge supports. | SMA-Q2 | MIT | 71 | 2021-03 |
+
+## Smart scales
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Phicomm S7 scale replacement firmware](https://github.com/Praepes/phicomm-s7-ha) | Replacement ESP8266 firmware for the Phicomm S7 8-electrode body-fat scale, with a CS1258 impedance driver and MQTT output. | Phicomm S7 | MIT | 42 | 2026-09 |
 
 ## wasp-os
 
