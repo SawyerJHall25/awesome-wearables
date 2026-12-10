@@ -8131,6 +8131,18 @@
   "stars": 3,
   "url": "https://github.com/bobGSmith/Cycling_Analysis"
  },
+ "github.com/boelensman1/polarrecorder": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2026-10-26",
+  "renamed": false,
+  "repo": "Boelensman1/PolarRecorder",
+  "stars": 49,
+  "url": "https://github.com/Boelensman1/PolarRecorder"
+ },
  "github.com/bofrese/libreviewapi": {
   "archived": false,
   "checked": "2026-12-10",
@@ -24299,6 +24311,18 @@
   "stars": 3,
   "url": "https://github.com/hifly81/bikedump"
  },
+ "github.com/highjun/galaxyppg-logger": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": true,
+  "licence": "MIT",
+  "missing": false,
+  "pushed": "2025-07-01",
+  "renamed": false,
+  "repo": "highjun/GalaxyPPG-Logger",
+  "stars": 6,
+  "url": "https://github.com/highjun/GalaxyPPG-Logger"
+ },
  "github.com/himeshsahoo/samsung-health-companion": {
   "archived": false,
   "checked": "2026-12-10",
@@ -30959,6 +30983,18 @@
   "repo": "KaiserRuben/gadgetbridge-pulse",
   "stars": 2,
   "url": "https://github.com/KaiserRuben/gadgetbridge-pulse"
+ },
+ "github.com/kaist-iclab/enpulse": {
+  "archived": false,
+  "checked": "2026-12-10",
+  "fork": false,
+  "licence": null,
+  "missing": false,
+  "pushed": "2026-12-10",
+  "renamed": false,
+  "repo": "Kaist-ICLab/EnPULSE",
+  "stars": 12,
+  "url": "https://github.com/Kaist-ICLab/EnPULSE"
  },
  "github.com/kaist-iclab/galaxyppg-logger": {
   "archived": false,

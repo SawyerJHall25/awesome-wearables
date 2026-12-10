@@ -247,7 +247,7 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
 | [HealthyPi v3](https://github.com/Protocentral/protocentral-healthypi-v3) | Raspberry Pi HAT that turns the Pi into an ECG, respiration, SpO2 and temperature monitor; the first HealthyPi. | HealthyPi v3 | unknown | 226 | 2024-12 |
-| [OpenEarable 2](https://github.com/OpenEarable/open-earable-2) | Open-source ear-based sensing platform with true wireless audio, for AI sensing applications. | OpenEarable 2 | unknown | 196 | 2026-12 |
+| [OpenEarable 2](https://github.com/OpenEarable/open-earable-2) | Open-source ear-based sensing platform with true wireless audio, for AI sensing applications. | OpenEarable 2 | mixed | 196 | 2026-12 |
 | [EmotiBit](https://github.com/EmotiBit/EmotiBit_Docs) | Feather-format wearable research sensor for PPG, EDA, temperature and 9-axis motion, with open firmware and tools. | EmotiBit | MIT | 102 | 2026-10 |
 | [HealthyPi 5](https://github.com/Protocentral/protocentral_healthypi_5) | Raspberry Pi HAT-sized vital-signs board streaming ECG, respiration, PPG, SpO2 and temperature over USB, BLE or Wi-Fi. | HealthyPi 5 | CERN-OHL-P-2.0 | 81 | 2026-07 |
 | [Shimmer3 firmware](https://github.com/ShimmerResearch/shimmer3-firmware) | Firmware source for Shimmer3 research sensors (IMU, ECG/EMG, GSR) for Code Composer Studio. | Shimmer3 | unknown | 63 | 2026-12 |
@@ -431,7 +431,7 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 
 | Name | What it does | Works with | Licence | Stars | Last push |
 | --- | --- | --- | --- | ---: | --- |
-| [Open Movement (Axivity AX3/AX6)](https://github.com/openmovementproject/openmovement) | Hardware, firmware and software of the Newcastle Open Movement sensors behind the Axivity AX3 and AX6 accelerometers. | Axivity AX3, Axivity AX6 | unknown | 178 | 2026-10 |
+| [Open Movement (Axivity AX3/AX6)](https://github.com/openmovementproject/openmovement) | Hardware, firmware and software of the Newcastle Open Movement sensors behind the Axivity AX3 and AX6 accelerometers. | Axivity AX3, Axivity AX6 | mixed | 178 | 2026-10 |
 | [Sensmove insole](https://github.com/alex3165/sensmove) (quiet) | Early open smart insole with seven force-sensitive resistors and a phone visualiser. | Sensmove | unknown | 59 | 2016-10 |
 | [TotTag](https://github.com/lab11/socitrack) | Wearable that measures how close people are to each other with UWB ranging, used in child-caregiver studies. | TotTag | Apache-2.0 | 22 | 2026-12 |
 | [SlimeVR trackers PCB](https://github.com/TheButlah/slimevr_pcb) (archived) | Custom ESP32-C3 boards for SlimeVR full-body motion trackers. | SlimeVR | CERN-OHL-P-2.0 | 19 | 2023-04 |
@@ -472,7 +472,7 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [senswear-kicad](https://github.com/HeyPCB/senswear-kicad) | KiCad 10 conversion of the SensWear ring's Altium design. | SensWear | MIT | 0 | 2026-12 |
 | [smart-ring-hw](https://github.com/opsec-bot/smart-ring-hw) | Smart ring hardware: KiCad schematic and parametric CAD. |  | unknown | 0 | 2026-11 |
 | [smart-ring-project](https://github.com/Vipin1113/smart-ring-project) | Compact Bluetooth ring board for health monitoring and gestures: KiCad files and Gerbers. |  | MIT | 0 | 2026-05 |
-| [KuoQuo Pivot](https://gitlab.com/kuoquotech/kuoquo-pivot) | Open smart ring platform with PCB designs, firmware and docs for prototyping low-power ring wearables. |  | unknown |  |  |
+| [KuoQuo Pivot](https://gitlab.com/kuoquotech/kuoquo-pivot) | Open smart ring platform with PCB designs, firmware and docs for prototyping low-power ring wearables. |  | AGPL-3.0 |  |  |
 
 ## EEG
 
@@ -537,7 +537,7 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [Cuffless blood pressure (AD8232 + Si1143)](https://github.com/m-iasiello/Cuffless-Blood-Pressure) (quiet) | Student cuffless BP monitor combining an AD8232 ECG front end with a Si1143 pulse sensor. | cuffless BP | unknown | 2 | 2018-05 |
 | [mmMercury](https://github.com/wyolum/mmM) | Open automatic cuff blood-pressure monitor for citizen science: KiCad board, case, pump mount, Arduino firmware and Python tools. | blood-pressure | CERN-OHL-1.2 | 2 | 2026-06 |
 | [IM-PULSE cuffless BP](https://github.com/krunalvaghela1262-eng/IMPULSE-CUFFLESS-BP) | Battery-powered device estimating blood pressure without a cuff from ECG and PPG timing. | IM-PULSE | unknown | 1 | 2026-11 |
-| [Semi-automatic BP monitor](https://doi.org/10.1016/j.ohx.2026.e00843) | Low-cost semi-automatic blood-pressure monitor described end to end. | semi-automatic BP monitor | unknown |  |  |
+| [PressSure semi-automatic BP monitor](https://doi.org/10.1016/j.ohx.2026.e00843) | Low-cost semi-automatic blood-pressure monitor described end to end. | PressSure | MIT |  |  |
 
 ## Patches and pods
 

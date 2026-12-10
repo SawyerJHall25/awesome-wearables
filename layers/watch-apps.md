@@ -2,7 +2,7 @@
 
 Open apps that run on a watch or on its phone companion.
 
-414 projects in 33 groups. Generated from [`data/projects/watch-apps.jsonl`](../data/projects/watch-apps.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+416 projects in 33 groups. Generated from [`data/projects/watch-apps.jsonl`](../data/projects/watch-apps.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
 [Garmin Connect IQ](#garmin-connect-iq) · [Bangle.js apps](#banglejs-apps) · [Raw sensor loggers](#raw-sensor-loggers) · [Wear OS](#wear-os) · [Fitbit OS](#fitbit-os) · [Garmin Connect IQ tooling](#garmin-connect-iq-tooling) · [Vendor app replacements](#vendor-app-replacements) · [InfiniTime companions](#infinitime-companions) · [Pebble tooling](#pebble-tooling) · [watchOS](#watchos) · [Pebble companions](#pebble-companions) · [Zepp OS](#zepp-os) · [HarmonyOS / Huawei](#harmonyos--huawei) · [AsteroidOS apps](#asteroidos-apps) · [AsteroidOS companions](#asteroidos-companions) · [Pebble apps](#pebble-apps) · [SuuntoPlus](#suuntoplus) · [Watch-face tools](#watch-face-tools) · [Tizen](#tizen) · [Fossil](#fossil) · [Bangle.js companions](#banglejs-companions) · [Gadgetbridge](#gadgetbridge) · [wasp-os](#wasp-os) · [Xiaomi](#xiaomi) · [ZSWatch](#zswatch) · [Clinical](#clinical) · [Earbuds](#earbuds) · [ESP32 and DIY watches](#esp32-and-diy-watches) · [Moyoung / Da Fit](#moyoung--da-fit) · [Oppo](#oppo) · [Study apps](#study-apps) · [Suunto](#suunto) · [Xiaomi Vela and Mi Band](#xiaomi-vela-and-mi-band)
 
@@ -180,6 +180,7 @@ Open apps that run on a watch or on its phone companion.
 | [Garmin_SD](https://github.com/OpenSeizureDetector/Garmin_SD) | Connect IQ app that samples the watch accelerometer and heart rate and sends them to the OpenSeizureDetector phone app. | Garmin Connect IQ watches, Garmin | GPL-3.0 | 16 | 2026-08 |
 | [imu_stream](https://github.com/EmaroLab/imu_stream) (quiet) | Phone and watch apps that stream smartwatch IMU data to an MQTT broker. | Wear OS watches | unknown | 14 | 2018-12 |
 | [Logger-Watch](https://github.com/Shakshi3104/Logger-Watch) (quiet) | SwiftUI Apple Watch app that records accelerometer data. | Apple Watch | MIT | 14 | 2021-08 |
+| [EnPULSE](https://github.com/Kaist-ICLab/EnPULSE) | Galaxy Watch and Android phone apps that collect raw biosignals on the watch, pass them to the phone and upload them to a self-hosted server. | Samsung Galaxy Watch | unknown | 12 | 2026-12 |
 | [SwingMonitorApp](https://github.com/robandrews/SwingMonitorApp) (quiet) | Apple Watch app that captures accelerometer and gyroscope data around a detected golf swing. | Apple Watch | unknown | 12 | 2019-01 |
 | [iPhone Apple Watch Sensor Monitor](https://github.com/amin-hamidi/iPhoneAppleWatchSensorMonitor) (quiet) | Apple Watch and iOS app pair that shows heart rate, motion and location from the watch in real time. | Apple Watch | unknown | 11 | 2020-03 |
 | [GalaxyPPG-Logger](https://github.com/Kaist-ICLab/GalaxyPPG-Logger) | Data logger for Galaxy watches used to record the GalaxyPPG dataset through Samsung's sensor SDK. | Samsung Galaxy Watch 5 | unknown | 10 | 2025-06 |
@@ -190,6 +191,7 @@ Open apps that run on a watch or on its phone companion.
 | [GearS2 sensor sampler](https://github.com/yakzan/GearS2) (quiet) | Tizen code that samples every sensor on the Gear S, S2 and S3, including heart rate and motion. | Samsung Gear S, Samsung Gear S2, Samsung Gear S3, Samsung Galaxy Watch (Tizen) | Apache-2.0 | 7 | 2018-07 |
 | [sensor-grabber](https://github.com/rbstarbuck/sensor-grabber) (quiet) | Android smartwatch IMU recorder for motion-analysis research. | Wear OS watches | unknown | 7 | 2015-11 |
 | [Fitbit_SD](https://github.com/OpenSeizureDetector/Fitbit_SD) | Fitbit OS app that streams accelerometer and heart-rate data from Versa or Ionic to the OpenSeizureDetector app. | Fitbit Versa, Fitbit Ionic | GPL-3.0 | 6 | 2025-07 |
+| [GalaxyPPG-Logger (highjun)](https://github.com/highjun/GalaxyPPG-Logger) | Galaxy Watch logger with a phone companion: records raw PPG on the watch, sends it to the phone and exports it to files. | Samsung Galaxy Watch | MIT | 6 | 2025-07 |
 | [My Gestures](https://github.com/giffy1/My-Gestures) (quiet) | Research tool for collecting labelled motion data from an Android wearable. | Wear OS watches | unknown | 6 | 2015-07 |
 | [AndroidWear_SD](https://github.com/OpenSeizureDetector/AndroidWear_SD) | Proof-of-concept Wear OS seizure-detector data source sending motion and heart rate to the phone. | Wear OS watches | GPL-3.0 | 5 | 2026-04 |
 | [Pebble_SD (OpenSeizureDetector)](https://github.com/OpenSeizureDetector/Pebble_SD) (quiet) | Pebble watch app that samples the accelerometer and heart rate and sends them to the OpenSeizureDetector phone app. | Pebble, Pebble Time, Pebble Time Steel, Pebble Time Round, Pebble 2 | GPL-3.0 | 5 | 2018-04 |

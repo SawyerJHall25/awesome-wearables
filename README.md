@@ -33,7 +33,7 @@ model for the rest.
 
 <!-- BEGIN GENERATED -->
 
-_Generated on 2026-12-10: 7279 projects in 16 of 16 layers, and 743 devices. Edit the files in `data/`, not this block, then run `python3 scripts/build.py build`._
+_Generated on 2026-12-10: 7281 projects in 16 of 16 layers, and 743 devices. Edit the files in `data/`, not this block, then run `python3 scripts/build.py build`._
 
 ## Contents
 
@@ -41,19 +41,19 @@ _Generated on 2026-12-10: 7279 projects in 16 of 16 layers, and 743 devices. Edi
 | --- | --- | ---: |
 | [Hardware](layers/hardware.md) | Open device designs, sensor boards, reference designs and sensor drivers you can build on. | 514 |
 | [Firmware](layers/firmware.md) | Open firmware and operating systems that run on the wearable itself. | 189 |
-| [Watch apps](layers/watch-apps.md) | Open apps that run on a watch or on its phone companion. | 414 |
-| [Device clients](layers/device-clients.md) | Code that talks to a device directly, over Bluetooth, USB or the files it stores. | 393 |
+| [Watch apps](layers/watch-apps.md) | Open apps that run on a watch or on its phone companion. | 416 |
+| [Device clients](layers/device-clients.md) | Code that talks to a device directly, over Bluetooth, USB or the files it stores. | 395 |
 | [Cloud and export clients](layers/cloud-clients.md) | Code that reads a vendor's cloud, an export file or the phone's health store. | 716 |
 | [Platforms](layers/platforms.md) | Servers, personal record stores, study platforms and dashboards that gather data from many devices. | 309 |
 | [Standards](layers/standards.md) | Schemas, file formats, device profiles and validation protocols. | 242 |
 | [Algorithms](layers/algorithms.md) | Signal processing and analysis code, grouped by the signal it works on. | 749 |
 | [Models](layers/models.md) | Pretrained and foundation models for wearable signals. | 189 |
-| [Datasets](layers/datasets.md) | Wearable recordings you can download, some after registering or getting credentialed. | 1024 |
+| [Datasets](layers/datasets.md) | Wearable recordings you can download, some after registering or getting credentialed. | 1023 |
 | [Benchmarks](layers/benchmarks.md) | Leaderboards, challenges and shared tasks for comparing methods on wearable data. | 79 |
 | [AI connectors](layers/connectors.md) | MCP servers and other bridges between health data and AI assistants. | 704 |
 | [Glucose](layers/glucose.md) | The open continuous-glucose and insulin stack. | 752 |
 | [Adjacent sensing](layers/adjacent.md) | EEG, AI pendants and glasses, hearing, CPAP and camera-based sensing. | 494 |
-| [Learning](layers/learning.md) | Protocol write-ups, courses, books, talks and communities. | 439 |
+| [Learning](layers/learning.md) | Protocol write-ups, courses, books, talks and communities. | 438 |
 | [Other indexes](layers/indexes.md) | Other lists and catalogues of open wearables work. | 72 |
 
 **Devices:** [devices.md](devices.md) maps 743 devices from 158 vendors to their open routes; 76 with a route that gives raw signal.
@@ -69,7 +69,7 @@ _Generated on 2026-12-10: 7279 projects in 16 of 16 layers, and 743 devices. Edi
 | [OpenBCI Cyton and Daisy](https://github.com/OpenBCI/V3_Hardware_Design_Files) (quiet) | Design files for OpenBCI's eight-channel Cyton board and the Daisy add-on for 16 channels of EEG, EMG or ECG. | CC-BY-SA-4.0 | 232 |
 | [Watchy hardware](https://github.com/sqfmi/watchy-hardware) | KiCad design of Watchy, an ESP32 e-paper watch with a step-counting accelerometer. | MIT | 232 |
 | [ZSWatch Watch DevKit hardware](https://github.com/ZSWatch/Watch-DevKit-HW) | Larger development board carrying the same nRF5340 and sensors as the ZSWatch, for firmware work without the watch case. | GPL-3.0 | 189 |
-| [Open Movement (Axivity AX3/AX6)](https://github.com/openmovementproject/openmovement) | Hardware, firmware and software of the Newcastle Open Movement sensors behind the Axivity AX3 and AX6 accelerometers. | unknown | 178 |
+| [Open Movement (Axivity AX3/AX6)](https://github.com/openmovementproject/openmovement) | Hardware, firmware and software of the Newcastle Open Movement sensors behind the Axivity AX3 and AX6 accelerometers. | mixed | 178 |
 | [HealthyPi Move](https://github.com/Protocentral/healthypi-move-hw) | Open watch-format vital-signs monitor with wrist and finger PPG, ECG, skin temperature and IMU on an nRF5340. | MIT | 166 |
 | [HeartyPatch](https://github.com/patchinc/heartypatch) | ESP32 single-lead ECG patch with MAX30003 for heart rate and HRV over BLE or Wi-Fi. | unknown | 151 |
 | [EmotiBit](https://github.com/EmotiBit/EmotiBit_Docs) | Feather-format wearable research sensor for PPG, EDA, temperature and 9-axis motion, with open firmware and tools. | MIT | 102 |
@@ -122,7 +122,7 @@ _Generated on 2026-12-10: 7279 projects in 16 of 16 layers, and 743 devices. Edi
 | [Mi Band 5 watchface editor](https://github.com/Johnson070/MiBand-5-watchface-editor) (archived) | Desktop editor for building Mi Band 5 and 6 watch faces. | GPL-2.0 | 288 |
 | [InfiniLink](https://github.com/InfiniTimeOrg/InfiniLink) | Official iOS companion for InfiniTime: firmware updates, time sync, notifications, and reading heart rate and steps from a PineTime. | GPL-3.0 | 254 |
 
-[See all 414 in Watch apps](layers/watch-apps.md)
+[See all 416 in Watch apps](layers/watch-apps.md)
 
 ## Device clients
 
@@ -137,14 +137,14 @@ _Generated on 2026-12-10: 7279 projects in 16 of 16 layers, and 743 devices. Edi
 | [colmi_r02_client](https://github.com/tahnok/colmi_r02_client) | Offline Python client and protocol notes for Colmi R02-family rings: heart rate, SpO2, steps and raw accelerometer readings. | MIT | 674 |
 | [openambit](https://github.com/openambitproject/openambit) (quiet) | Open replacement for Moveslink that downloads logs from Suunto Ambit watches over USB on Linux. | unknown | 286 |
 | [openant](https://github.com/Tigge/openant) | Python ANT, ANT+ and ANT-FS library for USB ANT sticks. | MIT | 229 |
+| [WatchWitch](https://github.com/seemoo-lab/watchwitch) | Android app implementing the reverse-engineered Apple Watch protocols so a watch can work with Android, including health data. | GPL-3.0 | 141 |
 | [openwhoop](https://github.com/scandolo/openwhoop) | TypeScript WHOOP 4.0 client with the Bluetooth protocol, health algorithms and a CLI. | unknown | 2 |
 | [Gadgetbridge-tools](https://codeberg.org/Freeyourgadget/Gadgetbridge-tools) | Gadgetbridge team scripts: Wireshark dissectors for Huami, Withings, Colmi and Polar H10 traffic, a Frida hook, Garmin firmware fetch, Health Connect dumper. | unknown |  |
 | [GalaxyBudsClient](https://github.com/timschneeb/GalaxyBudsClient) | Desktop and Android manager for Samsung Galaxy Buds; its repo documents the RFCOMM protocol Gadgetbridge builds on. | GPL-3.0 | 5.4k |
 | [goose](https://github.com/b-nnett/goose) (archived) | Swift proof of concept that read a WHOOP strap over Bluetooth; archived but widely forked as the base of later clients. | unknown | 2.7k |
 | [pizero_bikecomputer](https://github.com/hishizuka/pizero_bikecomputer) | Open Raspberry Pi bike computer that records ANT+ and BLE sensors and GPS. | GPL-3.0 | 1.3k |
-| [qdomyos-zwift](https://github.com/cagnulein/qdomyos-zwift) | Bridge app that reads many treadmills and bikes and rebroadcasts them as standard Bluetooth fitness devices. | GPL-3.0 | 942 |
 
-[See all 393 in Device clients](layers/device-clients.md)
+[See all 395 in Device clients](layers/device-clients.md)
 
 ## Cloud and export clients
 
@@ -276,7 +276,7 @@ _Generated on 2026-12-10: 7279 projects in 16 of 16 layers, and 743 devices. Edi
 | [WESAD](https://archive.ics.uci.edu/dataset/465/wesad+wearable+stress+and+affect+detection) | Empatica E4 wrist and RespiBAN chest signals from 15 people through baseline, stress (TSST) and amusement, the standard wearable stress benchmark. | CC-BY-4.0 |  |
 | [WildPPG](https://siplab.org/projects/WildPPG) | Long outdoor recordings of 3-colour PPG, motion, temperature and altitude at head, sternum, wrist and ankle, with ECG reference, 16 people. | CC-BY-NC-SA-4.0 |  |
 
-[See all 1024 in Datasets](layers/datasets.md)
+[See all 1023 in Datasets](layers/datasets.md)
 
 ## Benchmarks
 
@@ -377,7 +377,6 @@ _Generated on 2026-12-10: 7279 projects in 16 of 16 layers, and 743 devices. Edi
 | [Android health samples](https://github.com/android/health-samples) | Google's samples for Health Services on Wear OS and Health Connect, including exercise and passive heart-rate data. | Apache-2.0 | 349 |
 | [nRF5x device reverse engineering](https://github.com/curtpw/nRF5x-device-reverse-engineering) (quiet) | Pinouts and notes for nRF51/nRF52 fitness trackers and watches, reused as cheap wearable dev boards. | unknown | 280 |
 | [Reverse engineering WHOOP 4.0 for fun and freedom](https://github.com/bWanShiTong/reverse-engineering-whoop-post) (quiet) | Step-by-step account of decoding the WHOOP 4.0 strap's BLE protocol: service discovery, Wireshark captures, CRC search and command packets. | unknown | 256 |
-| [WatchWitch](https://github.com/seemoo-lab/watchwitch) | Android app implementing the reverse-engineered Apple Watch protocols so a watch can work with Android, including health data. | GPL-3.0 | 141 |
 | [colmi-docs](https://github.com/Puxtril/colmi-docs) | Community documentation of Colmi smart devices and their Bluetooth protocols. | unknown | 106 |
 | [InfiniTime BLE services doc](https://github.com/InfiniTimeOrg/InfiniTime/blob/main/doc/ble.md) | Lists every BLE service and characteristic InfiniTime exposes (heart rate, motion, music, navigation, file system) for anyone writing a companion. | GPL-3.0 |  |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Reverse engineering suite used on wearable firmware dumps and native companion-app libraries. | Apache-2.0 | 103k |
@@ -385,8 +384,9 @@ _Generated on 2026-12-10: 7279 projects in 16 of 16 layers, and 743 devices. Edi
 | [bettercap](https://github.com/bettercap/bettercap) | Network recon and MITM tool with a BLE module for enumerating and writing GATT characteristics. | GPL-3.0 | 20k |
 | [react-native-ble-plx](https://github.com/dotintent/react-native-ble-plx) | React Native BLE library behind several open wearable companion apps. | Apache-2.0 | 3.4k |
 | [Nordic Android BLE Library](https://github.com/nordicsemi/Android-BLE-Library) | Android BLE library that handles queues and bonding, used by many open companion apps. | BSD-3-Clause | 2.4k |
+| [Ubertooth](https://github.com/greatscottgadgets/ubertooth) | Open hardware, firmware and software for a 2.4 GHz Bluetooth sniffing radio. | GPL-2.0 | 2.2k |
 
-[See all 439 in Learning](layers/learning.md)
+[See all 438 in Learning](layers/learning.md)
 
 ## Other indexes
 
@@ -444,10 +444,10 @@ index; their `source` field reads `selftrials-catalogue`. Repositories among the
 use were left out.
 
 A third pass the same day tried to disprove every claim in [GAPS.md](GAPS.md) by searching for
-the thing each one said did not exist. It corrected most of them and added about 115 entries; their
+the thing each one said did not exist. It corrected most of them and added about 120 entries; their
 `source` field reads `verification-scan`.
 
-All links were then checked by script. 78 outside GitHub refuse scripted requests or returned an
+All links were then checked by script. 77 outside GitHub refuse scripted requests or returned an
 error and stay listed unverified; four of those are vendor connector addresses that answer only to
 a connector client. No person has yet reviewed every entry. Descriptions were written for this
 index, not copied.

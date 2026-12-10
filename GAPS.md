@@ -29,10 +29,12 @@ that part for heart rate, sleep or activity.
 
 - Raw optical (PPG) signal is openly reachable on two mainstream watch families. Polar's current
   watches give it through Polar's free SDK: red, green and infrared on the Vantage V3 family, green
-  on the Polar 360 and Loop. On Samsung Galaxy Watch, any Wear OS app can read a 25 Hz green stream
-  from a vendor sensor behind the ordinary heart-rate permission; Samsung's fuller SDK (red,
-  infrared, ECG) works on a watch you own in developer mode but cannot be distributed without
-  partner approval.
+  on the Polar 360 and Loop. The watches only stream it live, from the screen shown before a
+  workout; recording to device memory with no phone nearby works on the Verity Sense, Polar 360
+  and Loop only. On Samsung Galaxy Watch, an ordinary Wear OS app can read a 25 Hz green stream
+  from an undocumented vendor sensor behind the ordinary heart-rate permission, seen working on
+  the Galaxy Watch7; Samsung's fuller SDK (red, infrared, ECG) works on a watch you own in
+  developer mode but cannot be distributed without partner approval.
 - Apple (approved studies only, through SensorKit), Fitbit, Zepp and current Pixel Watches give no
   raw optical signal. Garmin's paid Health SDK does not offer an optical waveform at all; its free
   Connect IQ platform gives beat-to-beat intervals and raw motion.

@@ -2,9 +2,9 @@
 
 Code that talks to a device directly, over Bluetooth, USB or the files it stores.
 
-393 projects in 67 groups. Generated from [`data/projects/device-clients.jsonl`](../data/projects/device-clients.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+395 projects in 67 groups. Generated from [`data/projects/device-clients.jsonl`](../data/projects/device-clients.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
-[BLE](#ble) · [Polar](#polar) · [WHOOP](#whoop) · [Xiaomi](#xiaomi) · [Garmin](#garmin) · [ANT](#ant) · [Rings](#rings) · [Scales](#scales) · [Gadgetbridge forks](#gadgetbridge-forks) · [Fitness equipment](#fitness-equipment) · [Movesense](#movesense) · [Omron](#omron) · [Oura](#oura) · [Suunto](#suunto) · [Eight Sleep](#eight-sleep) · [Google](#google) · [Other devices](#other-devices) · [Samsung](#samsung) · [Zepp](#zepp) · [Concept2](#concept2) · [Wellue](#wellue) · [EEG](#eeg) · [Contec](#contec) · [Empatica](#empatica) · [RingConn](#ringconn) · [Withings](#withings) · [Apple Watch](#apple-watch) · [EMG](#emg) · [Huawei](#huawei) · [Reverse engineering](#reverse-engineering) · [SDK](#sdk) · [Wahoo](#wahoo) · [Wellue / Viatom](#wellue--viatom) · [Android](#android) · [Bangle.js](#banglejs) · [Beurer](#beurer) · [Bike computers](#bike-computers) · [Biopotential](#biopotential) · [Biosignal boards](#biosignal-boards) · [Biosignals](#biosignals) · [Biostrap](#biostrap) · [Casio](#casio) · [Clone watches](#clone-watches) · [COROS](#coros) · [DIY sensors](#diy-sensors) · [FitPro](#fitpro) · [Fossil](#fossil) · [Gadgetbridge consumers](#gadgetbridge-consumers) · [IMU](#imu) · [Kardia](#kardia) · [Masimo](#masimo) · [Medisana](#medisana) · [Meta glasses](#meta-glasses) · [Microlife](#microlife) · [Moyoung / Da Fit](#moyoung--da-fit) · [Multi-vendor](#multi-vendor) · [Peloton](#peloton) · [PineTime](#pinetime) · [Pulse oximeter](#pulse-oximeter) · [Qardio](#qardio) · [Research sensors](#research-sensors) · [ROS](#ros) · [Samsung Galaxy Buds](#samsung-galaxy-buds) · [Shimmer](#shimmer) · [Sleep as Android](#sleep-as-android) · [Sport trackers](#sport-trackers) · [Ultrahuman](#ultrahuman)
+[BLE](#ble) · [Polar](#polar) · [WHOOP](#whoop) · [Xiaomi](#xiaomi) · [Garmin](#garmin) · [ANT](#ant) · [Rings](#rings) · [Scales](#scales) · [Gadgetbridge forks](#gadgetbridge-forks) · [Fitness equipment](#fitness-equipment) · [Movesense](#movesense) · [Omron](#omron) · [Oura](#oura) · [Suunto](#suunto) · [Eight Sleep](#eight-sleep) · [Google](#google) · [Other devices](#other-devices) · [Samsung](#samsung) · [Zepp](#zepp) · [Concept2](#concept2) · [Wellue](#wellue) · [EEG](#eeg) · [Apple Watch](#apple-watch) · [Contec](#contec) · [Empatica](#empatica) · [RingConn](#ringconn) · [Withings](#withings) · [EMG](#emg) · [Huawei](#huawei) · [Reverse engineering](#reverse-engineering) · [SDK](#sdk) · [Wahoo](#wahoo) · [Wellue / Viatom](#wellue--viatom) · [Android](#android) · [Bangle.js](#banglejs) · [Beurer](#beurer) · [Bike computers](#bike-computers) · [Biopotential](#biopotential) · [Biosignal boards](#biosignal-boards) · [Biosignals](#biosignals) · [Biostrap](#biostrap) · [Casio](#casio) · [Clone watches](#clone-watches) · [COROS](#coros) · [DIY sensors](#diy-sensors) · [FitPro](#fitpro) · [Fossil](#fossil) · [Gadgetbridge consumers](#gadgetbridge-consumers) · [IMU](#imu) · [Kardia](#kardia) · [Masimo](#masimo) · [Medisana](#medisana) · [Meta glasses](#meta-glasses) · [Microlife](#microlife) · [Moyoung / Da Fit](#moyoung--da-fit) · [Multi-vendor](#multi-vendor) · [Peloton](#peloton) · [PineTime](#pinetime) · [Pulse oximeter](#pulse-oximeter) · [Qardio](#qardio) · [Research sensors](#research-sensors) · [ROS](#ros) · [Samsung Galaxy Buds](#samsung-galaxy-buds) · [Shimmer](#shimmer) · [Sleep as Android](#sleep-as-android) · [Sport trackers](#sport-trackers) · [Ultrahuman](#ultrahuman)
 
 ## BLE
 
@@ -80,6 +80,7 @@ Code that talks to a device directly, over Bluetooth, USB or the files it stores
 | [cmaion/polar](https://github.com/cmaion/polar) | Ruby command-line tools that pull files from Polar watches over USB and decode training, daily activity, RR, sleep and Nightly Recharge data. | Polar M200, Polar M430, Polar V800, Polar Loop 2, Polar Ignite, Polar Vantage M and 3 more | unknown | 107 | 2026-11 |
 | [bleakheart](https://github.com/fsmeraldi/bleakheart) | Async Python Bluetooth heart-monitor library that also pulls raw ECG and accelerometer from Polar sensors. | Polar H10, Polar Verity Sense, Polar OH1 | MPL-2.0 | 79 | 2025-10 |
 | [v800_downloader](https://github.com/profanum429/v800_downloader) (quiet) | Downloads data files from a Polar V800 GPS watch over USB without Polar FlowSync. | Polar V800 | GPL-3.0 | 55 | 2022-09 |
+| [PolarRecorder](https://github.com/boelensman1/PolarRecorder) | Android app that records raw streams from Polar straps, optical sensors and watches to JSON Lines files or an MQTT broker. | Polar H10, Polar Verity Sense, Polar OH1 | MIT | 49 | 2026-10 |
 | [ecg-recorder-ios](https://github.com/poml88/ecg-recorder-ios) | Project page for an iOS ECG recorder app for the Polar H10. | Polar H10 | unknown | 44 | 2026-11 |
 | [polar-python](https://github.com/zHElEARN/polar-python) | Python library that connects to Polar devices over Bluetooth Low Energy using Bleak. | Polar | MIT | 42 | 2026-04 |
 | [PolarBand2lsl](https://github.com/markspan/PolarBand2lsl) (quiet) | Sends Polar H10 data to Lab Streaming Layer. | Polar H10 | GPL-3.0 | 39 | 2023-11 |
@@ -449,6 +450,14 @@ Code that talks to a device directly, over Bluetooth, USB or the files it stores
 | [mw75-streamer](https://github.com/arctop/mw75-streamer) | Python package that streams EEG data from MW75 Neuro headphones. | MW75 Neuro | MIT | 9 | 2026-12 |
 | [muse-rs](https://github.com/eugenehp/muse-rs) | Rust client for Muse EEG headsets over Bluetooth LE, with a terminal UI. | Muse | Apache-2.0 | 8 | 2026-12 |
 
+## Apple Watch
+
+| Name | What it does | Works with | Licence | Stars | Last push |
+| --- | --- | --- | --- | ---: | --- |
+| [Apple Watch Companion](https://github.com/LordixDemon/apple_watch_connector) | Pairs and runs an Apple Watch from Android, Linux or Windows with no iPhone; README lists decoded workout, sleep, vitals and ECG caches. | Apple Watch | unknown | 761 | 2026-12 |
+| [WatchWitch](https://github.com/seemoo-lab/watchwitch) | Android app implementing the reverse-engineered Apple Watch protocols so a watch can work with Android, including health data. | Apple Watch | GPL-3.0 | 141 | 2025-01 |
+| [watchwitch-tools](https://github.com/seemoo-lab/watchwitch-tools) | Research tooling for the proprietary Apple Watch protocol stack, from the lab behind WatchWitch. | Apple Watch | GPL-3.0 | 17 | 2026-03 |
+
 ## Contec
 
 | Name | What it does | Works with | Licence | Stars | Last push |
@@ -480,13 +489,6 @@ Code that talks to a device directly, over Bluetooth, USB or the files it stores
 | [withings-local](https://github.com/pierosavi/withings-local) | Home Assistant integration reading a Withings Body Smart scale locally over Bluetooth. | Withings Body Smart | MIT | 34 | 2026-12 |
 | [withouthings](https://github.com/DavidVentura/withouthings) | App that speaks the Withings ScanWatch 2 Bluetooth protocol locally for heart rate, temperature, breathing rate and steps. | Withings ScanWatch 2 | MIT | 13 | 2026-11 |
 | [openwithings](https://github.com/totruok/openwithings) | Reads Withings Body+ scales over Bluetooth from Linux with no app, Wi-Fi or cloud. | Withings Body+ | MIT | 6 | 2026-10 |
-
-## Apple Watch
-
-| Name | What it does | Works with | Licence | Stars | Last push |
-| --- | --- | --- | --- | ---: | --- |
-| [Apple Watch Companion](https://github.com/LordixDemon/apple_watch_connector) | Pairs and runs an Apple Watch from Android, Linux or Windows with no iPhone; README lists decoded workout, sleep, vitals and ECG caches. | Apple Watch | unknown | 761 | 2026-12 |
-| [watchwitch-tools](https://github.com/seemoo-lab/watchwitch-tools) | Research tooling for the proprietary Apple Watch protocol stack, from the lab behind WatchWitch. | Apple Watch | GPL-3.0 | 17 | 2026-03 |
 
 ## EMG
 
