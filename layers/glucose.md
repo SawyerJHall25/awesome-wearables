@@ -203,7 +203,7 @@ The open continuous-glucose and insulin stack.
 | [stanford-tide-dashboard](https://github.com/flaviagiammarino/stanford-tide-dashboard) (quiet) | Plotly Dash dashboard that ranks type 1 patients by CGM data for clinical prioritisation. | glucose | GPL-3.0 | 6 | 2023-11 |
 | [Bayesian-Denoising-CGM](https://github.com/NunzioCamer/Bayesian-Denoising-CGM) (quiet) | Bayesian denoising for coloured, non-stationary noise in CGM time series. | glucose | unknown | 5 | 2023-06 |
 | [dexcom-project](https://github.com/eaquin1/dexcom-project) (quiet) | Web app that graphs Dexcom glucose readings alongside meal carbohydrate counts. | Dexcom | unknown | 5 | 2020-10 |
-| [py_agata](https://github.com/gcappon/py_agata) | Python port of the AGATA glucose analysis toolbox. | glucose | GPL-3.0 | 5 | 2024-12 |
+| [py_agata](https://github.com/gcappon/py_agata) (quiet) | Python port of the AGATA glucose analysis toolbox. | glucose | GPL-3.0 | 5 | 2024-12 |
 | [iglu_python](https://github.com/staskh/iglu_python) | Python version of the iglu CGM metrics package. | glucose | GPL-2.0 | 4 | 2025-11 |
 | [insulin-need](https://github.com/isabelladegen/insulin-need) (quiet) | Finds patterns in insulin need in the OpenAPS Data Commons (NeurIPS TS4H 2022 workshop code). | glucose | GPL-3.0 | 4 | 2023-02 |
 | [marjorie](https://github.com/jku-vds-lab/marjorie) (quiet) | Web-based visual exploration of patterns in type 1 diabetes data. | glucose | MIT | 4 | 2024-01 |
@@ -371,7 +371,7 @@ The open continuous-glucose and insulin stack.
 | [Loop](https://github.com/tidepool-org/Loop) | Tidepool's copy of Loop, the base of its regulator-cleared Tidepool Loop. | glucose | unknown | 44 | 2026-12 |
 | [infinity_aps](https://github.com/infinity-aps/infinity_aps) (quiet) | oref0-compatible closed loop built on Elixir and Nerves. | glucose | unknown | 26 | 2018-05 |
 | [trio-oref](https://github.com/nightscout/trio-oref) | Trio's version of the oref dosing algorithm. | glucose | MIT | 14 | 2025-11 |
-| [PyLoopKit](https://github.com/tidepool-org/PyLoopKit) | Python port of LoopKit's algorithm tools. | glucose | BSD-2-Clause | 11 | 2024-12 |
+| [PyLoopKit](https://github.com/tidepool-org/PyLoopKit) (quiet) | Python port of LoopKit's algorithm tools. | glucose | BSD-2-Clause | 11 | 2024-12 |
 | [Compact-APS](https://github.com/andrew-warrington/Compact-APS) (quiet) | Compact hardware configuration for an OpenAPS rig. | glucose | unknown | 10 | 2016-03 |
 | [Roundtrip](https://github.com/TC2013/Roundtrip) (quiet) | OpenAPS implementation on Android. | glucose | unknown | 10 | 2015-11 |
 | [ZeroAPS](https://github.com/idoodler/ZeroAPS) (quiet) | Compact OpenAPS loop on a Raspberry Pi Zero. | glucose | unknown | 8 | 2017-12 |
@@ -697,7 +697,7 @@ The open continuous-glucose and insulin stack.
 | [dexcom-go](https://github.com/t1labs/dexcom-go) (quiet) | Go SDK for Dexcom Share. | Dexcom G6, Dexcom G7 | Apache-2.0 | 5 | 2019-01 |
 | [sharekit](https://github.com/ItsLimeNade/sharekit) | Library that gives one interface to LibreLinkUp and Dexcom Share. | Dexcom G6, Dexcom G7, FreeStyle Libre, Dexcom | MIT | 5 | 2026-08 |
 | [cgm.js](https://github.com/brettfarrow/cgm.js) | JavaScript Dexcom Share client based on pydexcom. | Dexcom G6, Dexcom G7, Dexcom | MIT | 4 | 2026-09 |
-| [dexcom-api-client](https://github.com/DiaKEM/dexcom-api-client) | TypeScript client for Dexcom's sharing service. | Dexcom G6, Dexcom G7 | MIT | 4 | 2024-12 |
+| [dexcom-api-client](https://github.com/DiaKEM/dexcom-api-client) (quiet) | TypeScript client for Dexcom's sharing service. | Dexcom G6, Dexcom G7 | MIT | 4 | 2024-12 |
 | [dexrs](https://github.com/makors/dexrs) | Rust library for the Dexcom Share API. | Dexcom G6, Dexcom G7 | MIT | 3 | 2026-09 |
 | [ShareClientDotNet](https://github.com/dabear/ShareClientDotNet) (quiet) | C# classes for retrieving glucose from Dexcom Share. | Dexcom G6, Dexcom G7 | unknown | 3 | 2018-10 |
 | [jsdexcom](https://github.com/faymaz/jsdexcom) | Node.js client for the Dexcom Share API with international server support. | Dexcom | MIT | 2 | 2026-01 |

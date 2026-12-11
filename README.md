@@ -33,7 +33,7 @@ model for the rest.
 
 <!-- BEGIN GENERATED -->
 
-_Generated on 2026-12-10: 7281 projects in 16 of 16 layers, and 743 devices. Edit the files in `data/`, not this block, then run `python3 scripts/build.py build`._
+_Generated on 2026-12-11: 7281 projects in 16 of 16 layers, and 748 devices. Edit the files in `data/`, not this block, then run `python3 scripts/build.py build`._
 
 ## Contents
 
@@ -56,7 +56,7 @@ _Generated on 2026-12-10: 7281 projects in 16 of 16 layers, and 743 devices. Edi
 | [Learning](layers/learning.md) | Protocol write-ups, courses, books, talks and communities. | 438 |
 | [Other indexes](layers/indexes.md) | Other lists and catalogues of open wearables work. | 72 |
 
-**Devices:** [devices.md](devices.md) maps 743 devices from 158 vendors to their open routes; 76 with a route that gives raw signal.
+**Devices:** [devices.md](devices.md) maps 748 devices from 162 vendors to their open routes; 81 with a route that gives raw signal.
 
 ## Hardware
 

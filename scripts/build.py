@@ -333,8 +333,8 @@ def parse_device(obj, strict):
         probs.fatal(f"class {cls!r} is not one of {', '.join(CLASSES)}")
     routes = obj.get("routes")
     row["routes"] = []
-    if not isinstance(routes, list) or not routes:
-        probs.fatal("'routes' must be a non-empty list")
+    if not isinstance(routes, list):
+        probs.fatal("'routes' must be a list; leave it empty when no open route is known")
         routes = []
     for i, raw in enumerate(routes, 1):
         rprobs = Problems(strict)
@@ -1272,6 +1272,9 @@ def render_devices(devs):
         out += [f"## {v}", "", "| Model | Class | Open route | Signals | Raw signal | What it needs |",
                 "| --- | --- | --- | --- | --- | --- |"]
         for d in sorted(by_vendor[v], key=lambda d: d["model"].casefold()):
+            if not d["routes"]:
+                out.append(f"| {cell(d['model'])} | {d['class']} | none known | | | |")
+                continue
             cells = [route_lines(d["routes"], f) for f in (
                 lambda r: link(r["via"], r["url"]) + f" ({r['route']})",
                 lambda r: cell(", ".join(r["signals"])),

@@ -87,7 +87,10 @@ Devices live in `data/devices.jsonl`, one device per line, each with the open ro
 - `needs`: what stands in the way, such as an auth key from the vendor app, a vendor account, a paid
   plan or root.
 
-If the device is already listed, add your route to its `routes` instead of a second line.
+If the device is already listed, add your route to its `routes` instead of a second line. A device
+with no known open route keeps `"routes": []` until someone finds one.
+- `notes`: what the device measures, and whether its design or firmware is published under an open
+  licence (start with `Open design:`).
 
 ## What belongs
 

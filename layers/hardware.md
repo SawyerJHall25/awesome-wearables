@@ -255,7 +255,7 @@ Open device designs, sensor boards, reference designs and sensor drivers you can
 | [MetaWear C++ SDK](https://github.com/mbientlab/MetaWear-SDK-Cpp) (archived) | Platform-agnostic SDK for MbientLab MetaWear IMU sensor boards. | MetaWear | unknown | 47 | 2025-05 |
 | [Unfolding Space glove](https://github.com/jakobkilian/unfolding-space) (quiet) | Open-source wearable glove that gives blind users haptic feedback about the depth around them. |  | MIT | 13 | 2022-02 |
 | [wulpus-pro-max](https://github.com/Sergio5714/wulpus-pro-max) | Open multi-mode, ultra-low-power wearable ultrasound platform hardware. |  | unknown | 13 | 2026-11 |
-| [ST SensorTile.box data logging pack](https://github.com/STMicroelectronics/fp-sns-datalog1) | ST function pack for logging any mix of sensors and microphone on SensorTile.box-class boards. | SensorTile.box | unknown | 10 | 2024-12 |
+| [ST SensorTile.box data logging pack](https://github.com/STMicroelectronics/fp-sns-datalog1) (quiet) | ST function pack for logging any mix of sensors and microphone on SensorTile.box-class boards. | SensorTile.box | unknown | 10 | 2024-12 |
 | [PPG_PCG_ECG_signal_STM32](https://github.com/LuongHuuPhuc/PPG_PCG_ECG_signal_STM32) | Firmware for a low-cost multimodal monitor that reads PPG and ECG from MAX30102 and AD8232 sensors on an STM32. | MAX30102, AD8232 | MIT | 7 | 2026-07 |
 | [heart-sensor](https://github.com/maximtrp/heart-sensor) (quiet) | Arduino heart-rate sensor code for reading and processing a pulse signal, with Go and Python parts. | heart-rate | GPL-3.0 | 6 | 2021-05 |
 | [Life-UnderWear](https://github.com/Richard-Valenz/Life-UnderWear) (quiet) | Arduino IoT wearable with heart-rate sensing, aimed at people with disabilities. | heart-rate | unknown | 6 | 2024-01 |
