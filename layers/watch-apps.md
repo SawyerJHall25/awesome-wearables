@@ -2,7 +2,7 @@
 
 Open apps that run on a watch or on its phone companion.
 
-416 projects in 33 groups. Generated from [`data/projects/watch-apps.jsonl`](../data/projects/watch-apps.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
+417 projects in 33 groups. Generated from [`data/projects/watch-apps.jsonl`](../data/projects/watch-apps.jsonl); to add one, see [CONTRIBUTING](../CONTRIBUTING.md). [Back to the index](../README.md).
 
 [Garmin Connect IQ](#garmin-connect-iq) · [Bangle.js apps](#banglejs-apps) · [Raw sensor loggers](#raw-sensor-loggers) · [Wear OS](#wear-os) · [Fitbit OS](#fitbit-os) · [Garmin Connect IQ tooling](#garmin-connect-iq-tooling) · [Vendor app replacements](#vendor-app-replacements) · [InfiniTime companions](#infinitime-companions) · [Pebble tooling](#pebble-tooling) · [watchOS](#watchos) · [Pebble companions](#pebble-companions) · [Zepp OS](#zepp-os) · [HarmonyOS / Huawei](#harmonyos--huawei) · [AsteroidOS apps](#asteroidos-apps) · [AsteroidOS companions](#asteroidos-companions) · [Pebble apps](#pebble-apps) · [SuuntoPlus](#suuntoplus) · [Watch-face tools](#watch-face-tools) · [Tizen](#tizen) · [Fossil](#fossil) · [Bangle.js companions](#banglejs-companions) · [Gadgetbridge](#gadgetbridge) · [wasp-os](#wasp-os) · [Xiaomi](#xiaomi) · [ZSWatch](#zswatch) · [Clinical](#clinical) · [Earbuds](#earbuds) · [ESP32 and DIY watches](#esp32-and-diy-watches) · [Moyoung / Da Fit](#moyoung--da-fit) · [Oppo](#oppo) · [Study apps](#study-apps) · [Suunto](#suunto) · [Xiaomi Vela and Mi Band](#xiaomi-vela-and-mi-band)
 
@@ -90,6 +90,7 @@ Open apps that run on a watch or on its phone companion.
 | [garmin-curling](https://github.com/phil-mitchell/garmin-curling) | Curling activity tracker app for Garmin devices. | Garmin | unknown | 1 | 2026-11 |
 | [Garmin-RunInstinctDF](https://github.com/Karth01/Garmin-RunInstinctDF) | Open-source running and hiking data field for the Garmin Instinct 3 45mm. | Garmin Instinct 3 45mm | Unlicense | 1 | 2026-08 |
 | [SensorTriggerIQ](https://github.com/Cougargriff/SensorTriggerIQ) (quiet) | Companion watch app for sensor triggers. | Garmin | unknown | 0 | 2019-03 |
+| [Phosphore](https://github.com/Norulab/phosphore-connect-iq) | Monkey C watch face showing how to draw a time-driven Lissajous curve on AMOLED and monochrome Garmin displays using two renderers. | Garmin Connect IQ watches | MIT |  |  |
 | [Connect IQ activity tracker](https://gitlab.com/Flushot/activity_tracker) | Fitness tracker app for Garmin watches. | Garmin | unknown |  |  |
 | [garmin-apps (Gadgetbridge)](https://codeberg.org/Freeyourgadget/garmin-apps) | Connect IQ apps written for use with Gadgetbridge on Garmin watches. | Garmin | unknown |  |  |
 

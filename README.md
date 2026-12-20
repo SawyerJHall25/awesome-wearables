@@ -33,7 +33,7 @@ model for the rest.
 
 <!-- BEGIN GENERATED -->
 
-_Generated on 2026-12-11: 7281 projects in 16 of 16 layers, and 748 devices. Edit the files in `data/`, not this block, then run `python3 scripts/build.py build`._
+_Generated on 2026-12-11: 7282 projects in 16 of 16 layers, and 748 devices. Edit the files in `data/`, not this block, then run `python3 scripts/build.py build`._
 
 ## Contents
 
@@ -41,7 +41,7 @@ _Generated on 2026-12-11: 7281 projects in 16 of 16 layers, and 748 devices. Edi
 | --- | --- | ---: |
 | [Hardware](layers/hardware.md) | Open device designs, sensor boards, reference designs and sensor drivers you can build on. | 514 |
 | [Firmware](layers/firmware.md) | Open firmware and operating systems that run on the wearable itself. | 189 |
-| [Watch apps](layers/watch-apps.md) | Open apps that run on a watch or on its phone companion. | 416 |
+| [Watch apps](layers/watch-apps.md) | Open apps that run on a watch or on its phone companion. | 417 |
 | [Device clients](layers/device-clients.md) | Code that talks to a device directly, over Bluetooth, USB or the files it stores. | 395 |
 | [Cloud and export clients](layers/cloud-clients.md) | Code that reads a vendor's cloud, an export file or the phone's health store. | 716 |
 | [Platforms](layers/platforms.md) | Servers, personal record stores, study platforms and dashboards that gather data from many devices. | 309 |
@@ -122,7 +122,7 @@ _Generated on 2026-12-11: 7281 projects in 16 of 16 layers, and 748 devices. Edi
 | [Mi Band 5 watchface editor](https://github.com/Johnson070/MiBand-5-watchface-editor) (archived) | Desktop editor for building Mi Band 5 and 6 watch faces. | GPL-2.0 | 288 |
 | [InfiniLink](https://github.com/InfiniTimeOrg/InfiniLink) | Official iOS companion for InfiniTime: firmware updates, time sync, notifications, and reading heart rate and steps from a PineTime. | GPL-3.0 | 254 |
 
-[See all 416 in Watch apps](layers/watch-apps.md)
+[See all 417 in Watch apps](layers/watch-apps.md)
 
 ## Device clients
 
